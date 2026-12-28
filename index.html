@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Livro de rimas</title>
+<meta name="claude:search" content="Oficina para escrever livros infantis em verso, em português de Portugal. Mostra cada página com o texto por cima da imagem, que se arrasta para o lugar certo, marca que versos rimam, conta sílabas métricas e procura rimas e sinónimos. Importa livros em PDF ou texto. Interface simples, branca e cinza. Também: dicionário de rimas, editor de poesia, rhyming dictionary, picture book maker.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Andika:wght@400;700&family=Grandstander:wght@600;700&family=Lora:wght@500&family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header>
+  <input id="titulo" aria-label="Título do livro" maxlength="90" autocomplete="off">
+  <span class="passos"><button id="b-desfaz" aria-label="Anular" title="Anular (Ctrl+Z ou ⌘Z)" disabled>↶</button><button id="b-refaz" aria-label="Refazer" title="Refazer (Ctrl+Shift+Z, Ctrl+Y ou ⇧⌘Z)" disabled>↷</button></span>
+  <button id="b-ver" class="forte">Ver<span class="largo">&nbsp;livro</span></button>
+  <button id="b-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+  <div id="menu">
+    <span id="estado" role="status"></span>
+    <button id="b-livros" aria-expanded="false" aria-controls="gaveta">Os meus livros</button>
+    <button id="b-importar">Importar</button>
+    <button id="b-defs">Definições</button>
+    <claude-comment></claude-comment><claude-share></claude-share>
+  </div>
+</header>
+
+<section id="gaveta" hidden aria-label="Os meus livros">
+  <div id="lista"></div>
+  <div class="linha">
+    <button id="b-novo">Livro novo</button>
+    <button id="b-imprimir">Descarregar para imprimir</button>
+    <button id="b-copia">Descarregar cópia de segurança</button>
+    <label class="botao" for="f-abrir">Abrir cópia</label><input id="f-abrir" type="file" accept=".json,application/json" class="oculto">
+    <button id="b-texto">Copiar todo o texto</button>
+  </div>
+  <label class="autor">Autor <input id="autor" maxlength="80" autocomplete="off"></label>
+</section>
+
+<main>
+  <section id="mesa" aria-label="Página">
+    <div id="palco"></div>
+    <nav aria-label="Mudar de página">
+      <button id="b-ant" aria-label="Página anterior">‹</button>
+      <div id="tiras"></div>
+      <button id="b-seg" aria-label="Página seguinte">›</button>
+    </nav>
+    <div class="linha arranjo">
+      <label class="botao" for="f-imagem">Pôr imagem</label><input id="f-imagem" type="file" accept="image/*" class="oculto">
+      <button id="b-tira-img">Tirar imagem</button>
+      <label>Texto <select id="estilo"><option value="claro">fundo claro</option><option value="escuro">fundo escuro</option><option value="letraclara">letra clara, sem fundo</option><option value="letraescura">letra escura, sem fundo</option></select></label>
+      <button id="b-repoe">Repor posição do texto</button>
+      <button id="b-repoe-img">Repor imagem</button>
+    </div>
+    <p class="nota">Arrasta o texto ou a imagem para os mudar de sítio. Puxa a pega do texto para mudar a largura, e o canto da imagem para mudar o tamanho.<span class="dedo"> Com o dedo, toca primeiro na imagem para a escolher.</span></p>
+    <details><summary>Aspeto e ordem das páginas</summary><div class="linha arranjo">
+      <div id="cores" role="group" aria-label="Cor da página"></div>
+      <label>Letra <select id="letra"><option value="Andika">Andika</option><option value="Patrick Hand">Manuscrita</option><option value="Lora">Clássica</option><option value="Grandstander">Divertida</option></select></label>
+      <label>Tamanho <input id="tamanho" type="range" min="70" max="140" step="5"></label>
+      <button id="b-esq" aria-label="Mover página para trás">Mover ‹</button>
+      <button id="b-dir" aria-label="Mover página para a frente">Mover ›</button>
+      <button id="b-dup">Duplicar</button>
+      <button id="b-apaga">Apagar página</button>
+    </div></details>
+  </section>
+
+  <section id="escrita" aria-label="Texto da página">
+    <div class="topo"><h2 id="t-pag"></h2>
+      <label>Esquema <select id="esquema"><option value="">Livre</option><option>AABB</option><option>ABAB</option><option>ABBA</option><option>AAAA</option><option>ABCB</option></select></label></div>
+    <div id="atalhos"><button id="q-rimas"></button><button id="q-sin">Sinónimos</button></div>
+    <div id="papel">
+      <div id="letras" aria-hidden="true"></div>
+      <div id="folha"><pre id="fundo" aria-hidden="true"></pre><textarea id="texto" wrap="off" spellcheck="true" lang="pt-PT" aria-label="Versos desta página" placeholder="Escreve aqui os versos…"></textarea></div>
+      <div id="contas" aria-hidden="true"></div>
+    </div>
+    <p class="nota">À esquerda, a letra da rima. À direita, as sílabas métricas (aproximadas).</p>
+    <ul id="avisos"></ul>
+  </section>
+
+  <section id="ajuda" aria-label="Rimas e sinónimos">
+    <div class="abas" role="tablist"><button role="tab" id="a-rimas">Rimas</button><button role="tab" id="a-sin">Sinónimos</button></div>
+    <form id="procura"><input id="palavra" aria-label="Palavra" autocomplete="off" autocapitalize="off" placeholder="Palavra"><button>Procurar</button></form>
+    <p id="porque" class="nota"></p>
+    <details><summary>Filtros</summary><div class="linha filtros">
+      <label>Sílabas <select id="f-sil"><option value="0">todas</option><option>1</option><option>2</option><option>3</option><option value="4">4 ou mais</option></select></label>
+      <label>Tipo <select id="f-tipo"><option value="">todos</option><option value="n">nomes</option><option value="v">verbos</option><option value="a">adjetivos</option><option value="r">advérbios</option></select></label>
+      <label><input type="checkbox" id="f-comuns" checked> Só palavras comuns</label>
+    </div></details>
+    <div id="acao" hidden></div>
+    <div id="resultados"><p>A abrir o dicionário… <span id="progresso"></span></p></div>
+  </section>
+</main>
+<nav id="separadores" aria-label="Partes do programa"><button data-ir="pagina">Página</button><button data-ir="texto">Texto</button><button data-ir="palavras">Palavras</button></nav>
+
+<footer>Dicionário e sinónimos: Projeto Natura, Universidade do Minho, e LibreOffice (GPL/LGPL/MPL). Pronúncia: Wikcionário via WikiPron (CC BY-SA). Frequências: wordfreq (CC BY-SA 4.0). Leitura de PDF: PDF.js e Tesseract (Apache 2.0).</footer>
+
+<div id="leitor" hidden role="dialog" aria-modal="true" aria-label="Livro">
+  <div class="barra"><button id="l-fecha">Voltar a escrever</button><span id="l-pag"></span><button id="l-ler" hidden>Ler em voz alta</button><button id="l-cheio">Ecrã inteiro</button></div>
+  <div id="rolo" tabindex="0"></div>
+  <div class="barra"><button id="l-ant" aria-label="Anterior">‹</button><button id="l-seg" aria-label="Seguinte">›</button></div>
+</div>
+<dialog id="importar" aria-labelledby="i-tit">
+  <div class="topo"><h2 id="i-tit">Importar</h2><button id="i-fecha">Fechar</button></div>
+  <div id="i-origem">
+    <label class="botao forte" for="i-ficheiro">Escolher PDF ou ficheiro de texto</label><input id="i-ficheiro" type="file" accept=".pdf,.txt,.md,application/pdf,text/plain" class="oculto">
+    <label class="coluna">Ou cola aqui o texto <textarea id="i-texto" rows="8" placeholder="Uma linha em branco separa as estrofes. Uma linha com --- muda de página."></textarea></label>
+    <div class="linha"><label>Dividir <select id="i-modo"><option value="estrofe">uma estrofe por página</option><option value="duas">duas estrofes por página</option><option value="tudo">tudo numa página</option></select></label>
+    <button id="i-continua">Continuar com este texto</button></div>
+  </div>
+  <p id="i-passo" role="status"></p>
+  <div id="i-revisao" hidden>
+    <label class="coluna">Título <input id="i-titulo" maxlength="90" autocomplete="off"></label>
+    <div id="i-paginas"></div>
+    <div class="linha fim"><button id="i-cria" class="forte">Criar livro</button><button id="i-junta">Juntar ao livro atual</button><button id="i-volta">Voltar</button></div>
+  </div>
+</dialog>
+<dialog id="defs" aria-labelledby="d-tit">
+  <div class="topo"><h2 id="d-tit">Definições</h2><button id="d-fecha">Fechar</button></div>
+  <label>Medidas em <select id="d-unidade"><option value="cm">centímetros (cm)</option><option value="px">píxeis (px)</option></select></label>
+  <h3>Todas as páginas</h3>
+  <div class="linha"><label>Tamanho <select id="dl-formato"><option value="imagem">Igual à imagem</option><option value="4:3">Deitado</option><option value="1:1">Quadrado</option><option value="3:4">Ao alto</option><option value="2:1">Panorâmico</option><option value="medida">Outra medida…</option></select></label>
+    <span id="dl-medida" class="linha"><label>Largura <input id="dl-l" type="number"> <span class="uni">cm</span></label><label>Altura <input id="dl-a" type="number"> <span class="uni">cm</span></label></span></div>
+  <h3><span id="dp-tit">Só esta página</span></h3>
+  <div class="linha"><label>Tamanho <select id="dp-formato"><option value="">Como o livro</option><option value="imagem">Igual à imagem</option><option value="4:3">Deitado</option><option value="1:1">Quadrado</option><option value="3:4">Ao alto</option><option value="2:1">Panorâmico</option><option value="medida">Outra medida…</option></select></label>
+    <span id="dp-medida" class="linha"><label>Largura <input id="dp-l" type="number"> <span class="uni">cm</span></label><label>Altura <input id="dp-a" type="number"> <span class="uni">cm</span></label></span></div>
+  <p id="d-final" class="nota" role="status"></p>
+  <h3>Imagens que não mudaste à mão</h3>
+  <label>Mostrar <select id="d-ajuste"><option value="caber">inteira, ajustada à página</option><option value="real">no tamanho original</option><option value="encher">a encher a página, com cortes</option></select></label>
+  <div id="d-imagem"><h3 id="di-tit"></h3>
+    <div class="linha"><label>Largura <input id="di-l" type="number"></label><span id="di-a"></span><button id="di-original">Usar o tamanho original</button></div></div>
+</dialog>
+<div id="aviso" role="status" hidden></div>
+
+<script src="fonetica.js"></script>
+<script src="motor.js"></script>
+<script src="importar.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
