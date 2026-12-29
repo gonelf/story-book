@@ -426,15 +426,27 @@ let sentidos = null, quantas = 12;
 function abreSentidos() {
   return (sentidos ||= fetch('dados/sentidos.bin').then(r => { if (!r.ok) throw new Error('sentidos'); return r.arrayBuffer(); }).then(b => motor.ligaSentidos(b)).catch(e => { sentidos = null; throw e; }));
 }
+// Uma palavra com vários sentidos (ramo): escolhe o que combina com os versos, e deixa trocar.
+const sentidoDe = new Map(); // o que foi escolhido à mão, por palavra
+function sentidoEscolhido(t, i) {
+  const s = $('s-' + i), w = t.toLowerCase(), { lista, certo } = t && !/\s/.test(t) ? motor.sentidosNoTexto(w, atual().texto) : { lista: [], certo: null };
+  s.hidden = !lista.length; if (!lista.length) return null;
+  const v = sentidoDe.has(w) ? lista.find(x => x.nomes[0] === sentidoDe.get(w)) || null : certo;
+  s.replaceChildren(el('option', { value: '', textContent: 'Sentido: todos' }), ...lista.map(x => el('option', { value: x.nomes[0], textContent: x.nomes.slice(0, 3).join(', ') })));
+  s.value = v ? v.nomes[0] : '';
+  s.onchange = () => { sentidoDe.set(w, s.value); quantas = 12; mostra(); };
+  return v;
+}
 function mostraIdeias(r) {
   const [x, y, com] = ['d-1', 'd-2', 'd-rima'].map(i => $(i).value.trim());
+  if (!x) $('s-1').hidden = true; if (!y) $('s-2').hidden = true;
   if (!x && !y) return r.replaceChildren(el('p', { textContent: 'Escreve uma ideia, por exemplo «cansado». Com duas, aparecem palavras de uma que rimam com palavras da outra.' }));
   if (!motor.temSentidos) {
     r.replaceChildren(el('p', { textContent: 'A abrir as ideias…' }));
     abreSentidos().then(mostra, () => r.replaceChildren(el('p', { textContent: 'Não foi possível abrir as ideias. Confirma a ligação à internet e carrega em Procurar.' })));
     return;
   }
-  const saida = [], ids = [x, y].map((t, i) => t && { t, campo: ['d-1', 'd-2'][i], ...motor.ideia(t) }).filter(Boolean);
+  const saida = [], ids = [x, y].map((t, i) => t && { t, campo: ['d-1', 'd-2'][i], ...motor.ideia(t, sentidoEscolhido(t, i + 1)) }).filter(Boolean);
   const corrige = (w, campo) => {
     const s = motor.parecida(w), p = el('p', {}, `Não conheço «${w}». `);
     if (s) p.append('Querias dizer ', el('button', { textContent: s, className: 'rima', onclick: () => { $(campo).value = $(campo).value.toLowerCase().replace(w, s); mostra(); } }), '?');

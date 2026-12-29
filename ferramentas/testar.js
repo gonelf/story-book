@@ -27,6 +27,11 @@ const bin = fs.readFileSync(path.join(__dirname, '../dados/sentidos.bin'));
 console.time('sentidos'); M.ligaSentidos(bin.buffer.slice(bin.byteOffset, bin.byteOffset + bin.length)); console.timeEnd('sentidos');
 const ideia = t => M.ideia(t).lista.map(x => x.p.w), rimaIdeias = (a, b) => M.cruza(M.ideia(a).lista, b && M.ideia(b).lista, p => p.z >= 20);
 assert(ideia('cansado').includes('exausto')); assert(ideia('dormir').includes('soneca')); assert(ideia('mar').includes('ondas'));
+// sentidos: num livro infantil, o ramo é da árvore; a manga depende dos versos
+const sentido = (w, t) => M.sentidosNoTexto(w, t).certo, noSentido = (w, t) => M.ideia(w, sentido(w, t)).lista.map(x => x.p.w);
+const ramo = noSentido('ramo', 'A coruja estava cansada, pousou no ramo e fechou os olhos'); assert(ramo.includes('galho') && !ramo.includes('setor') && !ramo.includes('mercado'));
+assert(sentido('manga', 'comeu uma manga doce e madura').nomes.includes('fruta')); assert(!noSentido('manga', 'a camisola tem uma manga rota').includes('papaia'));
+assert.deepStrictEqual(M.sentidosNoTexto('cansado', 'a coruja').lista, []);
 assert.strictEqual(M.parecida('domir'), 'dormir'); assert.deepStrictEqual(M.ideia('domir').falta, ['domir']);
 for (const [a, b] of [['cansado', 'dormir'], ['medo', 'noite'], ['mar', 'amigo'], ['mar', null]]) {
   const g = rimaIdeias(a, b); assert(g.length > 4, `${a}/${b}`);
