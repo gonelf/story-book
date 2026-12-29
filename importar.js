@@ -199,5 +199,34 @@
     } finally { doc.destroy(); await fechaOcr(); }
   }
 
-  raiz.Importar = { descodifica, divideTexto, montaLinhas, linhasParaTexto, lePdf };
+  // ---------- Google Docs: só documentos partilhados por link, lidos diretamente pelo browser
+  function linkDocs(s) {
+    const m = String(s).trim().match(/^(?:https?:\/\/)?docs\.google\.com\/document\/(?:u\/\d+\/)?d\/(?!e\/)([\w-]{20,})(\S*)$/i);
+    if (!m) return null;
+    const q = new URLSearchParams((m[2].split('?')[1] || '').split('#')[0]), r = new URLSearchParams();
+    for (const k of ['tab', 'resourcekey']) if (q.get(k)) r.set(k, q.get(k));
+    return formato => { r.set('format', formato); return `https://docs.google.com/document/d/${m[1]}/export?${r}`; };
+  }
+  // Passa o documento a texto: um parágrafo por linha, --- nas quebras de página e nas linhas horizontais.
+  function htmlParaTexto(html) {
+    const d = new DOMParser().parseFromString(html, 'text/html');
+    // comentários à margem: a chamada no texto e a caixa no fim
+    for (const a of d.querySelectorAll('a[id^="cmnt"]')) if (/^cmnt\d/.test(a.id)) (a.closest('div') || a).remove(); else (a.closest('sup') || a).remove();
+    for (const b of d.querySelectorAll('br')) b.replaceWith('\n');
+    let t = '';
+    for (const e of d.body.querySelectorAll('p,h1,h2,h3,h4,h5,h6,li,hr')) {
+      if (e.tagName === 'HR') t += '\n\n---\n\n';
+      else if (!e.querySelector('p,li')) t += e.textContent + (/^H\d$/.test(e.tagName) || /\b(sub)?title\b/.test(e.className) ? '\n\n' : '\n');
+    }
+    return { texto: t.replace(/\u00a0/g, ' ').replace(/\n{3,}/g, '\n\n').replace(/^(\s*---\n)+|(\n---\s*)+$/g, '').trim(), imagens: d.images.length };
+  }
+  async function leDocs(url, formato, sinal) {
+    const r = await fetch(url(formato), { credentials: 'omit', referrerPolicy: 'no-referrer', signal: sinal });
+    if (!r.ok) throw new Error('docs ' + r.status);
+    const m = (r.headers.get('content-disposition') || '').match(/filename\*=UTF-8''([^;]+)/i);
+    let nome = ''; try { nome = m ? decodeURIComponent(m[1]).replace(/\.\w+$/, '') : ''; } catch { /* sem nome */ }
+    return { nome: nome.slice(0, 90), buf: await r.arrayBuffer() };
+  }
+
+  raiz.Importar = { linkDocs, htmlParaTexto, leDocs, descodifica, divideTexto, montaLinhas, linhasParaTexto, lePdf };
 })(window);

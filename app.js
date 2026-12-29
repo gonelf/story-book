@@ -505,7 +505,7 @@ async function imprimir() {
 // ---------- importar
 const I = window.Importar;
 let lidas = [], tarefa = null;
-function passoImportar(t) { $('i-passo').textContent = t; }
+function passoImportar(t) { $('i-passo').textContent = t; if (t) $('i-passo').scrollIntoView({ block: 'nearest' }); }
 function mostraOrigem() { $('i-origem').hidden = false; $('i-revisao').hidden = true; }
 function mostraRevisao(titulo, ps, nota) {
   lidas = ps; $('i-titulo').value = titulo; $('i-origem').hidden = true; $('i-revisao').hidden = false; passoImportar(nota);
@@ -541,15 +541,38 @@ async function importaFicheiro(f) {
     const buf = await f.arrayBuffer();
     if (!pdf) { $('i-texto').value = I.descodifica(buf); return importaTexto($('i-texto').value, nome); }
     $('i-origem').hidden = true; passoImportar('A abrir o PDF…');
-    const r = await I.lePdf(buf, (i, n, ler) => passoImportar(ler ? `Página ${i} de ${n}: a reconhecer o texto da imagem…` : `A ler a página ${i} de ${n}…`), sinal);
-    if (!r || sinal.parar) return;
-    const notas = [];
-    if (r.semOcr) notas.push(`Não foi possível reconhecer o texto em ${r.semOcr} ${r.semOcr === 1 ? 'página' : 'páginas'}: escreve-o tu.`);
-    if (r.cortadas) notas.push(`Só li as primeiras 200 páginas; ficaram ${r.cortadas} de fora.`);
-    mostraRevisao(r.titulo || nome, r.paginas, notas.join(' '));
+    await importaPdf(buf, nome, sinal);
   } catch (e) {
     if (sinal.parar) return;
     mostraOrigem(); passoImportar(e && e.name === 'PasswordException' ? 'Este PDF tem palavra-passe. Guarda uma versão sem ela e tenta de novo.' : 'Não consegui abrir este ficheiro.');
+  } finally { if (tarefa === sinal) tarefa = null; }
+}
+async function importaPdf(buf, nome, sinal) {
+  const r = await I.lePdf(buf, (i, n, ler) => passoImportar(ler ? `Página ${i} de ${n}: a reconhecer o texto da imagem…` : `A ler a página ${i} de ${n}…`), sinal);
+  if (!r || sinal.parar) return;
+  const notas = [];
+  if (r.semOcr) notas.push(`Não foi possível reconhecer o texto em ${r.semOcr} ${r.semOcr === 1 ? 'página' : 'páginas'}: escreve-o tu.`);
+  if (r.cortadas) notas.push(`Só li as primeiras 200 páginas; ficaram ${r.cortadas} de fora.`);
+  mostraRevisao(r.titulo || nome, r.paginas, notas.join(' '));
+}
+async function importaDocs(link) {
+  if (tarefa) return;
+  if (noClaude) return passoImportar('Aqui não dá para abrir links. No Google Docs, usa Ficheiro → Transferir → PDF e escolhe esse ficheiro.');
+  const url = I.linkDocs(link);
+  if (!url) return passoImportar(/docs\.google\.com\/document\/d\/e\//.test(link) ? 'Este é o link de «Publicar na Web». Usa o link do botão Partilhar.' : 'Isto não é um link de um documento do Google Docs.');
+  const corte = new AbortController(), sinal = tarefa = { parar: false, corta: () => corte.abort() };
+  $('i-origem').hidden = true; passoImportar('A abrir o documento…');
+  try {
+    const { nome, buf } = await I.leDocs(url, 'html', corte.signal);
+    const { texto, imagens } = I.htmlParaTexto(I.descodifica(buf));
+    if (sinal.parar) return;
+    // com imagens usa o PDF do documento, que diz o que está em cada página
+    if (imagens) { const p = await I.leDocs(url, 'pdf', corte.signal); if (!sinal.parar) await importaPdf(p.buf, nome, sinal); return; }
+    $('i-texto').value = texto; importaTexto(texto, nome);
+    if (!texto) mostraOrigem();
+  } catch {
+    if (sinal.parar) return;
+    mostraOrigem(); passoImportar(navigator.onLine ? 'Não consegui abrir este documento. No Google Docs, carrega em Partilhar e, em «Acesso geral», escolhe «Qualquer pessoa com o link». Depois tenta de novo.' : 'Sem ligação à internet.');
   } finally { if (tarefa === sinal) tarefa = null; }
 }
 async function terminaImportar(novo) {
@@ -668,11 +691,12 @@ $('f-abrir').onchange = async e => {
 };
 $('b-importar').onclick = () => { mostraOrigem(); passoImportar(''); $('importar').showModal(); };
 $('i-fecha').onclick = () => $('importar').close();
-$('importar').addEventListener('close', () => { if (tarefa) tarefa.parar = true; tarefa = null; lidas = []; $('i-paginas').replaceChildren(); });
+$('importar').addEventListener('close', () => { if (tarefa) { tarefa.parar = true; tarefa.corta?.(); } tarefa = null; lidas = []; $('i-paginas').replaceChildren(); });
 $('i-ficheiro').onchange = e => { const f = e.target.files[0]; e.target.value = ''; importaFicheiro(f); };
 $('importar').addEventListener('dragover', e => e.preventDefault());
 $('importar').addEventListener('drop', e => { e.preventDefault(); if (!$('i-origem').hidden) importaFicheiro(e.dataTransfer.files[0]); });
-$('i-continua').onclick = () => importaTexto($('i-texto').value, '');
+$('i-continua').onclick = () => (I.linkDocs($('i-texto').value) ? importaDocs($('i-texto').value) : importaTexto($('i-texto').value, ''));
+$('i-docs').hidden = noClaude; $('i-docs').onsubmit = e => { e.preventDefault(); importaDocs($('i-link').value); };
 $('i-volta').onclick = () => { mostraOrigem(); passoImportar(''); };
 $('i-cria').onclick = () => terminaImportar(true); $('i-junta').onclick = () => terminaImportar(false);
 $('procura').onsubmit = e => { e.preventDefault(); if (dedo.matches) $('palavra').blur(); procura($('palavra').value); };

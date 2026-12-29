@@ -79,7 +79,7 @@ footer{color:light-dark(#666,#a5a5a5);padding:0 max(16px,calc(50vw - 640px)) 24p
 /* importar */
 dialog{width:min(860px,calc(100vw - 24px));max-height:calc(100vh - 24px);margin:auto;border:1px solid var(--linha);border-radius:8px;background:var(--bg);color:var(--ink);padding:16px}
 dialog::backdrop{background:#0008}dialog .forte{display:inline-flex}
-.coluna{display:grid;gap:4px;margin:16px 0}dialog textarea,#i-titulo{font:inherit;color:inherit;width:100%;background:var(--bg);border:1px solid var(--linha);border-radius:6px;padding:10px 12px;resize:vertical}
+.coluna{display:grid;gap:4px;margin:16px 0}dialog textarea,#i-titulo,#i-link{font:inherit;color:inherit;width:100%;background:var(--bg);border:1px solid var(--linha);border-radius:6px;padding:10px 12px;resize:vertical}
 #i-passo:empty{display:none}
 .folha{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 16px;padding:16px 0;border-top:1px solid var(--linha)}.folha.sai>:not(.linha){opacity:.4}
 .folha .linha{grid-column:1/-1}.folha canvas{max-width:100%;max-height:200px;border:1px solid var(--linha);justify-self:start}.folha canvas.sai{opacity:.25}
@@ -92,6 +92,7 @@ dialog::backdrop{background:#0008}dialog .forte{display:inline-flex}
 #b-menu,#separadores,#atalhos,.dedo{display:none}
 @media(pointer:coarse){.dedo{display:inline}#palco .puxa{width:44px;right:-22px}#palco .puxa::after{inset:10px 18px}#palco .canto{width:48px;height:48px}}
 select,dialog label{max-width:100%}
+#i-docs .coluna{margin-bottom:4px}#i-docs .linha{flex-wrap:nowrap}#i-link{min-width:0;flex:1}#i-docs button{white-space:nowrap}
 
 /* telemóvel: uma parte de cada vez, com separadores em baixo */
 @media(max-width:679px){

@@ -101,6 +101,8 @@
   <div class="topo"><h2 id="i-tit">Importar</h2><button id="i-fecha">Fechar</button></div>
   <div id="i-origem">
     <label class="botao forte" for="i-ficheiro">Escolher PDF ou ficheiro de texto</label><input id="i-ficheiro" type="file" accept=".pdf,.txt,.md,application/pdf,text/plain" class="oculto">
+    <form id="i-docs"><label class="coluna" for="i-link">Ou cola um link do Google Docs</label><div class="linha"><input id="i-link" inputmode="url" autocomplete="off" placeholder="https://docs.google.com/document/d/…"><button>Abrir documento</button></div>
+    <p class="nota">O documento tem de estar partilhado com «Qualquer pessoa com o link».</p></form>
     <label class="coluna">Ou cola aqui o texto <textarea id="i-texto" rows="8" placeholder="Uma linha em branco separa as estrofes. Uma linha com --- muda de página."></textarea></label>
     <div class="linha"><label>Dividir <select id="i-modo"><option value="estrofe">uma estrofe por página</option><option value="duas">duas estrofes por página</option><option value="tudo">tudo numa página</option></select></label>
     <button id="i-continua">Continuar com este texto</button></div>
