@@ -6,7 +6,7 @@ const ler = f => fs.readFileSync(path.join(src, f), 'utf8').split(/\r?\n/);
 
 const PALAVRA = /^[a-zà-ÿ]+(-[a-zà-ÿ]+)*$/;
 // Fora das sugestões de um livro infantil.
-const FORA = /^(put[ao]s?|putinh|putari|merd|caralh|fod[aeiouêãõ]|fodi|cona(s|ça)?$|piça|picha|cabr(ão|ões|ona)|paneleir|broch(e|es|ista)|porn|sexo$|sexu|sex(y|os)|vagin|pénis|peni(s|an)|orgasm|masturb|prostitu|viol(ad|aç|ar|ou|a$|am$|e$|em$)|punhet|tesã|tesud|bordel|bordéi|erótic|erec|ejacul|esperm|vulva|clitóri|sodom|incest|pedófil|estupr|suicíd|suicid|genocíd|nazi|heroína$|cocaín|droga|drogad|escroto|cagalh|cag(ar|ou|ad)|bunda|boceta|buceta|viad|bicha$|bichas$|preservativ|testícul|tortur|decapit|estrangul|assassin)/;
+const FORA = /^(put[ao]s?|putinh|putari|merd|caralh|fod[aeiouêãõ]|fodi|cona(s|ça)?$|piça|picha|cabr(ão|ões|ona)|paneleir|broch(e|es|ista)|porn|sexo$|sexu|sex(y|os)|vagin|pénis|peni(s|an)|orgasm|masturb|prostitu|viol(ad|aç|ar|ou|a$|am$|e$|em$)|punhet|tesã|tesud|bordel|bordéi|erótic|erec|ejacul|esperm|vulva|clitóri|sodom|incest|pedófil|estupr|suicíd|suicid|genocíd|nazi|heroína$|cocaín|droga|drogad|escroto|cagalh|cag(ar|ou|ad)|bunda|boceta|buceta|viad|bicha$|bichas$|preservativ|testícul|tortur|decapit|estrangul|assassin|orgi(a|as|ast|ác)|trafic|tráfico|mij|copul|cópula|fornic|erot|lascív|libid|bacana(l|is)$|coit(o|os|al)$|genita|prostíb|vibrador(es)?$|camisinha|haxixe|maconh|marijuan|overdose|esquartej|esfaque|chacin|devass|tarad|mamilo|strip|peid|bosta|mamad|menstru|ovula)/;
 
 const freq = new Map();
 for (const l of ler('frequencias.tsv')) { const [w, z] = l.split('\t'); if (w) freq.set(w, +z); }

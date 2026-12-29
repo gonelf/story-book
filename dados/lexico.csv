@@ -3850,7 +3850,6 @@ limpo|43||v:limpar:p1s a::ms
 lisa|43||a:liso:fs
 lobo|43|oɔ|n::ms
 lutando|43||v:lutar:g
-maconha|43|o|n::fs
 magia|43||n::fs
 mala|43||n::fs
 maluco|43||v:malucar:p1s a::ms
@@ -4089,7 +4088,6 @@ torres|43|oɔ|v:torrar:pc2s n:torre:fp
 trabalhador|43|o|an::ms
 trabalhava|43||v:trabalhar:pi1_3s
 tradições|43||n:tradição:fp
-tráfico|43||n::ms
 tragédia|43||n::fs
 tranquilo|43||a::ms
 transformação|43||n::fs
@@ -7999,7 +7997,6 @@ torcedor|39|o|an::ms
 tornaria|39||v:tornar:c1_3s
 trabalhei|39||v:trabalhar:pp1s
 trabalharam|39||v:trabalhar:pp3p v:trabalhar:pmp3p
-traficantes|39||an:traficante:xp a::xp
 trágico|39||an::ms
 trair|39||v::inf
 transmissões|39||n:transmissão:fp
@@ -9679,7 +9676,6 @@ bonecas|37|ɛ|n:boneco:fp
 bonecos|37|ɛ|n:boneco:mp
 boné|37||n::ms
 borboletas|37|e|n:borboleta:fp
-bosta|37|ɔ|n::fs v:bostar:p3s v:bostar:i2s
 brilha|37||v:brilhar:p3s v:brilhar:i2s
 budista|37||n::xs
 budistas|37||n:budista:xp
@@ -9697,7 +9693,6 @@ cálcio|37||n::ms
 caldeira|37||n::fs v:caldeirar:p3s v:caldeirar:i2s n:caldeiro:fs
 camas|37||n:cama:fp
 camarada|37||n::xs
-camisinha|37||n::fs
 camisola|37|ɔ|n::fs
 campina|37||n::fs an:campino:fs
 canalha|37||an::xs
@@ -10848,7 +10843,6 @@ trabalhe|37||v:trabalhar:pc1_3s v:trabalhar:i3s
 traçado|37||an::ms v:traçar:ppams
 traçar|37||v::inf
 traço|37||v:traçar:p1s n::ms
-traficante|37||an::xs a::xs
 traidor|37|o|an::ms
 trajes|37||v:trajar:pc2s n:traje:mp
 transação|37||n::fs
@@ -13731,7 +13725,6 @@ membrana|35||n::fs
 memorável|35||a::xs
 mencionei|35||v:mencionar:pp1s
 mensalmente|35||r::xs
-menstruação|35||n::fs
 mentirosos|35|ɔ|an:mentiroso:mp
 mentores|35|o|n:mentor:mp
 merecemos|35|e|v:merecer:p1p v:merecer:pp1p
@@ -13742,7 +13735,6 @@ metálica|35||a:metálico:fs
 meteorologia|35||n::fs
 meti|35||v:meter:pp1s
 metragens|35||n:metragem:fp
-mijar|35||v::inf
 minimamente|35||r::xs
 ministerial|35||an::xs
 mirante|35||n::ms a::xs
@@ -14224,7 +14216,6 @@ sustentado|35||v:sustentar:ppams
 sustentação|35||n::fs
 tático|35||a::ms
 tapetes|35|e|n:tapete:mp
-tarado|35||v:tarar:ppams
 tarda|35||v:tardar:p3s v:tardar:i2s
 tarso|35||n::ms
 teatros|35||n:teatro:mp
@@ -15174,7 +15165,6 @@ escovar|34||v::inf
 escravatura|34||n::fs
 escutam|34||v:escutar:p3p
 escutem|34||v:escutar:pc3p v:escutar:i3p
-esfaqueado|34||v:esfaquear:ppams
 esforçando|34||v:esforçar:g
 espalhem|34||v:espalhar:pc3p v:espalhar:i3p
 espalharam|34||v:espalhar:pp3p v:espalhar:pmp3p
@@ -15722,7 +15712,6 @@ ordenação|34||n::fs
 ordenamento|34||n::ms
 orgânicas|34||a:orgânico:fp
 organizam|34||v:organizar:p3p
-orgia|34||n::fs
 orgulhar|34||v::inf
 orientador|34|o|an::ms
 originalidade|34||n::fs
@@ -17361,8 +17350,6 @@ gelados|33||n:gelado:mp v:gelar:ppamp
 generalização|33||n::fs
 genéticas|33||a:genético:fp
 gengibre|33||n::ms
-genital|33||a::xs
-genitais|33||a:genital:xp
 genoma|33|o|n::ms
 genuinamente|33||r:genuíno:ms
 georgiano|33||an::ms
@@ -18797,7 +18784,6 @@ calvário|32||n::ms
 camarotes|32|ɔ|n:camarote:mp
 caminhava|32||v:caminhar:pi1_3s
 caminhou|32||v:caminhar:pp3s
-camisinhas|32||n:camisinha:fp
 camisolas|32|ɔ|n:camisola:fp
 camponesa|32|e|an:camponês:fs
 campista|32||an::ms
@@ -18847,7 +18833,6 @@ cerimónias|32||n:cerimónia:fp
 certeiro|32||a::ms
 certificada|32||v:certificar:ppafs
 certificações|32||n::fp
-chacina|32||n::fs v:chacinar:p3s v:chacinar:i2s
 chamasse|32||v:chamar:pic1_3s
 chaminé|32||n::fs
 chaveiro|32||n::ms
@@ -19867,8 +19852,6 @@ malignos|32||an:maligno:mp
 maluquice|32||n::fs
 malvada|32||an:malvado:fs
 mamães|32||n:mamãe:fp
-mamilo|32||n::ms
-mamilos|32||n:mamilo:mp
 mamute|32||n::ms
 mandarim|32||n::ms
 mandamos|32||v:mandar:p1p
@@ -19881,7 +19864,6 @@ maratonas|32|o|n:maratona:fp
 marcenaria|32||n::fs
 marchando|32||v:marchar:g
 marciano|32||an::ms
-marijuana|32||n::fs
 mariposa|32|ɔ|n::fs
 marítimos|32||an:marítimo:mp
 marroquina|32||an:marroquino:fs
@@ -19902,7 +19884,6 @@ melhoram|32|oɔ|v:melhorar:p3p
 melhoraram|32||v:melhorar:pp3p v:melhorar:pmp3p
 memoráveis|32||a:memorável:xp
 meningite|32||n::fs
-menstrual|32||a::xs
 menta|32||n::fs
 mercearia|32||n::fs
 merecedor|32|o|an::ms
@@ -21536,7 +21517,6 @@ determinaram|31||v:determinar:pp3p v:determinar:pmp3p
 detonar|31||v::inf
 deusas|31||n:deusa:fp
 devaneios|31||n:devaneio:mp
-devassa|31||v:devassar:p3s v:devassar:i2s a:devasso:fs
 devir|31||n::ms v::inf
 devorar|31||v::inf
 dezassete|31|ɛ|o::xp
@@ -21686,7 +21666,6 @@ envolvi|31||v:envolver:pp1s
 enxurrada|31||n::fs v:enxurrar:ppafs
 epidemiologia|31||n::fs
 erga|31|eɛ|v:erguer:pc1_3s v:erguer:i3s
-erotismo|31||n::ms
 errante|31||a::xs
 erudito|31||an::ms
 escadarias|31||n:escadaria:fp
@@ -22219,7 +22198,6 @@ malicioso|31|o|a::ms
 malignas|31||v:malignar:p2s an:maligno:fp
 malte|31||n::ms
 malvados|31||an:malvado:mp
-mamadeira|31||n::fs
 mamã|31||n::fs
 mambo|31||n::ms
 manada|31||n::fs v:manar:ppafs
@@ -22283,9 +22261,6 @@ meteorológicos|31||a:meteorologia:mp a:meteorológico:mp
 métricas|31||a:métrico:fp
 mexem|31|eɛ|v:mexer:p3p
 mio|31||v:miar:p1s
-mija|31||n::fs v:mijar:p3s v:mijar:i2s
-mijo|31||v:mijar:p1s n::ms
-mijei|31||v:mijar:pp1s
 milagroso|31|o|a::ms
 milagrosamente|31||r::ms
 milenar|31||a::xs
@@ -22945,7 +22920,6 @@ tampão|31||n::ms
 tanga|31||n::fs v:tangar:p3s v:tangar:i2s
 tangerina|31||n::fs
 taquicardia|31||n::fs
-tarada|31||v:tarar:ppafs
 tardar|31||v::inf
 tarja|31||n::fs v:tarjar:p3s v:tarjar:i2s
 tártaro|31||an::ms
@@ -24210,7 +24184,6 @@ escurecer|30|e|v::inf
 escutava|30||v:escutar:pi1_3s
 escutaram|30||v:escutar:pp3p v:escutar:pmp3p
 escuteiros|30||an:escuteiro:mp
-esfaqueada|30||v:esfaquear:ppafs
 esfinge|30||n::fs
 esforce|30|oɔ|v:esforçar:pc1_3s v:esforçar:i3s
 esgotaram|30||v:esgotar:pp3p v:esgotar:pmp3p
@@ -24698,7 +24671,6 @@ libaneses|30|e|an:libanês:mp
 liberam|30|ɛ|v:liberar:p3p
 libertária|30||an:libertário:fs
 libertam|30|eɛ|v:libertar:p3p
-libido|30||n::ms
 lidamos|30||v:lidar:p1p
 ligasse|30||v:ligar:pic1_3s
 ligarem|30||v:ligar:fc3p
@@ -24814,7 +24786,6 @@ migrando|30||v:migrar:g
 migratório|30||a::ms
 migratória|30||a:migratório:fs
 migratórias|30||a:migratório:fp
-mijando|30||v:mijar:g
 milhar|30||o::xp
 mineiras|30||an:mineiro:fp
 minerva|30|ɛ|n::fs
@@ -26841,8 +26812,6 @@ escorregando|29||v:escorregar:g
 escreverem|29|eɛ|v:escrever:fc3p
 esculpir|29||v::inf
 esculpida|29||v:esculpir:ppafs
-esfaquear|29||v::inf
-esfaqueou|29||v:esfaquear:pp3s
 esfregue|29|ɛ|v:esfregar:pc1_3s v:esfregar:i3s
 esfria|29||v:esfriar:p3s v:esfriar:i2s
 esmagador|29|o|a::ms an::ms
@@ -28198,7 +28167,6 @@ tampas|29||n:tampa:fp v:tampar:p2s
 tangíveis|29||a::xp
 tapado|29||v:tapar:ppams
 tapeçaria|29||n::fs
-tarados|29||v:tarar:ppamp
 tarifário|29||a::ms
 tece|29|e|v:tecer:p3s v:tecer:i2s
 tecendo|29||v:tecer:g
@@ -29732,7 +29700,6 @@ hábeis|28||a:hábil:xp
 habito|28||v:habitar:p1s
 harmoniosa|28|ɔ|a:harmonioso:fs
 harmonização|28||n::fs
-haxixe|28||n::ms
 hélices|28||n:hélice:fp
 hematoma|28|o|n::ms
 hemorrágica|28||a:hemorrágico:fs
@@ -30030,7 +29997,6 @@ malheiros|28||a:malheiro:xp
 maliciosa|28|ɔ|a:malicioso:fs
 maltês|28||an::ms
 malvadas|28||an:malvado:fp
-mamada|28||n::fs v:mamar:ppafs
 manancial|28||an::xs
 mancando|28||v:mancar:g
 manequins|28||n:manequim:mp
@@ -30223,7 +30189,6 @@ oratório|28||an::ms
 orelhão|28||n::ms
 orfanatos|28||n:orfanato:mp
 organizarem|28||v:organizar:fc3p
-orgias|28||n:orgia:fp
 originar|28||v::inf
 originam|28||v:originar:p3p
 ornamental|28||a::xs
@@ -30860,7 +30825,6 @@ totalitários|28||a:totalitário:mp
 toucinho|28||n::ms
 trabalhados|28||v:trabalhar:ppamp
 tradicionalismo|28||a::xs n::ms
-trafico|28||v:traficar:p1s
 tragicamente|28||r::ms
 traí|28||v:trair:pp1s v:trair:i2p
 tramando|28||v:tramar:g
@@ -32745,7 +32709,6 @@ melhorarem|27||v:melhorar:fc3p
 melhoradas|27||v:melhorar:ppafp
 mencionava|27||v:mencionar:pi1_3s
 mendigar|27||v::inf
-menstruada|27||a::fs v:menstruar:ppafs
 mereçam|27|eɛ|v:merecer:pc3p v:merecer:i3p
 mergulhei|27||v:mergulhar:pp1s
 meridiano|27||an::ms
@@ -32763,7 +32726,6 @@ metrologia|27||n::fs
 metropolitanos|27||an:metropolitano:mp
 mexeram|27|ɛ|v:mexer:pp3p v:mexer:pmp3p
 mexidos|27||v:mexer:ppamp n::mp
-mijada|27||n::fs v:mijar:ppafs
 milanesa|27|e|an:milanês:fs
 miligramas|27||n:miligrama:mp
 militarização|27||n::fs
@@ -32921,7 +32883,6 @@ ourives|27||n::ms
 outorgado|27||v:outorgar:ppams
 ouvissem|27||v:ouvir:pic3p
 ouvirmos|27||v:ouvir:fc1p
-ovulação|27||n::fs
 pacificadores|27|o|an::mp
 padronizar|27||v::inf
 padronizadas|27||v:padronizar:ppafp
@@ -33552,7 +33513,6 @@ trabalhassem|27||v:trabalhar:pic3p
 traçada|27||v:traçar:ppafs
 tradicionalista|27||an::xs
 traduziram|27||v:traduzir:pp3p v:traduzir:pmp3p
-traficar|27||v::inf
 traiçoeiro|27||a::ms
 traiçoeira|27||a:traiçoeiro:fs
 trampa|27||n::fs
@@ -34821,7 +34781,6 @@ escureceu|26||v:escurecer:pp3s
 escurecimento|26||n::ms
 escutarem|26||v:escutar:fc3p
 escutada|26||v:escutar:ppafs
-esfaqueia|26||v:esfaquear:p3s v:esfaquear:i2s
 esfarrapada|26||v:esfarrapar:ppafs
 esfriando|26||v:esfriar:g
 esgotam|26|oɔ|v:esgotar:p3p
@@ -34847,7 +34806,6 @@ espetou|26||v:espetar:pp3s
 espiritualista|26||an::xs
 espirituoso|26|o|a::ms
 espirra|26||v:espirrar:p3s v:espirrar:i2s
-esquartejado|26||v:esquartejar:ppams
 esqueceste|26|ɛ|v:esquecer:pp2s
 esqueceria|26||v:esquecer:c1_3s
 esquente|26||v:esquentar:pc1_3s v:esquentar:i3s
@@ -35468,7 +35426,6 @@ microscópicos|26||a:microscópico:mp
 migalha|26||n::fs n:migalho:fs
 miga|26||v:migar:p3s v:migar:i2s
 migra|26||v:migrar:p3s v:migrar:i2s
-mijou|26||v:mijar:pp3s
 milésima|26||n::fs a:milésimo:fs
 miliciano|26||an::ms
 militarista|26||an::xs
@@ -36942,7 +36899,6 @@ bordada|25||v:bordar:ppafs
 bordéus|25||n::ms
 borrachas|25||n:borracha:fp
 borrifar|25||v::inf
-bostas|25|ɔ|n:bosta:fp v:bostar:p2s
 botam|25|oɔ|v:botar:p3p
 botava|25||v:botar:pi1_3s
 botija|25||n::fs
@@ -37847,7 +37803,6 @@ formaturas|25||n:formatura:fp
 formulas|25||v:formular:p2s
 fornecerão|25||v:fornecer:f3p
 fornecimentos|25||n::mp
-fornicação|25||n::fs
 forros|25|oɔ|an:forro:mp
 fortaleçam|25|eɛ|v:fortalecer:pc3p v:fortalecer:i3p
 fortalecerá|25||v:fortalecer:f3s
@@ -38325,7 +38280,6 @@ melódica|25||n::fs a:melódico:fs
 meloso|25|o|a::ms
 menciono|25|oɔ|v:mencionar:p1s
 menosprezado|25||v:menosprezar:ppams
-menstruar|25||v::inf
 mensuráveis|25||v:mensurar:pi2p a::xp
 mensuração|25||n::fs
 mentia|25||v:mentir:pi1_3s
@@ -38357,7 +38311,6 @@ microprocessador|25|o|n::ms
 microscópico|25||a::ms
 microscópios|25||n:microscópio:mp
 migas|25||v:migar:p2s n::fp
-mijam|25||v:mijar:p3p
 milagrosos|25|o|a:milagroso:mp
 milénios|25||n:milénio:mp
 milésimos|25||a:milésimo:mp
@@ -39210,8 +39163,6 @@ traçam|25||v:traçar:p3p
 traçaram|25||v:traçar:pp3p v:traçar:pmp3p
 tradicionalistas|25||an::xp an:tradicionalista:xp
 traduzia|25||v:traduzir:pi1_3s
-trafica|25||v:traficar:p3s v:traficar:i2s
-traficando|25||v:traficar:g
 traiçoeiras|25||a:traiçoeiro:fp
 tranquilizador|25|o|an::ms
 transatlântica|25||an:transatlântico:fs
@@ -39956,7 +39907,6 @@ cercavam|24||v:cercar:pi3p
 certames|24||n:certame:mp
 certificadas|24||v:certificar:ppafp
 chacais|24||n:chacal:mp
-chacinas|24||n:chacina:fp v:chacinar:p2s
 chacoalhar|24||v::inf
 chamaremos|24|e|v:chamar:f1p
 chamativa|24||a:chamativo:fs
@@ -40135,7 +40085,6 @@ cooptação|24||n::fs
 copeiro|24||n::ms
 copies|24||v:copiar:pc2s
 copiava|24||v:copiar:pi1_3s
-cópula|24||n::fs
 corada|24||v:corar:ppafs
 corça|24|ɔ|n:corço:fs
 corista|24||n::xs an::ms
@@ -41299,7 +41248,6 @@ melosa|24|o|a:meloso:fs
 melro|24|ɛ|n::ms
 menagem|24||n::fs
 menospreza|24|e|v:menosprezar:p3s v:menosprezar:i2s
-menstruais|24||v:menstruar:p2p
 mercantes|24||a:mercante:xp n:mercante:mp a::xp
 merecesse|24|ɛ|v:merecer:pic1_3s
 merecidas|24||v:merecer:ppafp
@@ -43711,7 +43659,6 @@ escultora|23|o|an:escultura:ms
 escutai|23||v:escutar:i2p
 escutasse|23||v:escutar:pic1_3s
 escutadas|23||v:escutar:ppafp
-esfaqueamento|23||n::ms
 esfolado|23||v:esfolar:ppams
 esfomeado|23||v:esfomear:ppams
 esfomeada|23||v:esfomear:ppafs
@@ -43746,7 +43693,6 @@ espumar|23||v::inf
 espumando|23||v:espumar:g
 espúrio|23||a::ms
 esquadro|23||v:esquadrar:p1s n::ms
-esquartejar|23||v::inf
 esquecerão|23||v:esquecer:f3p
 esquecimentos|23||n::mp
 esqueléticas|23||a:esquelético:fp
@@ -44334,7 +44280,6 @@ lhos|23|oɔ|v:lho:mp
 liberamos|23||v:liberar:p1p
 libertaria|23||v:libertar:c1_3s
 libertina|23||an:libertino:fs
-libidinoso|23|o|a::ms
 licitar|23||v::inf
 licitado|23||v:licitar:ppams
 lidem|23||v:lidar:pc3p v:lidar:i3p
@@ -45360,7 +45305,6 @@ tajiques|23||an:tajique:mp
 talher|23|ɛ|n::ms
 tamancos|23||n:tamanco:mp
 tapou|23||v:tapar:pp3s
-taradas|23||v:tarar:ppafp
 tardo|23||v:tardar:p1s
 tardaram|23||v:tardar:pp3p v:tardar:pmp3p
 tarifária|23||a:tarifário:fs
@@ -46540,7 +46484,6 @@ copeira|22||n::fs n:copeiro:fs
 copiem|22||v:copiar:pc3p v:copiar:i3p
 copinhos|22||n:copo:dim
 copra|22|ɔ|n::fs
-copular|22||v::inf
 coradas|22||v:corar:ppafp
 coroamento|22||n::ms
 coronhada|22||n::fs
@@ -46780,8 +46723,6 @@ detonados|22||v:detonar:ppamp
 detonadores|22|o|an::mp
 deturpar|22||v::inf
 deturpado|22||v:deturpar:ppams
-devasso|22||v:devassar:p1s a::ms
-devassidão|22||n::fs
 devera|22|ɛ|v:dever:pmp1_3s
 deverás|22||v:dever:f2s
 devolveremos|22|e|v:devolver:f1p
@@ -47066,7 +47007,6 @@ escutismo|22||n::xs n::ms
 escutavam|22||v:escutar:pi3p
 escutados|22||v:escutar:ppamp
 escuteiro|22||an::ms
-esfaquearam|22||v:esfaquear:pp3p v:esfaquear:pmp3p
 esféricas|22||a:esférico:fp
 esfola|22|ɔ|v:esfolar:p3s v:esfolar:i2s
 esforçarem|22||v:esforçar:fc3p
@@ -47747,7 +47687,6 @@ largasse|22||v:largar:pic1_3s
 largarem|22||v:largar:fc3p
 larguras|22||n:largura:fp
 lascados|22||v:lascar:ppamp
-lascívia|22||n::ms
 lascivo|22||a::ms
 lassa|22||v:lassar:p3s v:lassar:i2s
 lastima|22||v:lastimar:p3s v:lastimar:i2s
@@ -47915,7 +47854,6 @@ mexidas|22||v:mexer:ppafp
 miado|22||n::ms v:miar:ppams
 mie|22||v:miar:pc1_3s v:miar:i3s
 microrganismo|22||n::ms
-mijado|22||v:mijar:ppams
 milhos|22||n:milho:mp
 militarizado|22||v:militarizar:ppams
 minados|22||v:minar:ppamp
@@ -48868,8 +48806,6 @@ trabalhas|22||v:trabalhar:p2s
 trabalhemos|22|e|v:trabalhar:pc1p v:trabalhar:i1p
 trabalhosa|22|o|a:trabalhoso:fs
 tracei|22||v:traçar:pp1s
-traficava|22||v:traficar:pi1_3s
-traficadas|22||v:traficar:ppafp
 traio|22||v:trair:p1s
 traíras|22||v:trair:pmp2s
 tramam|22||v:tramar:p3p
@@ -50552,7 +50488,6 @@ escunas|21||n:escuna:fp
 escurecida|21||v:escurecer:ppafs
 escuso|21||v:escusar:p1s
 escutaria|21||v:escutar:c1_3s
-esfaqueando|21||v:esfaquear:g
 esfarrapado|21||v:esfarrapar:ppams
 esféricos|21||a:esférico:mp
 esfolada|21||v:esfolar:ppafs
@@ -50595,9 +50530,6 @@ espreguiçadeira|21||n::fs
 espreitam|21||v:espreitar:p3p
 espremidos|21||v:espremer:ppamp
 espúria|21||a:espúrio:fs
-esquartejou|21||v:esquartejar:pp3s
-esquartejada|21||v:esquartejar:ppafs
-esquartejados|21||v:esquartejar:ppamp
 esqueciam|21||v:esquecer:pi3p
 esqueceres|21|eɛ|v:esquecer:fc2s
 esquentada|21||n::fs v:esquentar:ppafs
@@ -51319,7 +51251,6 @@ malhão|21||n::ms
 malhados|21||v:malhar:ppamp
 maltrapilho|21||an::ms
 malvadeza|21|e|n::fs
-mamadas|21||v:mamar:ppafp
 maneio|21||n::ms
 maneirismo|21||n::ms a::ms
 maneta|21|e|an::xs
@@ -53796,7 +53727,6 @@ determinem|20||v:determinar:pc3p v:determinar:i3p
 determinaria|20||v:determinar:c1_3s
 deteste|20|ɛ|v:detestar:pc1_3s v:detestar:i3s
 detestando|20||v:detestar:g
-devassos|20||a:devasso:mp
 devolvessem|20|ɛ|v:devolver:pic3p
 devotou|20||v:devotar:pp3s
 diagnósticas|20||n:diagnóstico:fp
@@ -54151,7 +54081,6 @@ espira|20||n::fs
 espirrei|20||v:espirrar:pp1s
 esplendores|20|o|n:esplendor:mp
 espúrios|20||a:espúrio:mp
-esquartejamento|20||n::ms
 esquecessem|20|ɛ|v:esquecer:pic3p
 esquento|20||v:esquentar:p1s
 esquentei|20||v:esquentar:pp1s
@@ -54825,7 +54754,6 @@ malhou|20||v:malhar:pp3s
 malhadas|20||v:malhar:ppafp
 malogrado|20||v:malograr:ppams
 maltrate|20||v:maltratar:pc1_3s v:maltratar:i3s
-mamado|20||v:mamar:ppams
 manes|20||v:manar:pc2s
 mancadas|20||v:mancar:ppafp
 mandarins|20||n:mandarim:mp
@@ -54887,8 +54815,6 @@ melros|20|ɛ|n:melro:mp
 memorialista|20||an::xs n::xs
 menosprezou|20||v:menosprezar:pp3s
 mensageiras|20||an:mensageiro:fp
-menstruei|20||v:menstruar:pp1s
-menstruou|20||v:menstruar:pp3s
 mensura|20||n::fs v:mensurar:p3s v:mensurar:i2s
 mensurado|20||v:mensurar:ppams
 mentalização|20||n::fs
@@ -54917,7 +54843,6 @@ miando|20||v:miar:g
 microbiano|20||a::ms
 microbiológica|20||a:microbiologia:fs
 microcosmos|20|ɔ|n:microcosmo:mp
-mijão|20||a::ms
 milanês|20||an::ms
 militarizadas|20||v:militarizar:ppafp
 mimetismo|20||n::ms
@@ -55092,7 +55017,6 @@ ousasse|20||v:ousar:pic1_3s
 ousando|20||v:ousar:g
 outonal|20||a::xs
 ovariano|20||a::ms
-ovular|20||a::xs
 oxidada|20||v:oxidar:ppafs
 oxigenar|20||v::inf
 ozone|20|ɔ|v:ozonar:pc1_3s v:ozonar:i3s n::ms
@@ -58437,7 +58361,6 @@ levássemos|19||v:levar:pic1p
 libelinha|19||n::fs
 libertamos|19||v:libertar:p1p
 libertarmos|19||v:libertar:fc1p
-libidinosos|19|o|a:libidinoso:mp
 liceal|19||a::xs
 lidador|19|o|an::ms
 lideramos|19||v:liderar:p1p
@@ -58549,8 +58472,6 @@ memorize|19||v:memorizar:pc1_3s v:memorizar:i3s
 mencionarei|19||v:mencionar:f1s
 mencionasse|19||v:mencionar:pic1_3s
 mendicidade|19||n::fs
-menstrua|19||v:menstruar:p3s v:menstruar:i2s
-menstruando|19||v:menstruar:g
 mentalize|19||v:mentalizar:pc1_3s v:mentalizar:i3s
 mentalizando|19||v:mentalizar:g
 merecerá|19||v:merecer:f3s
@@ -58569,8 +58490,6 @@ micra|19||n::fs
 microbianos|19||a:microbiano:mp
 microfilmes|19||n:microfilme:fp
 migrem|19||v:migrar:pc3p v:migrar:i3p
-mijas|19||v:mijar:p2s
-mijava|19||v:mijar:pi1_3s
 miligrama|19||n::ms
 milissegundo|19||n::ms
 mimou|19||v:mimar:pp3s
@@ -59681,7 +59600,6 @@ traçava|19||v:traçar:pi1_3s
 traçador|19|o|an::ms
 traduzisse|19||v:traduzir:pic1_3s
 traduziria|19||v:traduzir:c1_3s
-traficada|19||v:traficar:ppafs
 traineira|19||n::fs
 trairão|19||v:trair:f3p
 trajada|19||v:trajar:ppafs
@@ -60893,7 +60811,6 @@ cooptados|18||v:cooptar:ppamp
 coordeno|18|e|v:coordenar:p1s
 coordene|18|ɛ|v:coordenar:pc1_3s v:coordenar:i3s
 copistas|18||an::mp
-copulando|18||v:copular:g
 coreográficas|18||a:coreografia:fp
 corneteiros|18||n:corneteiro:mp
 coronhadas|18||n:coronhada:fp
@@ -61186,7 +61103,6 @@ desvincula|18||v:desvincular:p3s v:desvincular:i2s
 determinarmos|18||v:determinar:fc1p
 detestas|18|ɛ|v:detestar:p2s
 deturpou|18||v:deturpar:pp3s
-devassas|18||v:devassar:p2s a:devasso:fp
 devastam|18||v:devastar:p3p
 devastações|18||n::fp
 diabéticas|18||an:diabético:fp
@@ -61495,7 +61411,6 @@ erguesse|18|ɛ|v:erguer:pic1_3s
 erigidas|18||v:erigir:ppafp
 ermidas|18||n:ermida:fp
 erosivo|18||a::ms
-erotização|18||n::fs
 erres|18|eɛ|v:errar:pc2s
 errarmos|18||v:errar:fc1p
 erráticas|18||a:errático:fp
@@ -61545,7 +61460,6 @@ escurecidos|18||v:escurecer:ppamp
 escusam|18||v:escusar:p3p
 escutará|18||v:escutar:f3s
 escutassem|18||v:escutar:pic3p
-esfaqueados|18||v:esfaquear:ppamp
 esfarela|18|ɛ|v:esfarelar:p3s v:esfarelar:i2s
 esfarrapados|18||v:esfarrapar:ppamp
 esferográficas|18||n:esferográfica:fp
@@ -61590,7 +61504,6 @@ espreite|18||v:espreitar:pc1_3s v:espreitar:i3s
 espreitava|18||v:espreitar:pi1_3s
 espremidas|18||v:espremer:ppafp
 espumosa|18|o|an:espumoso:fs
-esquarteja|18|eɛ|v:esquartejar:p3s v:esquartejar:i2s
 esquentador|18|o|n::ms an::ms
 esquentava|18||v:esquentar:pi1_3s
 esquentaram|18||v:esquentar:pp3p v:esquentar:pmp3p
@@ -61838,7 +61751,6 @@ fórmica|18||n::fs a:fórmico:fs
 fórmico|18||a::ms
 formigar|18||v::inf
 formulam|18||v:formular:p3p
-fornicar|18||v::inf
 forreta|18|e|n::xs
 fortaleço|18|eɛ|v:fortalecer:p1s
 fortaleceria|18||v:fortalecer:c1_3s
@@ -62471,9 +62383,6 @@ memorizando|18||v:memorizar:g
 mencionarem|18||v:mencionar:fc3p
 meninice|18||n::fs
 menir|18||n::ms
-menstruadas|18||a:menstruada:fp v:menstruar:ppafp
-menstruam|18||v:menstruar:p3p
-menstruado|18||v:menstruar:ppams
 mensurada|18||v:mensurar:ppafs
 merecessem|18|ɛ|v:merecer:pic3p
 merendeiras|18||an:merendeiro:fp
@@ -64922,9 +64831,6 @@ copiadores|17|o|an::mp
 copioso|17|o|a::ms
 copiosas|17|ɔ|a:copioso:fp
 coproduções|17||n:coprodução:fp
-copula|17||v:copular:p3s v:copular:i2s
-copulam|17||v:copular:p3p
-copulação|17||n::fs
 coras|17|o|v:corar:p2s
 corei|17||v:corar:pp1s
 cordados|17||a:cordado:mp n::mp
@@ -65244,7 +65150,6 @@ detonava|17||v:detonar:pi1_3s
 deturpa|17||v:deturpar:p3s v:deturpar:i2s
 deturpados|17||v:deturpar:ppamp
 deturpadas|17||v:deturpar:ppafp
-devassar|17||v::inf
 devesa|17|e|n::fs
 devoluto|17||a::ms
 devolverei|17||v:devolver:f1s
@@ -65575,7 +65480,6 @@ escutista|17||an::xs a::xs
 escutarei|17||v:escutar:f1s
 esfacelado|17||v:esfacelar:ppams
 esfacelamento|17||n::ms
-esfaqueadas|17||v:esfaquear:ppafp
 esfarelando|17||v:esfarelar:g
 esfolei|17||v:esfolar:pp1s
 esfolados|17||v:esfolar:ppamp
@@ -66332,7 +66236,6 @@ levianos|17||an:leviano:xp
 libações|17||n:libação:mp
 libério|17||an::ms
 libertações|17||n::fp
-libidinosa|17|o|a:libidinoso:fs
 licenciei|17||v:licenciar:pp1s
 licitude|17||n::fs
 ligaste|17||v:ligar:pp2s
@@ -66462,7 +66365,6 @@ melodramáticos|17||a:melodramático:mp
 mendeliana|17||n::fs
 meningites|17||n:meningite:fp
 menosprezados|17||v:menosprezar:ppamp
-menstruações|17||n::fp
 mensurados|17||v:mensurar:ppamp
 mentecaptos|17||an:mentecapto:mp
 mentiam|17||v:mentir:pi3p
@@ -66489,9 +66391,6 @@ microbiológicas|17||a:microbiologia:fp
 migrei|17||v:migrar:pp1s
 migrados|17||v:migrar:ppamp
 miguelistas|17||an:miguelista:xp
-mijona|17|o|a:mijão:fs a::ms
-mije|17||v:mijar:pc1_3s v:mijar:i3s
-mijares|17||v:mijar:fc2s
 milaneses|17|e|an:milanês:mp
 milhafre|17||n::ms
 miliário|17||a::ms
@@ -68692,7 +68591,6 @@ cerimonioso|16|o|a::ms
 certificarmos|16||v:certificar:fc1p
 cervejeiras|16||n:cervejeira:fp
 cessaria|16||v:cessar:c1_3s
-chacinados|16||v:chacinar:ppamp
 chagado|16||v:chagar:ppams
 chamarás|16||v:chamar:f2s
 chamuscada|16||n::fs v:chamuscar:ppafs
@@ -70498,7 +70396,6 @@ miasmas|16||n:miasma:mp
 microfilmagem|16||n::fs
 microflora|16|o|n::fs
 microfonia|16||n::fs
-mijaram|16||v:mijar:pp3p v:mijar:pmp3p
 miliários|16||a:miliário:mp
 miliciana|16||an:miliciano:fs
 militâncias|16||n:militância:fp
@@ -71596,10 +71493,6 @@ traçarmos|16||v:traçar:fc1p
 traçadores|16|o|an::mp
 tracejadas|16||v:tracejar:ppafp
 tradicionalidade|16||n::fs a::xs
-traficam|16||v:traficar:p3p
-traficou|16||v:traficar:pp3s
-traficados|16||v:traficar:ppamp
-tráficos|16||n:tráfico:mp
 tragando|16||v:tragar:g
 trajadas|16||v:trajar:ppafp
 tramava|16||v:tramar:pi1_3s
@@ -73604,7 +73497,6 @@ escudetes|15|e|n:escudete:mp
 esculpem|15||v:esculpir:p3p
 escurecerá|15||v:escurecer:f3s
 escutara|15||v:escutar:pmp1_3s
-esfaqueiam|15||v:esfaquear:p3p
 esfarelar|15||v::inf
 esforces|15|oɔ|v:esforçar:pc2s
 esforcemos|15|e|v:esforçar:pc1p v:esforçar:i1p
@@ -74501,7 +74393,6 @@ mencionaremos|15|e|v:mencionar:f1p
 meniscos|15||n:menisco:mp
 menosprezava|15||v:menosprezar:pi1_3s
 menosprezadas|15||v:menosprezar:ppafp
-menstruo|15||v:menstruar:p1s
 mensurando|15||v:mensurar:g
 mentaliza|15||v:mentalizar:p3s v:mentalizar:i2s
 mercadora|15|o|an::fs
@@ -76747,7 +76638,6 @@ cessassem|14||v:cessar:pic3p
 cessadas|14||v:cessar:ppafp
 cestarias|14||n:cestaria:fp
 cetáceo|14||an::ms
-chacinar|14||v::inf
 chacoalhou|14||v:chacoalhar:pp3s
 chagaram|14||v:chagar:pp3p v:chagar:pmp3p
 chamastes|14||v:chamar:pp2p
@@ -77031,7 +76921,6 @@ coordenei|14||v:coordenar:pp1s
 coordenarem|14||v:coordenar:fc3p
 coordenaria|14||v:coordenar:c1_3s
 copropriedade|14||n::fs
-cópulas|14||n:cópula:fp
 corço|14|o|n::ms
 corcovas|14|ɔ|v:corcovar:p2s
 cordado|14||a::ms
@@ -77720,7 +77609,6 @@ escutávamos|14||v:escutar:pi1p
 escutaste|14||v:escutar:pp2s
 escutaremos|14|e|v:escutar:f1p
 esdrúxulos|14||an:esdrúxulo:mp
-esfaqueamentos|14||n::mp
 esfarelado|14||v:esfarelar:ppams
 esfericidade|14||n::fs
 esfole|14|ɔ|v:esfolar:pc1_3s v:esfolar:i3s
@@ -77762,9 +77650,6 @@ espreitador|14|o|an::ms
 espremia|14||v:espremer:pi1_3s
 espumam|14||v:espumar:p3p
 espumado|14||v:espumar:ppams
-esquartejaram|14||v:esquartejar:pp3p v:esquartejar:pmp3p
-esquartejando|14||v:esquartejar:g
-esquartejadas|14||v:esquartejar:ppafp
 esquematismo|14||n::ms
 esquematiza|14||v:esquematizar:p3s v:esquematizar:i2s
 esquematizando|14||v:esquematizar:g
@@ -77989,7 +77874,6 @@ foreiro|14||a::ms
 formemos|14|e|v:formar:pc1p v:formar:i1p
 formate|14||v:formatar:pc1_3s v:formatar:i3s
 formataram|14||v:formatar:pp3p v:formatar:pmp3p
-fornicadores|14|o|an::mp
 fortalecermos|14|eɛ|v:fortalecer:fc1p
 fortificaram|14||v:fortificar:pp3p v:fortificar:pmp3p
 fosfatados|14||v:fosfatar:ppamp
@@ -79733,7 +79617,6 @@ traçavam|14||v:traçar:pi3p
 tratorista|14||n::xs
 traduzirá|14||v:traduzir:f3s
 traduzível|14||a::xs
-traficado|14||v:traficar:ppams
 trafulha|14||an::xs
 tralho|14||v:tralhar:p1s
 trambolhão|14||n::ms
@@ -80779,7 +80662,6 @@ cerceia|13||v:cercear:p3s v:cercear:i2s
 cerraram|13||v:cerrar:pp3p v:cerrar:pmp3p
 certificador|13|o|an::ms
 certificasse|13||v:certificar:pic1_3s
-chacinaram|13||v:chacinar:pp3p v:chacinar:pmp3p
 chacoalhado|13||v:chacoalhar:ppams
 chafurdam|13||v:chafurdar:p3p
 chancelas|13|ɛ|n:chancela:fp v:chancelar:p2s
@@ -81747,7 +81629,6 @@ esfacelar|13||v::inf
 esfacelou|13||v:esfacelar:pp3s
 esfacelando|13||v:esfacelar:g
 esfacelada|13||v:esfacelar:ppafs
-esfaqueio|13||v:esfaquear:p1s
 esfarelada|13||v:esfarelar:ppafs
 esfolam|13|oɔ|v:esfolar:p3p
 esforçai|13||v:esforçar:i2p
@@ -82052,7 +81933,6 @@ formulamos|13||v:formular:p1p
 formulava|13||v:formular:pi1_3s
 formularem|13||v:formular:fc3p
 fornecera|13|ɛ|v:fornecer:pmp1_3s
-fornicando|13||v:fornicar:g
 forras|13|oɔ|v:forrar:p2s
 forrou|13||v:forrar:pp3s
 forrações|13||n::fp
@@ -82696,8 +82576,6 @@ migueis|13||v:migar:pc2p
 migre|13||v:migrar:pc1_3s v:migrar:i3s
 migrassem|13||v:migrar:pic3p
 migradores|13|o|an::mp
-mijões|13||a:mijão:mp
-mijem|13||v:mijar:pc3p v:mijar:i3p
 milanesas|13|e|an:milanês:fp
 milésimas|13||n:milésima:fp a:milésimo:fp
 miliamperes|13|eɛ|n:miliampere:mp
@@ -83868,7 +83746,6 @@ tosquiados|13||v:tosquiar:ppamp
 toxicomania|13||n::fs
 traçaremos|13|e|v:traçar:f1p
 traçaria|13||v:traçar:c1_3s
-traficavam|13||v:traficar:pi3p
 trafulhices|13||n:trafulhice:fp
 traguei|13||v:tragar:pp1s
 traíste|13||v:trair:pp2s
@@ -84754,7 +84631,6 @@ borgonhês|12||an::ms
 borrifados|12||v:borrifar:ppamp
 borrifadores|12|o|an::mp
 bósnias|12||an:bósnio:fp
-bostar|12||v::inf
 botassem|12||v:botar:pic3p
 botins|12||n:botim:mp
 bradado|12||v:bradar:ppams
@@ -84910,7 +84786,6 @@ cessariam|12||v:cessar:c3p
 cessados|12||v:cessar:ppamp
 cesura|12||n::fs
 cetra|12|ɛ|n::fs
-chacinadas|12||v:chacinar:ppafp
 chagava|12||v:chagar:pi1_3s
 chagou|12||v:chagar:pp3s
 chameis|12||v:chamar:pc2p
@@ -85513,7 +85388,6 @@ determinassem|12||v:determinar:pic3p
 detonavam|12||v:detonar:pi3p
 detonaria|12||v:detonar:c1_3s
 devaneando|12||v:devanear:g
-devassado|12||v:devassar:ppams
 devíeis|12||v:dever:pi2p
 deveríeis|12||v:dever:c2p
 devesas|12|e|n:devesa:fp
@@ -85903,9 +85777,6 @@ escuda|12||v:escudar:p3s v:escudar:i2s
 escureci|12||v:escurecer:pp1s
 escurecesse|12|ɛ|v:escurecer:pic1_3s
 escutarão|12||v:escutar:f3p
-esfaqueador|12|o|an::ms
-esfaqueava|12||v:esfaquear:pi1_3s
-esfaqueei|12||v:esfaquear:pp1s
 esfolava|12||v:esfolar:pi1_3s
 esfoladas|12||v:esfolar:ppafp
 esforçaste|12||v:esforçar:pp2s
@@ -86659,7 +86530,6 @@ levezinha|12||a:leve:dim a:leve:fs
 lexicógrafo|12||an:lexicografia:ms
 lexicógrafos|12||an:lexicografia:mp
 liberatório|12||a::ms
-libidinosas|12|o|a:libidinoso:fp
 licenciosa|12|ɔ|a:licencioso:fs
 licitas|12||v:licitar:p2s
 lidemos|12|e|v:lidar:pc1p v:lidar:i1p
@@ -86726,7 +86596,6 @@ malfeitorias|12||n:malfeitoria:fp
 malogrou|12||v:malograr:pp3s
 mamem|12||v:mamar:pc3p v:mamar:i3p
 mamasse|12||v:mamar:pic1_3s
-mamados|12||v:mamar:ppamp
 mamilar|12||a::xs
 mamuda|12||a:mamudo:fs
 manchará|12||v:manchar:f3s
@@ -86814,9 +86683,6 @@ migrarão|12||v:migrar:f3p
 migraria|12||v:migrar:c1_3s
 migrada|12||v:migrar:ppafs
 migradas|12||v:migrar:ppafp
-mijarem|12||v:mijar:fc3p
-mijadas|12||v:mijar:ppafp
-mijinha|12||n::fs
 milenaristas|12||an::xp
 militarizados|12||v:militarizar:ppamp
 militavam|12||v:militar:pi3p
@@ -89093,8 +88959,6 @@ cerquinho|11||n::ms
 cerram|11|eɛ|v:cerrar:p3p
 cessarei|11||v:cessar:f1s
 cetins|11||an:cetim:mp
-chacinando|11||v:chacinar:g
-chacinada|11||v:chacinar:ppafs
 chacoalho|11||v:chacoalhar:p1s
 chafarica|11||n::fs
 chamássemos|11||v:chamar:pic1p
@@ -89665,7 +89529,6 @@ detonamos|11||v:detonar:p1p
 detonará|11||v:detonar:f3s
 detração|11||n::fs
 devanear|11||v::inf
-devassada|11||v:devassar:ppafs
 devastavam|11||v:devastar:pi3p
 devastei|11||v:devastar:pp1s
 devastaria|11||v:devastar:c1_3s
@@ -90117,7 +89980,6 @@ espreitado|11||v:espreitar:ppams
 espumava|11||v:espumar:pi1_3s
 esquadrinhou|11||v:esquadrinhar:pp3s
 esquadrinhando|11||v:esquadrinhar:g
-esquartejava|11||v:esquartejar:pi1_3s
 esquecíamos|11||v:esquecer:pi1p
 esquecestes|11|ɛ|v:esquecer:pp2p
 esquematizou|11||v:esquematizar:pp3s
@@ -90859,7 +90721,6 @@ lexicográfica|11||a:lexicografia:fs
 liberara|11||v:liberar:pmp1_3s
 liberarão|11||v:liberar:f3p
 libertemos|11|e|v:libertar:pc1p v:libertar:i1p
-libidinagem|11||n::fs
 licenciandos|11||n:licenciando:mp
 licenciante|11||a::xs
 lidaremos|11|e|v:lidar:f1p
@@ -90974,7 +90835,6 @@ mendiguei|11||v:mendigar:pp1s
 meneio|11||v:menear:p1s n::ms
 menosprezamos|11||v:menosprezar:p1p
 menosprezavam|11||v:menosprezar:pi3p
-menstruava|11||v:menstruar:pi1_3s
 mentalizem|11||v:mentalizar:pc3p v:mentalizar:i3p
 merecera|11|ɛ|v:merecer:pmp1_3s
 mesure|11||v:mesurar:pc1_3s v:mesurar:i3s
@@ -91182,7 +91042,6 @@ ousarão|11||v:ousar:f3p
 outorgantes|11||an:outorgante:xp a::xp
 ovacionaram|11||v:ovacionar:pp3p v:ovacionar:pmp3p
 ovando|11||v:ovar:g
-ovulações|11||n::fp
 oxigenou|11||v:oxigenar:pp3s
 ozonização|11||n::fs
 pacificaram|11||v:pacificar:pp3p v:pacificar:pmp3p
@@ -93143,7 +93002,6 @@ escorrerá|10||v:escorrer:f3s
 escravizarem|10||v:escravizar:fc3p
 escurecerem|10|eɛ|v:escurecer:fc3p
 escusando|10||v:escusar:g
-esfaqueie|10||v:esfaquear:pc1_3s v:esfaquear:i3s
 esfolador|10|o|an::ms
 esforçasses|10||v:esforçar:pic2s
 esfregaria|10||v:esfregar:c1_3s
@@ -93248,7 +93106,6 @@ fôlegos|10||n:fôlego:mp
 fomentaria|10||v:fomentar:c1_3s
 formalizei|10||v:formalizar:pp1s
 formai|10||v:formar:i2p
-fornicador|10|o|an::ms
 fortalecerei|10||v:fortalecer:f1s
 fosforoso|10|o|a::ms
 fotoquímicas|10||a:fotoquímico:fp
@@ -93423,7 +93280,6 @@ legendo|10||v:legendar:p1s
 legitimasse|10||v:legitimar:pic1_3s
 lembrámos|10||v:lembrar:pp1p
 lépida|10||a:lépido:fs
-libidos|10||n:libido:mp
 licitador|10|o|an::ms
 limaram|10||v:limar:pp3p v:limar:pmp3p
 limitaste|10||v:limitar:pp2s
@@ -93941,7 +93797,6 @@ toxicidades|10||n:toxicidade:fp
 trabalhais|10||v:trabalhar:p2p
 trabalhai|10||v:trabalhar:i2p
 trabalharíamos|10||v:trabalhar:c1p
-traficaram|10||v:traficar:pp3p v:traficar:pmp3p
 transbordará|10||v:transbordar:f3s
 transcendentalista|10||an::xs
 transcendemos|10|e|v:transcender:p1p v:transcender:pp1p
@@ -95570,7 +95425,6 @@ coparticipar|0||v::inf
 copázio|0||n::ms
 copiosidade|0||n::fs
 coprófago|0||a::ms
-copulativo|0||a::ms
 coradouro|0||n::ms
 coraleira|0||n::fs
 coraleiro|0||a::ms
@@ -97501,7 +97355,6 @@ malquisto|0||a::ms
 malucar|0||v::inf
 maluquear|0||v::inf
 malventuroso|0|o|a::ms
-mamadura|0||n::fs
 mamal|0||a::xs
 mamalhudo|0||a::ms
 mamiforme|0|ɔ|a::xs
@@ -97642,10 +97495,6 @@ migalhice|0||n::fs
 migalho|0||n::ms
 migar|0||v::inf
 miguelismo|0||n::ms
-mijadeira|0||n::fs
-mijadeiro|0||n::ms
-mijadouro|0||n::ms
-mijoca|0|ɔ|n::fs
 mil-folhas|0|oɔ|n::fs
 milhal|0||n::ms
 milharada|0||n::fs
@@ -99199,7 +99048,6 @@ toucar|0||v::inf
 toutiço|0||n::ms
 toxicose|0|ɔ|n::fs
 tracejar|0||v::inf
-traficância|0||n::fs
 trajetor|0|o|an::ms
 tralhar|0||v::inf
 trambolhada|0||n::fs

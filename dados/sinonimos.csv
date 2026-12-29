@@ -421,7 +421,7 @@ aborrecer|-|sacanear|chingar
 aborrecer|v|encher|incomodar|odiar|perseguir|ofender|magoar|irritar|chatear|esquentar|cansar|contrariar|desconfiar|atormentar|moer|massacrar|detestar|molestar|enjoar|torrar|desagradar|fartar|renegar|desprazer|amaldiçoar|amolar|infernizar|importunar|saturar|zangar|desgostar|entediar|judiar|azucrinar|amuar|maçar|fatigar|abominar|escamar|frigir|enojar|encabular|enfadar|apoquentar|execrar|abodegar|narcotizar|morrinhar|enfezar|infernar|aborrir|desquerer|enquizilar|desamar|arrenegar|enfarar|arreliar|aperrear|cacetear|causticar|descontentar
 aborrecido|-|tiririca|cabreado|esplenético
 aborrecido|a|triste|cansado|chato|irritado|maldito|entediado|entediante|descontente|saturado|tedioso|enojado|maçante|enfadonho|desgostoso|fastidioso|enfadado|maçador|enfastiado|soporífero|soporativo|enfastiante|aborrido
-aborrecimento|-|fornicação|spleen|incomodidade|estucha|impingidela|infernação
+aborrecimento|-|spleen|incomodidade|estucha|impingidela|infernação
 aborrecimento|n|nojo|tédio|aversão|abominação|repugnância|zanga|contrariedade|maçada|saciedade|displicência|enfado|amolação|importunação|fastio|quizila|aborrimento|agastamento
 aborrecível|a|detestável|aborrível
 aborregado|-|acarneirado
@@ -751,7 +751,7 @@ acarretar|v|trazer|promover|produzir|levantar|causar|determinar|conduzir|provoca
 acará|n|acarajé
 acarídeo|-|acarinos
 acasalado|-|emparelhado|jungido|irmanado
-acasalar|v|juntar|cruzar|ajuntar|copular|emparelhar|abarregar|amancebar|concubinar|amigar|amasiar
+acasalar|v|juntar|cruzar|ajuntar|emparelhar|abarregar|amancebar|concubinar|amigar|amasiar
 acasernar|-|aquartelar
 acaso|-|nacibo
 acaso|n|caso|sorte|destino|acidente|aventura|coincidência|fortuna|ventura|contingência|casualidade|eventualidade|vicissitude|adrego
@@ -1218,7 +1218,6 @@ actínia|-|anémona-do-mar
 acuado|a|acossado
 acuamento|n|acuo
 acuar|v|recuar|encurralar|acurralar|encantoar
-acuchilar|-|esfaquear
 acudido|-|ajudado|auxiliado|socorrido
 acudir|v|ajudar|vir|responder|correr|atender|ocorrer|valer|concorrer|obedecer|prover|suprir|providenciar|assaltar|socorrer|remediar|convergir|despontar|acorrer|afluir|refluir|redarguir|contravir|retorquir
 acuidade|n|relevância|penetração|perspicácia|fineza|agudeza
@@ -1692,7 +1691,6 @@ afanar|v|trabalhar|tomar|tirar|comer|matar|lidar|bater|roubar|mexer|limpar|arran
 afandangado|-|acanalhado
 afanoso|a|trabalhoso|penoso|custoso|laborioso|operoso|pressuroso
 afano|n|afã
-afaquear|v|esfaquear
 afasia|n|afemia
 afastado|a|aberto|distante|retirado|isolado|remoto|ausente|alheio|longínquo|alongado|apartado|arredado|semoto|desconvizinho
 afastamento|-|desvizinhança
@@ -2486,14 +2484,14 @@ alcatruzar|v|curvar|arquear|alombar
 alcatruz|-|botifarras
 alcatruz|n|caçamba
 alcatrão|n|asfalto|piche|pez
-alcavala|-|alvíssaras|traficância
+alcavala|-|alvíssaras
 alcaçaria|n|alcácer
 alcaçuz|n|regoliz|raiz-doce
 alceamento|-|alçação
 alce|n|grã-besta
 alcióneo|-|agradável|sereno
 alcoiceiro|n|alcouceiro
-alcoice|n|prostíbulo|lupanar|alcouce
+alcoice|n|lupanar|alcouce
 alcoolato|-|alquilato
 alcoolismo|-|enolismo
 alcoolista|n|alcoólatra|alcoólico
@@ -2502,7 +2500,7 @@ alcoolizar|-|etilizar
 alcoolizar|v|afogar|alegrar|embebedar|embriagar|encharcar|toldar|avinhar|enfrascar|inebriar
 alcorraz|-|choupa
 alcouceiro|n|alcoiceiro
-alcouce|n|prostíbulo|lupanar|alcoice
+alcouce|n|lupanar|alcoice
 alcova|n|câmara|esconderijo
 alcovista|n|farante
 alcovitar|v|fofocar|bisbilhotar|intrigar|fuxicar|coscuvilhar|zarelhar|futricar|mexericar
@@ -2769,7 +2767,6 @@ alhures|r|algures
 aliado|a|amigo|associado|coligado
 aliado|n|amigo|partidário|cúmplice|achegado
 aliagem|-|liga|aliança
-aliamba|n|maconha
 aliançar|v|ligar|casar|juntar|reunir|unir|aproximar|relacionar|aliar|conciliar|coligar|consorciar
 aliança|-|aliagem
 aliança|n|acordo|associação|união|casamento|liga|tratado|federação|anel|confederação|pacto|fusão|coligação|coalizão|liança
@@ -3389,7 +3386,7 @@ amarrotar|v|machucar|abater|amassar|manusear|enrugar|enxovalhar|fuxicar|amachuca
 amartelado|a|vencido
 amartelar|v|importunar
 amarujar|-|tripular
-amar|v|querer|gostar|desejar|adorar|estimar|estremecer|copular|prezar|bem-querer
+amar|v|querer|gostar|desejar|adorar|estimar|estremecer|prezar|bem-querer
 amarílide|-|beladona-bastarda
 amaríssimo|a|amarguíssimo
 amasiado|a|amigado
@@ -3888,7 +3885,7 @@ andarilho|-|aranha|cursor|estradeiro|papa-léguas
 andarilho|n|calcorreador|volatim
 andar|-|caçapear
 andar|n|apartamento|piso|pavimento
-andar|v|ir|estar|viver|trabalhar|seguir|continuar|vir|viajar|agir|existir|funcionar|avançar|circular|decorrer|caminhar|operar|mover|passear|percorrer|prosseguir|errar|evoluir|pisar|girar|proceder|adiantar|marchar|progredir|transitar|manobrar|divagar|vaguear|perambular|enveredar|copular|deambular|singrar|vagabundear|obrar|zanzar|arruar|vagabundar|vaguejar|bestar|vagamundear|andarilhar|ciganear|desvairar|doidejar|flanar|pervagar
+andar|v|ir|estar|viver|trabalhar|seguir|continuar|vir|viajar|agir|existir|funcionar|avançar|circular|decorrer|caminhar|operar|mover|passear|percorrer|prosseguir|errar|evoluir|pisar|girar|proceder|adiantar|marchar|progredir|transitar|manobrar|divagar|vaguear|perambular|enveredar|deambular|singrar|vagabundear|obrar|zanzar|arruar|vagabundar|vaguejar|bestar|vagamundear|andarilhar|ciganear|desvairar|doidejar|flanar|pervagar
 andas|-|chiola
 andas|n|charola
 andaço|n|contágio
@@ -4109,7 +4106,7 @@ anorexia|n|fastio|inapetência
 anorgânico|a|inorgânico
 anormalidade|-|descomunalidade
 anormalidade|n|anomalia|aberração|irregularidade
-anormal|-|tarado|excecional
+anormal|-|excecional
 anormal|a|extraordinário|irregular|insólito|excecional|aberrante|anómalo|extranormal
 anortear|v|nortear
 anortosito|-|plagioclasito
@@ -4437,7 +4434,7 @@ apalmar|v|espalmar
 apalpamento|-|apalpação
 apalpanço|-|marmelada
 apalpar|-|tacteado
-apalpar|v|correr|tocar|experimentar|recorrer|percorrer|aprofundar|sondar|vasculhar|rastejar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|devassar|tatear|palpar|escarafunchar|tentear|desmiuçar|miudear|escrutar|babatar|desfibrar|despiolhar|esmerilar|esmerilhar|esmiudar|espiolhar|perquirir|profundar
+apalpar|v|correr|tocar|experimentar|recorrer|percorrer|aprofundar|sondar|vasculhar|rastejar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|tatear|palpar|escarafunchar|tentear|desmiuçar|miudear|escrutar|babatar|desfibrar|despiolhar|esmerilar|esmerilhar|esmiudar|espiolhar|perquirir|profundar
 apalpação|-|apalpamento|tateio
 apancado|a|idiota|palerma
 apandar|-|enfunar
@@ -4660,7 +4657,7 @@ apetecível|a|desejável|apetitoso|convidativo
 apetente|-|desejável|apetecível
 apetir|v|apetecer
 apetitar|v|tentar
-apetite|n|vontade|desejo|gana|predileção|apetência|apetito|fornicoques|desfastio
+apetite|n|vontade|desejo|gana|predileção|apetência|apetito|desfastio
 apetitoso|-|mira-olho
 apetitoso|a|gostoso|delicioso|saboroso|apetecível|convidativo
 apetito|n|apetite
@@ -4903,7 +4900,7 @@ aprisionar|-|presar
 aprisionar|v|pegar|prender|apanhar|capturar|encerrar|agarrar|trancar|subjugar|pilhar|encarcerar|confinar|filar|encadear|enclausurar|trancafiar|apresar|enjaular|aferrolhar|prear|emprisionar|engaiolar
 aproar|v|proar|emproar|proejar
 aprofundado|-|tratado|desenvolvido
-aprofundar|v|correr|recorrer|percorrer|afundar|penetrar|escavar|sondar|vasculhar|rastejar|apalpar|palpitar|refundar|descortinar|perscrutar|lustrar|esmiuçar|embrenhar|esquadrinhar|devassar|escarafunchar|escrutar|esmerilar|espiolhar|miudear|desmiuçar|esmiudar|desfibrar|despiolhar|esmerilhar|perquirir|profundar
+aprofundar|v|correr|recorrer|percorrer|afundar|penetrar|escavar|sondar|vasculhar|rastejar|apalpar|palpitar|refundar|descortinar|perscrutar|lustrar|esmiuçar|embrenhar|esquadrinhar|escarafunchar|escrutar|esmerilar|espiolhar|miudear|desmiuçar|esmiudar|desfibrar|despiolhar|esmerilhar|perquirir|profundar
 aprontado|a|arranjado
 aprontar|v|preparar|arrumar|vestir|concluir|dispor|armar|aparelhar|engatilhar|aviar|alinhavar|aprestar|prontificar
 apropinquar|v|aproximar
@@ -4957,7 +4954,7 @@ apuar|v|afligir
 apudorado|-|pudico
 apunhalado|-|ofendido|compungido
 apunhalante|-|pungente|dilacerante
-apunhalar|v|machucar|ofender|magoar|ferir|esfaquear|molestar|desagradar|entristecer|escandalizar|melindrar|flechar|suscetibilizar|contristar|melancolizar|estomagar|compungir|embruscar|mazelar|vulnerar
+apunhalar|v|machucar|ofender|magoar|ferir|molestar|desagradar|entristecer|escandalizar|melindrar|flechar|suscetibilizar|contristar|melancolizar|estomagar|compungir|embruscar|mazelar|vulnerar
 apunhar|v|manejar|empunhar|manear
 apupada|n|corrimento|assobiada|assuada
 apupado|a|assobiado
@@ -6097,7 +6094,6 @@ assistente|-|coadjutor|circunstante
 assistente|a|adjunto
 assistente|n|auxiliar|assessor|adjunto|ajudante|parteira|acólito|adjutor
 assistido|-|visto|observado|olhado|testemunhado|presenciado|mirado|fitado
-assistimento|-|menstruação
 assistir|v|ver|estar|ajudar|viver|participar|acompanhar|verificar|morar|observar|demorar|auxiliar|ocupar|examinar|aposentar|testemunhar|presenciar|residir|socorrer|habitar|assessorar|adjutorar|estanciar
 assistência|-|espectadores
 assistência|n|público|ajuda|presença|socorro|audiência|recurso|auxílio|auditório|amparo
@@ -6991,7 +6987,7 @@ averiguador|a|investigador|indagador
 averiguador|n|indagador
 averiguar|v|procurar|buscar|perguntar|verificar|investigar|pesquisar|checar|apurar|constatar|escavar|espreitar|pulsar|indagar|demandar|sondar|inquirir|perscrutar|deslindar|esquadrinhar|auscultar|tatear|sindicar
 averiguativo|-|inquisitivo
-averiguação|n|pesquisa|investigação|inquérito|verificação|devassa|indagação|inquirição
+averiguação|n|pesquisa|investigação|inquérito|verificação|indagação|inquirição
 avermelhado|-|alagostado|apurpurado|ruivasco
 avermelhado|a|rosado|vermelhusco|vermelhaço|cinabrino
 avermelhar|v|incendiar|afrontar|inflamar|encarnar|corar|ruborizar|abrasar|enrubescer|acarminar|afoguear|esfoguear|foguear|envermelhar|ensanguentar|carminar|incender|ruborescer|rosear|rubificar|erubescer|vermelhar|envermelhecer|esbrasear|purpurear|rosar|tauxiar
@@ -7348,8 +7344,6 @@ bacalhau|-|fiel-amigo
 bacalhoada|-|azorragada
 bacamarte|-|cabra-moura|santo-antónio
 bacamarte|n|garrucha
-bacanal|a|báquico
-bacanal|n|orgia|libertinagem
 bacana|a|bom|interessante
 bacano|-|simpático
 bacante|n|tíade
@@ -7682,7 +7676,7 @@ bambino|-|criança|rapaz
 bamboar|v|bambolear|bambalear
 bambochar|-|pandegar
 bambochata|-|pessegada
-bambochata|n|orgia|patuscada
+bambochata|n|patuscada
 bamboleado|-|rebolado|desnalgado|esquadrilhado
 bamboleamento|n|bamboleio
 bamboleante|-|guenzo
@@ -7704,7 +7698,7 @@ bambúrrio|-|bamba
 banaboia|-|vadio|banazola
 banabóia|n|banazola
 banalidade|n|palha|futilidade|vulgaridade|frivolidade|trivialidade|puerilidade
-banalizar|v|devassar|vulgarizar|trivializar
+banalizar|v|vulgarizar|trivializar
 banal|-|incaraterístico
 banal|a|comum|corrente|barato|gasto|batido|vulgar|insignificante|trivial|corriqueiro
 bananal|n|pacoval|pacobal|bananeiral
@@ -8451,7 +8445,6 @@ beócio|a|ignorante|estúpido
 bianual|-|bienal
 biatómico|a|diatómico
 biauricular|-|binauricular
-biberão|n|mamadeira
 bibe|-|abibe|babeiro|galispo
 bibiografia|-|vida
 bibliopola|n|livreiro
@@ -9153,7 +9146,6 @@ bosque|-|dumo|muxito
 bosque|n|mata|floresta|selva|arvoredo|luco
 bossa|-|gibosidade
 bossa|n|galo|aptidão|corcunda|protuberância
-bosta|n|porcaria|fezes|esterco|excremento|joiça
 bostear|-|embostar|embostear
 bosteira|-|bosteiro|buseiro
 bosteiro|-|bosteira
@@ -9189,7 +9181,7 @@ botulismo|n|alantíase
 botânica|n|fitologia
 botânico|-|fitológico|fitólogo
 botão-de-ouro|-|erva-belida
-botão|-|mamilo|maçaneta|verruga|rebento|puxador
+botão|-|maçaneta|verruga|rebento|puxador
 boubela|n|poupa
 bouceira|-|tomentos
 bouquet|-|ramo
@@ -9685,7 +9677,6 @@ bágua|n|lágrima
 bálano|-|bolota|glande
 bálsamo-de-tolu|n|tolu
 bálsamo|n|perfume|alívio|consolo
-báquico|a|bacanal
 báratro|n|inferno|abismo|precipício|voragem
 bárbaro|a|selvagem|cruel|bruto|violento|brutal|rude|feroz|grosseiro|desumano|atroz|gentio|bravio|truculento|desalmado
 básico|a|principal|capital|central|fundamental|essencial|vital|primário|substancial|primordial|elementar|alcalino|basilar
@@ -10388,7 +10379,7 @@ cambiar|v|dar|voltar|mudar|trocar|transformar|mexer|alterar|modificar|comutar|pe
 cambiação|-|cambiante
 cambista|-|rebatedor|xarafo
 camboa|n|gamboa
-cambolador|-|traficante|engajador
+cambolador|-|engajador
 cambondo|a|amancebado
 cambota|n|cambalhota|cimbre
 cambo|a|zambro
@@ -10428,11 +10419,9 @@ caminho|n|meio|maneira|via|modo|curso|direção|estrada|distância|passagem|pist
 caminhão|n|camião
 camioneta|-|caminheta
 camionista|n|caminhoneiro
-camisa-de-vênus|n|camisinha
 camisa|n|envoltório
 camiseta|-|blusa
 camiseta|n|t-shirt
-camisinha|n|camisa-de-vênus
 camisote|n|gorjete
 camião|n|caminhão
 camocho|-|tostão
@@ -11004,11 +10993,11 @@ carnadura|-|carnação
 carnadura|n|musculatura|compleição
 carnagem|n|carniça
 carnalidade|n|sensualidade|concupiscência
-carnal|-|impúdico|libidinosso
+carnal|-|impúdico
 carnal|a|sensual|lascivo|consanguíneo|concupiscente
 carnaubeira|-|carnaúba
 carnavalesco|-|excessivo|grotesco|entrudesco
-carnaval|n|orgia|entrudo
+carnaval|n|entrudo
 carnaz|-|avesso
 carnação|-|carne|carnadura
 carnaúba|-|carnaubeira|coqueiro-carandaí|coqueiro-carnaúba
@@ -11024,7 +11013,7 @@ carniceiro|a|cruel|sanguinário|carnívoro|carniçal
 carniceiro|n|açougueiro|magarefe
 carnicão|n|carnegão
 carnificina|-|fuzilamento|occisão
-carnificina|n|massacre|matança|extermínio|chacina|matadouro|carniça|mortandade|mastigada|hecatombe|morticínio|carniçaria|cevadura
+carnificina|n|massacre|matança|extermínio|matadouro|carniça|mortandade|mastigada|hecatombe|morticínio|carniçaria|cevadura
 carniçal|a|carniceiro
 carniçaria|n|carnificina|açougue
 carniça|n|carnificina|carnagem
@@ -12014,9 +12003,6 @@ chacaréu|-|biqueirão
 chachada|-|treta|léria
 chacha|-|treta|léria
 chacim|n|porco
-chacinar|v|matar|massacrar|trucidar
-chacina|-|fuzilamento|charqueada
-chacina|n|massacre|matança|carnificina|morticínio|sangueira
 chacoalhar|v|chocalhar
 chacota|n|escárnio|tourada|zombaria|troça|mofa|caçoada|remoque|motejo
 chacoteador|-|zombador|trocista
@@ -12208,7 +12194,6 @@ charnequenho|a|charnequeiro
 charoar|-|acharoar
 charola|n|andas|nicho|deambulatório
 charpa|n|cinta
-charqueada|-|chacina
 charquear|v|carnear|enxercar
 charqueação|-|charque
 charque|-|charqueação
@@ -12238,9 +12223,8 @@ chatear|v|cansar|moer|massacrar|aborrecer|enjoar|fartar|amolar|importunar|satura
 chateação|n|incômodo
 chateza|-|vulgaridade|insipidez
 chatice|n|baixeza|maçada
-chatim|n|traficante|velhaco
-chatinagem|-|traficância
-chatinar|v|trabalhar|negociar|girar|traficar|trafegar|comerciar|futricar|mercadejar|mercanciar|mercantilizar
+chatim|n|velhaco
+chatinar|v|trabalhar|negociar|girar|trafegar|comerciar|futricar|mercadejar|mercanciar|mercantilizar
 chato|-|chungoso
 chato|a|plano|baixo|liso|vulgar|entediante|raso|aborrecido|tedioso|maçante|achatado|grudento|enfadonho|fastidioso|maçador|espalmado
 chauffeur|-|motorista
@@ -12349,7 +12333,7 @@ chicana|n|ardil|tramoia|sofisma|trica|rabulice
 chicaneiro|a|trapaceiro|rabulista
 chicaneiro|n|trapaceiro|rábula
 chicante|-|elegante|chique
-chica|-|menstruação|porca
+chica|-|porca
 chicha|n|comida|carne|gulodice
 chichi|n|urina
 chichorrobiar|v|assobiar
@@ -12609,7 +12593,7 @@ chungoso|-|chato|maçador
 chupa-galhetas|-|sacristão|acólito
 chupa-mel|-|flor-mel
 chupa-tinta|-|mata-borrão
-chupadeira|-|chupeta|mamadeira
+chupadeira|-|chupeta
 chupador|-|chupista
 chupadouro|n|chupeta
 chupado|a|seco|chuchado
@@ -12735,7 +12719,6 @@ ciganar|-|enganar|trapacear|intrujar
 cigana|-|catingueiro
 ciganear|v|andar|errar|girar|divagar|vaguear|perambular|deambular|vagabundear|zanzar|arruar|vagabundar|andarilhar|bestar|vaguejar|vagamundear|desvairar|doidejar|flanar|pervagar
 ciganice|-|pedinchice
-ciganice|n|traficância
 cigano|-|boémio
 cigano|a|trapaceiro
 cigano|n|boêmio
@@ -12872,7 +12855,7 @@ circular|-|rotunda|coronal|circunvalar|rotáceo
 circular|a|redondo|orbicular|encíclico
 circular|v|passar|andar|correr|divulgar|mexer|envolver|espalhar|mover|abraçar|rodar|deslocar|girar|enrolar|contornar|difundir|disseminar|propagar|semear|cercar|assediar|transitar|coroar|locomover|abarcar|rondar|alastrar|rodear|transpirar|cingir|circundar|tornear|enlaçar|vogar|grassar|arrodear|aureolar|circuitar|lastrear|lastrar|costear|toucar|orlar|perlongar|precintar|propalar|rondear
 circulatório|a|giratório
-circulação|n|transmissão|trânsito|tráfego|tráfico|giro|difusão
+circulação|n|transmissão|trânsito|tráfego|giro|difusão
 circum-adjacente|a|circunvizinho
 circuncidar|-|fanar
 circundado|-|circunvalação
@@ -13350,8 +13333,6 @@ coitado|a|pobre|infeliz|desgraçado|miserável|mísero
 coitamento|-|coutamento
 coitar|v|magoar|desgraçar
 coita|n|desgraça
-coito|a|cozido
-coito|n|couto|cópula|concúbito
 coivarar|v|encoivarar
 coió|-|coio
 colaborador|-|cooperante
@@ -13595,7 +13576,7 @@ comerciante|-|jila
 comerciante|a|negociante
 comerciante|n|empresário|vendedor|negociante|mercador
 comerciar|-|ferrejar
-comerciar|v|trabalhar|tratar|negociar|contratar|girar|traficar|trafegar|chatinar|mercadejar|mercanciar|mercantilizar
+comerciar|v|trabalhar|tratar|negociar|contratar|girar|trafegar|chatinar|mercadejar|mercanciar|mercantilizar
 comerciável|-|mercadejável
 comerciável|a|negociável
 comer|-|morfar
@@ -13628,7 +13609,6 @@ comicieiro|-|arengador
 comida de urso|-|pancadaria|sopa de urso
 comida|-|boia|maná|manjua|morfes|papança
 comida|n|comer|alimentação|alimento|refeição|nutrição|sustento|pasto|iguaria|manja|nutriente|bodo|chicha|repasto|paparoca
-comido|-|mamado
 comido|a|gasto|enganado|alimentado|ingerido|roído|carcomido|comesto
 comilança|-|comedeira|comezaina|ladroeira
 comilona|-|gulaimas
@@ -13923,7 +13903,7 @@ comutar|v|mudar|trocar|substituir|converter|cambiar|permutar
 comuta|-|mudança|troca|permuta
 comutação|n|troca|substituição|permutação
 comédia|n|farsa
-comércio|n|mercado|relações|negócio|tráfego|tráfico|trato|convivência|transação|permuta|veniaga
+comércio|n|mercado|relações|negócio|tráfego|trato|convivência|transação|permuta|veniaga
 comível|a|comestível|edível
 conanas|n|maricas
 conato|-|gémeo
@@ -14079,7 +14059,7 @@ concubina|n|amiga|amante|companheira|amásia|barregã|comborça
 conculcador|-|espezinhador
 conculcador|a|vilipendiador
 conculcar|v|pisar|desprezar|rebaixar|desacreditar|menosprezar|deprimir|desconsiderar|renegar|desmerecer|depreciar|mutilar|postergar|relegar|empalidecer|espezinhar|descreditar|desfavorecer|amesquinhar|arrenegar|derrear|desapreciar|desatender|desestimar|desluzir|menoscabar
-concupiscente|-|impúdico|libidinosso
+concupiscente|-|impúdico
 concupiscente|a|sensual|carnal|lascivo
 concupiscência|n|eros|luxúria|carnalidade
 concurso|n|encontro|prova|competição|cooperação|torneio|certame
@@ -14089,7 +14069,7 @@ concutir|v|falar|dar|meter|impor|plantar|inspirar|abalar|induzir|infiltrar|sacud
 concêntrico|a|homocêntrico
 concóide|a|concoidal
 concórdia|n|acordo|paz|entendimento|harmonia|conformidade|concordância|conciliação
-concúbito|n|coito|coabitação
+concúbito|n|coabitação
 condado|-|gau
 condecorar|v|distinguir|realçar|colorir|incrementar|agraciar|avivar|abrilhantar|ornamentar|medalhar|engraçar|brilhantar|colorar|colorear|colorizar|nobilitar
 condecoração|n|medalha|crachá|comenda|venera|fitinha|agraciamento
@@ -14157,7 +14137,6 @@ condómino|n|coproprietário
 conectar|v|ligar|juntar|prender|unir|coordenar|relacionar|associar|articular|vincular|atar|interligar|adjudicar|encadear|concatenar|agrilhoar
 conecção|-|ligação|conexão|vínculo|nexo
 conetor|n|ligação
-conexivo|a|copulativo
 conexo|a|ligado|coeso
 conexão|-|conecção|compaginação
 conexão|n|relação|associação|união|ligação|dependência|vínculo|afinidade|analogia|filiação|nexo|enlace|encadeamento|encadeação
@@ -14348,7 +14327,7 @@ congênere|a|idêntico
 congênito|a|apropriado|inato
 conhecedor|a|perito|sabedor|enfronhado
 conhecedor|n|especialista|entendido|perito
-conhecer|v|ver|saber|tomar|dormir|receber|aceitar|reconhecer|avaliar|julgar|admitir|adotar|apreciar|distinguir|discernir|discriminar|copular
+conhecer|v|ver|saber|tomar|dormir|receber|aceitar|reconhecer|avaliar|julgar|admitir|adotar|apreciar|distinguir|discernir|discriminar
 conhecido|-|espargido
 conhecido|a|famoso|familiar|perito|sabido|célebre|ilustre|frequentado|proverbial|afamado
 conhecimentos|-|saber|relação|luz
@@ -14376,7 +14355,7 @@ conjugar|v|tocar|ligar|unir|aproximar|relacionar
 conjugação|n|união|reunião|junção
 conjungir|v|ligar|casar|unir|consorciar
 conjungo|n|casamento
-conjuntamente|-|cumulativamente|copulativamente
+conjuntamente|-|cumulativamente
 conjuntamente|r|simultaneamente
 conjuntar|-|reunir
 conjuntivite|-|ouriço
@@ -15049,10 +15028,6 @@ coprófilo|n|escatófilo|ontófilo
 copta|a|cóptico
 copta|n|copto
 copto|n|copta
-copular|v|estar|conhecer|dormir|andar|ligar|amar|juntar|cruzar|trepar|acasalar|fornicar|irmanar
-copulativamente|-|conjuntamente
-copulativo|a|conexivo
-copulação|n|cópula
 copázio|n|coparrão
 copé|n|choupana
 coqueiro-carandaí|-|carnaúba
@@ -15293,7 +15268,7 @@ corroboração|-|legalização|complementaridade|subsidiariedade
 corroboração|n|confirmação|ratificação|validação|roboração
 corroer|v|comer|destruir|estragar|consumir|morder|arruinar|roer|minar|devorar|desgastar|erodir|carcomer
 corrompedor|a|corruptor
-corromper|v|perder|alterar|estragar|seduzir|sujar|dissolver|manchar|envenenar|deteriorar|contaminar|subornar|subverter|decompor|apodrecer|poluir|viciar|desmoralizar|adulterar|macular|perverter|debochar|deturpar|profanar|degenerar|desvirtuar|chafurdar|peitar|infetar|esculhambar|desgarrar|devassar|desencaminhar|extraviar|enxovalhar|conspurcar|desnaturar|transfigurar|enlamear|desgovernar|ulcerar|depravar|abastardar|apostemar|inficionar|enodoar|malignar|putrefazer|inquinar|profligar|infecionar|transviar|empeçonhar|empestar|derrancar|esgarrar
+corromper|v|perder|alterar|estragar|seduzir|sujar|dissolver|manchar|envenenar|deteriorar|contaminar|subornar|subverter|decompor|apodrecer|poluir|viciar|desmoralizar|adulterar|macular|perverter|debochar|deturpar|profanar|degenerar|desvirtuar|chafurdar|peitar|infetar|esculhambar|desgarrar|desencaminhar|extraviar|enxovalhar|conspurcar|desnaturar|transfigurar|enlamear|desgovernar|ulcerar|depravar|abastardar|apostemar|inficionar|enodoar|malignar|putrefazer|inquinar|profligar|infecionar|transviar|empeçonhar|empestar|derrancar|esgarrar
 corrompido|-|infetado|desviante|gangrenado|infecionado
 corrompido|a|viciado|corrupto|alterado|estragado|vicioso|degenerado|decomposto|depravado|desencaminhado|poluto|derrancado|corruto
 corrosivamente|-|mordazmente
@@ -15315,8 +15290,8 @@ corrupto|a|podre|estragado|vicioso|corrompido|pervertido|debochado|desmoralizado
 corruptível|-|biodegradável
 corruptível|a|venal|corruptivo
 corrupção|-|inquinação
-corrupção|n|contaminação|degradação|dissolução|suborno|decomposição|degeneração|podridão|adulteração|perversão|depravação|putrefação|devassidão|corruptela|miasma|pústula
-corruto|a|corrompido|desmoralizado|devasso
+corrupção|n|contaminação|degradação|dissolução|suborno|decomposição|degeneração|podridão|adulteração|perversão|depravação|putrefação|corruptela|miasma|pústula
+corruto|a|corrompido|desmoralizado
 corsa|-|cúrsio
 corselete|n|corpete
 corso|n|pirataria
@@ -15527,7 +15502,7 @@ coutada|-|montaria|tapinha
 coutamento|-|coitamento
 coutar|-|vedar
 couteiro|n|monteiro|montaraz
-couto|n|refúgio|coito
+couto|n|refúgio
 couve-galega|-|berça
 couve-marinha|-|soldanela
 couve-nabiça|-|rutabaga
@@ -15565,7 +15540,6 @@ coxo|a|manco|aleijado|capenga|rengo
 coxípede|a|manco
 cozedura|n|cocção
 cozer|v|cozinhar|digerir
-cozido|a|coito
 cozimento|n|água|digestão|infusão|cocção|decocção|decocto
 cozinhado|-|tramado|arquitetado
 cozinhar|v|preparar|tramar|cozer|urdir
@@ -15590,7 +15564,7 @@ craniotas|-|vertebrado
 craniota|-|vertebrados|craniado
 craniotomia|-|cefalotomia
 craniótomo|-|cefalótomo
-crapuloso|a|libertino|devasso
+crapuloso|a|libertino
 craque|n|ás|insolvência
 crase|n|temperamento
 crasiografia|-|crasiologia
@@ -15893,14 +15867,14 @@ cruzado|a|mestiço
 cruzamento|-|interseção|empernamento|quiasmo
 cruzamento|n|encruzilhada|interceptação|interseção|interceção
 cruzar|-|intersetar
-cruzar|v|passar|encontrar|cortar|trocar|unir|atravessar|ultrapassar|romper|misturar|travar|traçar|penetrar|rasgar|transpor|acasalar|transcorrer|copular|singrar|transpassar|trespassar|cindir|travessar|intersetar|terçar|pervagar|encruzar|despassar|extrapassar|traspassar
+cruzar|v|passar|encontrar|cortar|trocar|unir|atravessar|ultrapassar|romper|misturar|travar|traçar|penetrar|rasgar|transpor|acasalar|transcorrer|singrar|transpassar|trespassar|cindir|travessar|intersetar|terçar|pervagar|encruzar|despassar|extrapassar|traspassar
 cruzeiro|-|cruz|urutu
 cruzes|-|rim
 cruz|-|cruzeiro
 cruz|n|madeiro
 cru|-|zolaísta
 cru|a|cruel|bruto|áspero|incipiente
-crápula|n|deboche|libertinagem|devassidão|desregramento|tripúdio
+crápula|n|deboche|libertinagem|desregramento|tripúdio
 crânio|n|caveira
 crédito|n|fé|influência|autoridade|confiança|aceitação|renome
 crédulo|-|naïf
@@ -16277,7 +16251,7 @@ cítola|-|cítara
 cívico|-|guarda-civil
 cívico|a|patriótico
 cóccix|-|rabadilha
-cócegas|n|desejo|tentação|impaciência|fornicoques|coscas
+cócegas|n|desejo|tentação|impaciência|coscas
 cóclea|-|parafuso-de-arquimedes
 cóclea|n|caracol
 códega|-|malvasia-grossa
@@ -16301,8 +16275,6 @@ cómodo|n|emprego|ocupação|acomodação|comodidade
 cópia|-|apógrafo|fac-símile
 cópia|n|imagem|riqueza|reprodução|retrato|exemplar|abundância|transcrição|imitação|extrato|fartura|duplicado|traslado|transcrito|duplicata|fotocópia|abastança|abastamento|transunto|plagiato
 cóptico|a|copta
-cópula|-|fornicação|queca
-cópula|n|coito|copulação|nicada
 cório|-|derme
 córneo|a|duro
 córrego|n|ribeiro|riacho|corgo|regato|regueiro
@@ -16437,7 +16409,7 @@ de uma vez por todas|r|definitivamente
 de vez em quando|r|de quando em quando
 dealbar|v|purificar|branquear
 dealbação|n|branqueamento
-dealer|-|traficante|passador
+dealer|-|passador
 deambulante|-|itinerante
 deambular|-|noctambular
 deambular|v|andar|passear|errar|girar|vagar|divagar|vaguear|perambular|vagabundear|zanzar|arruar|vagabundar|andarilhar|bestar|ciganear|pervagar|doidejar|vagamundear|vaguejar|desvairar|flanar
@@ -16478,9 +16450,9 @@ debique|n|desfrute|zombaria|troça
 deblaterar|v|gritar|explodir|latir|berrar|uivar|exclamar|bradar|esbravejar|vociferar|bramir|esgoelar|barregar|berregar|bradejar|bravejar|estrondar|esbravear|estrondear|esbravecer|estrilar|expluir|ulular
 debloquear|-|desbloquear
 debochado|-|gozador
-debochado|a|corrupto|libertino|devasso|trocista
+debochado|a|corrupto|libertino|trocista
 debochar|v|brincar|rir|mexer|gozar|sorrir|desfrutar|malhar|corromper|contaminar|zombar|ridicularizar|subverter|viciar|desmoralizar|ironizar|adulterar|satirizar|perverter|deturpar|escarnecer|trotar|caçoar|infetar|esculhambar|desgarrar|mangar|desencaminhar|troçar|extraviar|pagodear|desgovernar|ulcerar|gracejar|depravar|apodar|bigodear|cachetar|chacotear|chalaçar|chalacear|chasquear|chocarrear|debicar|malignar|infecionar|pilheriar|derriçar|motejar|profligar|empestar|galhofar|palhetar|ridiculizar|sotaquear|zingrar|zombetear
-deboche|n|zombaria|libertinagem|dissipação|troça|crápula|devassidão|desregramento|tripúdio
+deboche|n|zombaria|libertinagem|dissipação|troça|crápula|desregramento|tripúdio
 deboiçar|-|debouçar
 debotar|v|desbotar
 debouçar|-|deboiçar
@@ -17166,7 +17138,7 @@ depravador|-|corruptor
 depravado|-|escrachado|messalínico
 depravado|a|corrupto|perverso|estragado|malvado|vicioso|corrompido|hediondo|pervertido|degenerado|nefando|licencioso
 depravar|v|perder|fingir|alterar|estragar|imitar|forjar|corromper|furtar|contaminar|subverter|falsificar|apodrecer|poluir|viciar|desmoralizar|adulterar|perverter|debochar|deturpar|degenerar|desvirtuar|chafurdar|falsear|infetar|esculhambar|desgarrar|desencaminhar|extraviar|desnaturar|sofisticar|desgovernar|ulcerar|abastardar|arremedar|contrafazer|remedar|esgarrar|infecionar|malignar|profligar|empestar|mascavar|transviar
-depravação|n|corrupção|degeneração|perversão|devassidão
+depravação|n|corrupção|degeneração|perversão
 deprecada|-|rogatória
 deprecar|v|pedir|rezar|orar|implorar|invocar|clamar|conjurar|suplicar|rogar|impetrar|exorar
 deprecação|n|precação
@@ -17508,7 +17480,7 @@ desagregação|n|separação|dissolução|fragmentação|desmembramento|desmonte
 desagrilhoar|v|libertar|desacorrentar
 desaguadouro|-|sarjeta|sanja|vazadouro
 desaguamento|-|escoadouro
-desaguar|v|dar|morrer|terminar|lançar|descarregar|vazar|mijar|esvaziar|despejar|urinar|enxugar|verter|desembocar
+desaguar|v|dar|morrer|terminar|lançar|descarregar|vazar|esvaziar|despejar|urinar|enxugar|verter|desembocar
 desaguisado|n|rixa
 desaguisar|-|desconcertar
 desairar|v|depreciar
@@ -18294,7 +18266,7 @@ descortesia|n|grosseria|desatenção|indelicadeza|desamabilidade|grossaria|despr
 descortesmente|-|desatentamente
 descorticar|v|beneficiar|descascar|cascar|descarnar|decorticar|escascar|descortiçar|despelar
 descorticação|-|descapsulação
-descortinar|v|ver|passar|mostrar|descobrir|perceber|correr|revelar|expor|respirar|visualizar|enxergar|recorrer|percorrer|distinguir|aprofundar|desvendar|deparar|avistar|evidenciar|sondar|vasculhar|rastejar|apalpar|palpitar|patentear|perscrutar|lustrar|esmiuçar|esquadrinhar|devassar|franquear|divisar|escarafunchar|descerrar|palrar|profundar|desmiuçar|esmerilar|desquartinar|desencobrir|desfibrar|despiolhar|escrutar|esmerilhar|esmiudar|espiolhar|miudear|perquirir
+descortinar|v|ver|passar|mostrar|descobrir|perceber|correr|revelar|expor|respirar|visualizar|enxergar|recorrer|percorrer|distinguir|aprofundar|desvendar|deparar|avistar|evidenciar|sondar|vasculhar|rastejar|apalpar|palpitar|patentear|perscrutar|lustrar|esmiuçar|esquadrinhar|franquear|divisar|escarafunchar|descerrar|palrar|profundar|desmiuçar|esmerilar|desquartinar|desencobrir|desfibrar|despiolhar|escrutar|esmerilhar|esmiudar|espiolhar|miudear|perquirir
 descortino|n|perspicácia
 descortinável|-|visível|compreensível
 descortiçamento|-|pela
@@ -18394,7 +18366,7 @@ desejado|a|cobiçado|apetecido|ambicionado
 desejar|v|esperar|querer|amar|namorar|projetar|arder|pretender|meditar|mirar|aspirar|apetecer|cogitar|suspirar|anelar|cobiçar|almejar|ansiar|esmorecer|prezar|matutar|intentar|ambicionar|maquinar|tencionar|augurar|intencionar|piançar
 desejoso|-|almejante|cobiçável
 desejoso|a|ambicioso|cúpido|cobiçoso|sequioso|sôfrego
-desejo|-|libido|anelação
+desejo|-|anelação
 desejo|n|vontade|sede|intenção|ambição|apetite|anseio|cobiça|aspiração|cócegas|avidez|apetência|desiderato|anelo|talante
 desejável|-|invejável|apetente
 desejável|a|capaz|conveniente|apetecível
@@ -18427,7 +18399,7 @@ desembarrilar|-|desabafar|desimpedir|desenganar
 desembaçar|v|desembaciar
 desembebedar|v|desemborrachar|desembriagar
 desembestadamente|r|desenfreadamente
-desembestado|a|desenfreado|devasso
+desembestado|a|desenfreado
 desembestar|v|tirar|atirar|arremessar|remessar
 desembezerrar|v|desamuar
 desembirrar|-|desimplicar
@@ -18918,7 +18890,7 @@ desfervoroso|-|frio
 desfiado|a|esmiuçado|esfiado
 desfiar|-|esfarripar|esfiapar
 desfiar|v|contar|referir|relatar|rasgar|narrar|soletrar|recontar|historiar|franjar|enarrar|esfarpar|esfiar|esgarçar
-desfibrar|v|correr|recorrer|percorrer|aprofundar|sondar|vasculhar|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|devassar|escarafunchar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|miudear|perquirir|profundar
+desfibrar|v|correr|recorrer|percorrer|aprofundar|sondar|vasculhar|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|escarafunchar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|miudear|perquirir|profundar
 desfigurado|a|transformado|alterado|demudado
 desfigurar|-|despintar
 desfigurar|v|mudar|tornar|trocar|transformar|alterar|converter|adulterar|deformar|deturpar|transmutar|metamorfosear|transfundir|transfigurar|afear|afeiar|demudar|desafeiçoar|transfazer|disformar|estropiar|enfear|lanhar|refundir|transmudar|transubstanciar
@@ -18988,7 +18960,7 @@ desgalgar|v|despenhar
 desgalhar|v|podar|esgalhar|desramar
 desgargalado|-|decotado
 desgarrado|-|esgarrado
-desgarrado|a|pervertido|devasso|extraviado
+desgarrado|a|pervertido|extraviado
 desgarrar|v|tirar|perder|afastar|separar|desviar|corromper|contaminar|subverter|poluir|viciar|desmoralizar|adulterar|perverter|apartar|debochar|deturpar|chafurdar|desorientar|infetar|arredar|esculhambar|desencaminhar|extraviar|desnortear|alhear|desgovernar|ulcerar|depravar|empestar|esgarrar|infecionar|malignar|profligar|tresmalhar
 desgarre|n|elegância|audácia
 desgastador|-|abrasivo|esmeril|pulidor
@@ -19312,7 +19284,7 @@ desmineralizar|v|demineralizar
 desmiolado|-|desmemoriado|espeloteado
 desmiolar|v|enlouquecer|descarrilar|descarrilhar|desajuizar|desassisar|desatinar|desatremar|descerebrar
 desmiudar|v|especificar|detalhar|esmiuçar|destrinchar|destrinçar|pormenorizar|circunstanciar|minudenciar|individuar|minuciar|particularizar
-desmiuçar|v|correr|recorrer|percorrer|aprofundar|sondar|vasculhar|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|devassar|esfarelar|esmigalhar|escarafunchar|desfarelar|desfibrar|escrutar|esmerilar|esmiudar|perquirir|despiolhar|esfarinhar|profundar|espiolhar|miudear|esmerilhar|migar
+desmiuçar|v|correr|recorrer|percorrer|aprofundar|sondar|vasculhar|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|esfarelar|esmigalhar|escarafunchar|desfarelar|desfibrar|escrutar|esmerilar|esmiudar|perquirir|despiolhar|esfarinhar|profundar|espiolhar|miudear|esmerilhar|migar
 desmobilar|v|desguarnecer
 desmobiliar|v|desguarnecer
 desmochar|-|estragar
@@ -19423,7 +19395,7 @@ desonerar|v|livrar|liberar|aliviar|desculpar|descarregar|dispensar|redimir|desoc
 desoneração|n|isenção|exoneração|desobrigação
 desonestar|v|demolir|rebaixar|denegrir|difamar|manchar|desacreditar|deprimir|degradar|desmerecer|desmoralizar|caluniar|obscurecer|desclassificar|desonrar|injuriar|enxovalhar|descreditar|enegrecer|aviltar|desdoirar|desdourar|desensoberbecer|deslustrar|ignominiar|funestar|vituperar|fandingar|detrair|detratar|envilecer|infamar|mazelar
 desonestidade|n|improbidade|imoralidade|indecência|torpeza|volutabro|impudicícia|desvergonha|impudência
-desonesto|a|sujo|vergonhoso|indecente|infiel|indigno|torpe|devasso|indecoroso|desenvolto|impudico|ímprobo
+desonesto|a|sujo|vergonhoso|indecente|infiel|indigno|torpe|indecoroso|desenvolto|impudico|ímprobo
 desonradez|n|indecoro
 desonrado|a|aviltado|desflorado
 desonrar|v|abusar|envergonhar|demolir|rebaixar|denegrir|difamar|manchar|desacreditar|deprimir|degradar|desmerecer|desmoralizar|violentar|macular|caluniar|obscurecer|desclassificar|injuriar|enxovalhar|marear|descreditar|enegrecer|aviltar|enlamear|acanalhar|desdoirar|desdourar|desensoberbecer|desflorar|deslustrar|desonestar|detratar|envilecer|mediocrizar|detrair|vituperar|funestar|ignominiar|infamar|mazelar
@@ -19506,7 +19478,7 @@ despedaçado|a|partido|quebrado
 despedaçamento|-|retalhadura
 despedaçamento|n|dilaceração
 despedaçar|-|desfragmentar|escassilhar|estrangalhar
-despedaçar|v|partir|quebrar|desfazer|rasgar|esquartejar|fragmentar|destroçar|estilhaçar|espatifar|confranger|escadraçar|espedaçar|esfanicar|estilhar|escaqueirar|escavacar|esfazer|espostejar|estrinçar|lancinar|pungir
+despedaçar|v|partir|quebrar|desfazer|rasgar|fragmentar|destroçar|estilhaçar|espatifar|confranger|escadraçar|espedaçar|esfanicar|estilhar|escaqueirar|escavacar|esfazer|espostejar|estrinçar|lancinar|pungir
 despedida|n|partida|adeus|despedimento
 despedido|-|licenciado
 despedido|a|demitido|dispensado
@@ -19585,7 +19557,7 @@ despiedado|a|desapiedado
 despiedar|v|desapiedar
 despintar|-|apagar|desfazer|borrar|descolorir|desfigurar
 despiolhamento|-|despiolhação
-despiolhar|v|correr|recorrer|percorrer|aprofundar|catar|sondar|vasculhar|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|devassar|escarafunchar|desfibrar|desmiuçar|perquirir|esmerilar|profundar|esmerilhar|miudear|escrutar|esmiudar|espiolhar
+despiolhar|v|correr|recorrer|percorrer|aprofundar|catar|sondar|vasculhar|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|escarafunchar|desfibrar|desmiuçar|perquirir|esmerilar|profundar|esmerilhar|miudear|escrutar|esmiudar|espiolhar
 despiolhação|-|despiolhamento
 despique|n|vingança|desforra
 despirocado|-|enlouquecido|pirado|amalucado
@@ -19737,9 +19709,9 @@ desramar|v|derramar|podar|desgalhar|mondar|escamondar
 desrazão|n|sem-razão
 desrebuçado|-|descoberto
 desregrado|-|licensioso
-desregrado|a|demasiado|irregular|libertino|desordenado|desconcertado|devasso|perdulário|destemperado|esbanjador|dissoluto|licencioso|descomedido|desmandado
+desregrado|a|demasiado|irregular|libertino|desordenado|desconcertado|perdulário|destemperado|esbanjador|dissoluto|licencioso|descomedido|desmandado
 desregramento|-|desenfreamento
-desregramento|n|abuso|excesso|vício|desordem|deboche|imoralidade|demasia|libertinagem|dissipação|crápula|devassidão|tripúdio
+desregramento|n|abuso|excesso|vício|desordem|deboche|imoralidade|demasia|libertinagem|dissipação|crápula|tripúdio
 desregrar|v|descarrilar|descarrilhar|descomedir|descompassar
 desregulado|-|desafinado
 desregular|v|desajustar
@@ -20130,14 +20102,6 @@ devanear|v|pensar|trabalhar|cuidar|imaginar|considerar|refletir|sonhar|contempla
 devaneação|-|devaneio
 devaneio|-|abstração|devaneação|entressonho
 devaneio|n|visão|sonho|fantasia|imaginação|delírio|alucinação|quimera|idealidade|vagueação|romancice
-devassador|a|divulgador
-devassado|-|esbaluartado
-devassado|a|investigado
-devassar|v|correr|divulgar|investigar|recorrer|percorrer|aprofundar|corromper|sondar|vasculhar|rastejar|apalpar|palpitar|banalizar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|vulgarizar|escarafunchar|desfibrar|desmiuçar|despiolhar|esmerilar|esmerilhar|profundar|escrutar|esmiudar|espiolhar|miudear|perquirir
-devassa|n|inquérito|averiguação|sindicância|indagação|inquirição
-devassidão|n|corrupção|dissolução|deboche|imoralidade|depravação|libertinagem|dissipação|crápula|prevaricação|licenciosidade|desregramento|libidinagem|saturnal|salacidade|tripúdio
-devasso|-|impúdico|libidinosso|messalínico|pai-d'égua
-devasso|a|perdido|imoral|desonesto|libertino|debochado|libidinoso|velhaco|lascivo|desgarrado|desregrado|dissoluto|licencioso|luxurioso|desembestado|corruto|crapuloso|imorigerado|salaz
 devastador|-|talador
 devastador|a|assolador
 devastado|a|arrasado|assolado|talado
@@ -20225,7 +20189,6 @@ dialógico|a|dialogal
 diamante|a|duro
 diamantino|a|adamantino|diamântico
 diamantista|-|joalheiro|lapidário
-diamba|n|maconha
 diametralmente|r|absolutamente
 diametral|-|transversal
 diamântico|a|diamantino
@@ -20291,7 +20254,7 @@ difamador|n|caluniador|detrator|pasquineiro|ultrajador
 difamado|-|cuspido
 difamado|a|desacreditado|caluniado|injuriado|enegrecido
 difamante|a|difamatório
-difamar|v|demolir|rebaixar|denegrir|manchar|desacreditar|desmerecer|desmoralizar|macular|esquartejar|caluniar|obscurecer|desclassificar|abocanhar|desonrar|injuriar|enxovalhar|marear|descreditar|enegrecer|ultrajar|atassalhar|desafamar|desdoirar|desdourar|deslustrar|desonestar|detrair|detratar|tasquinhar|sugilar|infamar|vituperar|ignominiar|mazelar
+difamar|v|demolir|rebaixar|denegrir|manchar|desacreditar|desmerecer|desmoralizar|macular|caluniar|obscurecer|desclassificar|abocanhar|desonrar|injuriar|enxovalhar|marear|descreditar|enegrecer|ultrajar|atassalhar|desafamar|desdoirar|desdourar|deslustrar|desonestar|detrair|detratar|tasquinhar|sugilar|infamar|vituperar|ignominiar|mazelar
 difamatório|a|difamante
 difamação|-|rabecada
 difamação|n|calúnia|maledicência|enegrecimento|infamação
@@ -20697,7 +20660,7 @@ dissipado|a|gastador|desvanecido
 dissipar|-|dissiminar|perdulariar
 dissipar|v|ir|tomar|perder|comer|quebrar|roubar|destruir|gastar|afastar|queimar|espalhar|estragar|desaparecer|engolir|consumir|desfazer|sumir|absorver|desperdiçar|rasgar|derreter|varrer|extinguir|espancar|dispersar|esgotar|fundir|aniquilar|devorar|evaporar|findar|esbanjar|desvanecer|desfalcar|entornar|esvair|destroçar|desbaratar|exaurir|abrasar|dilapidar|desgovernar|delapidar|deperder|esbaldir|malbaratear|tresgastar|esvaecer|extravaganciar|prodigalizar|malbaratar|malgastar
 dissipação|-|estragação|malbaratamento
-dissipação|n|desperdício|estrago|dispersão|deboche|devassidão|desaparição|desvanecimento|desbarato|prodigalidade|esbanjamento|desregramento|desbaratamento
+dissipação|n|desperdício|estrago|dispersão|deboche|desaparição|desvanecimento|desbarato|prodigalidade|esbanjamento|desregramento|desbaratamento
 dissocear|-|desagregar
 dissociado|-|despegado
 dissociado|a|separado|desunido|desassociado|desagregado
@@ -20707,9 +20670,9 @@ dissociação|n|separação|desagregação
 dissolutamente|r|licenciosamente
 dissoluta|-|magana
 dissoluto|-|licensioso|messalínico
-dissoluto|a|livre|corrupto|dissolvido|desfeito|libertino|devasso|desregrado|licencioso|frascário
+dissoluto|a|livre|corrupto|dissolvido|desfeito|libertino|desregrado|licencioso|frascário
 dissolução|-|descondensação
-dissolução|n|fim|corrupção|separação|decomposição|desagregação|devassidão|dissolvência
+dissolução|n|fim|corrupção|separação|decomposição|desagregação|dissolvência
 dissolvente|-|diluidor
 dissolvente|n|solvente
 dissolver|v|resolver|separar|cancelar|desaparecer|desligar|suspender|desfazer|anular|derreter|suprimir|extinguir|revogar|abolir|fundir|corromper|cassar|rescindir|invalidar|desatar|desintegrar|viciar|desmembrar|diluir|exalar|dissociar|desvanecer|desorganizar|solver|liquefazer|desagregar|desunir|desparecer|derrogar|liquidificar|ab-rogar|delir|descondensar|desvalidar|rarefazer|exsolver|resilir|revocar
@@ -20862,12 +20825,11 @@ divorciar|v|afastar|separar|desligar|distanciar|alongar|quitar|repudiar|desgruda
 divo|a|divino
 divo|n|deus
 divulgador|-|propalador
-divulgador|a|devassador
 divulgador|n|passador
 divulgado|-|espargido
 divulgado|a|publicado|descoberto|espalhado|assoalhado
 divulgar|-|propagandear|achocalhar|pracejar
-divulgar|v|passar|correr|publicar|comunicar|revelar|circular|espalhar|expandir|passear|vulgar|difundir|disseminar|propagar|semear|popularizar|soprar|alastrar|dilatar|irradiar|transpirar|apregoar|devassar|vulgarizar|preconizar|vogar|grassar|assoalhar|pregoar|soalhar|propalar|lastrar|lastrear
+divulgar|v|passar|correr|publicar|comunicar|revelar|circular|espalhar|expandir|passear|vulgar|difundir|disseminar|propagar|semear|popularizar|soprar|alastrar|dilatar|irradiar|transpirar|apregoar|vulgarizar|preconizar|vogar|grassar|assoalhar|pregoar|soalhar|propalar|lastrar|lastrear
 divulgação|n|difusão|propagação|disseminação|voga|espalhamento|pregão|vulgarização
 divulsão|-|arranque
 divícia|n|riqueza
@@ -21077,7 +21039,7 @@ dormido|-|refletido
 dorminhoco|-|ninheiro
 dorminhoco|a|dormidor|napeiro
 dormir|-|xonar
-dormir|v|ficar|conhecer|descansar|desligar|distrair|adormecer|pousar|repousar|ninar|cochilar|descuidar|ressonar|pernoitar|copular|nanar|chonar|sornar
+dormir|v|ficar|conhecer|descansar|desligar|distrair|adormecer|pousar|repousar|ninar|cochilar|descuidar|ressonar|pernoitar|nanar|chonar|sornar
 dormitar|v|cochilar|toscanejar
 dormitivo|a|soporífero
 dormitório|-|dormidouro
@@ -22982,7 +22944,7 @@ engambelar|v|enganar|enrolar|mamar|iludir|burlar|fraudar|despistar|embrulhar|lud
 enganador|-|embaucador|embelecador|equivocador|ilusor
 enganador|a|mentiroso|impostor|ilusório|enganoso|embusteiro|embalador|falaz|cavilador|embaidor|embromador
 enganador|n|embusteiro
-enganado|-|vendido|mamado|baratinado|embarrilado
+enganado|-|vendido|baratinado|embarrilado
 enganado|a|levado|comido|equivocado|iludido|embaçado|ludibriado|burlado|atraiçoado|iluso
 enganar|-|sacanear|desinformar|marimbar|aldrabar|caurinar|ciganar|embarretar|empandeirar|endrominar|flautear|imposturar|indrominar|trampear|trampolinar|vigarizar
 enganar|v|mentir|trair|errar|enrolar|seduzir|barrar|entreter|mamar|iludir|encantar|burlar|fraudar|despistar|embrulhar|cegar|lesar|ludibriar|adulterar|lograr|defraudar|fintar|embaçar|tapear|blefar|encravar|falsear|equivocar|atraiçoar|chifrar|embromar|mistificar|engodar|baldrocar|bigodear|capear|carambolar|codilhar|cornear|deludir|desvairar|embair|embarrilar|embuçalar|emburricar|empanzinar|empapar|engabelar|engambelar|enlousar|enliçar|engranzar|engrazular|enviscar|engrupir|intrujar|ilaquear|tungar|velhaquear|enrascar|negacear
@@ -24081,7 +24043,6 @@ erosivo|a|erodente
 eros|n|concupiscência
 erosão|-|escavamento
 erosão|n|desgaste|corrosão
-erotismo|n|sensualidade
 errabundo|a|vagabundo|errante
 erradamente|-|irregularmente|desacertadamente
 erradamente|r|mal|torto|erroneamente|incorretamente
@@ -24188,7 +24149,7 @@ ervanço|n|gravanço
 ervascal|-|ervedal
 ervatão-porcino|-|brinça
 erva|-|capim|ganza
-erva|n|maconha|grama|marijuana|relva
+erva|n|grama|relva
 ervaçal|n|pastagem
 ervedal|-|ervascal
 ervedeiro|-|medronheiro
@@ -24220,7 +24181,7 @@ esbagoar|v|debulhar|debagar|escarolar
 esbaldir|v|dissipar|esbanjar
 esbalgidor|-|esbanjador
 esbalgir|v|esbanjar
-esbaluartado|-|devassado|talado
+esbaluartado|-|talado
 esbambalhado|-|lasso|bambo
 esbambear|v|afrouxar|bambear
 esbandalhado|-|desmanchado|escangalhado
@@ -24460,7 +24421,7 @@ escaquear|v|enxadrezar
 escaqueirar|v|quebrar|desfazer|despedaçar|fragmentar|destroçar|estilhaçar|espatifar|escacar|esfazer|escavacar|espedaçar|espostejar|estilhar|estrinçar
 escarabeu|n|escaravelho
 escarabocho|-|borrões|garatuja
-escarafunchar|v|correr|recorrer|percorrer|aprofundar|sondar|vasculhar|rastejar|apalpar|palpitar|remexer|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|devassar|esgravatar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilhar|esmiudar|esgaravatar|esmerilar|espiolhar|miudear|perquirir|profundar
+escarafunchar|v|correr|recorrer|percorrer|aprofundar|sondar|vasculhar|rastejar|apalpar|palpitar|remexer|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|esgravatar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilhar|esmiudar|esgaravatar|esmerilar|espiolhar|miudear|perquirir|profundar
 escarafuncho|n|bailarico
 escarambar|-|enrugar
 escaramuçar|v|militar|lutar|combater|batalhar|guerrear|pelejar|pugnar|digladiar|gladiar
@@ -24757,7 +24718,7 @@ escrupulosamente|r|meticulosamente
 escrupulosidade|-|exatidão|retidão
 escrupuloso|-|argueireiro
 escrupuloso|a|religioso|cuidadoso|rigoroso|pontual|minucioso|meticuloso|hesitante|consciencioso|melindroso|atilado|minudente|timbroso|timorato
-escrutar|v|correr|investigar|recorrer|percorrer|aprofundar|sondar|vasculhar|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|devassar|escarafunchar|desfibrar|desmiuçar|despiolhar|esmiudar|esmerilar|esmerilhar|espiolhar|miudear|perquirir|profundar
+escrutar|v|correr|investigar|recorrer|percorrer|aprofundar|sondar|vasculhar|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|escarafunchar|desfibrar|desmiuçar|despiolhar|esmiudar|esmerilar|esmerilhar|espiolhar|miudear|perquirir|profundar
 escrutinação|n|escrutínio
 escrutínio|n|votação|escrutinação
 escrínio|-|guarda-joias|porta-joias
@@ -24854,8 +24815,6 @@ esfalfado|a|pregado|estafado|extenuado
 esfalfamento|n|esbofamento
 esfalfar|v|cansar|enfraquecer|esgotar|moer|prostrar|exaurir|fatigar|afadigar|alquebrar|derrear|esbofar|estafar|estrompar|extenuar
 esfanicar|v|despedaçar
-esfaquear|-|acuchilar
-esfaquear|v|apunhalar|afaquear|faquear
 esfarelado|-|migado
 esfarelar|v|acabar|matar|destruir|enterrar|extinguir|exterminar|aniquilar|desmoronar|esmiuçar|esmigalhar|desfolhar|amortalhar|desfarelar|desmiuçar|esbarrondar|esboroar|migar|esfarinhar|jarretar
 esfarinhar|v|esmiuçar|esfarelar|esmigalhar|desfarelar|desmiuçar|migar
@@ -25063,9 +25022,9 @@ esmeraldear|v|esverdear
 esmeraldino|a|verde
 esmerar|v|melhorar|desenvolver|aplicar|apurar|esforçar|reformar|aprimorar|aperfeiçoar|amadurecer|empenhar|refinar|polir|lapidar|desbastar|envidar|cinzelar|acrisolar|acurar|atilar|burilar|sutilizar|primorar|esmerilhar|requintar|sazonar|subtilizar
 esmerilador|-|polidor
-esmerilar|v|correr|recorrer|percorrer|aprofundar|aperfeiçoar|sondar|vasculhar|polir|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|devassar|escarafunchar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilhar|esmiudar|espiolhar|miudear|perquirir|profundar
+esmerilar|v|correr|recorrer|percorrer|aprofundar|aperfeiçoar|sondar|vasculhar|polir|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|escarafunchar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilhar|esmiudar|espiolhar|miudear|perquirir|profundar
 esmerilação|-|esmerilhação
-esmerilhar|v|melhorar|correr|desenvolver|recorrer|percorrer|aprofundar|apurar|reformar|aprimorar|aperfeiçoar|amadurecer|sondar|vasculhar|polir|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|desbastar|devassar|esmerar|escarafunchar|acrisolar|burilar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|profundar|miudear|perquirir|esmiudar|espiolhar|requintar|subtilizar|sutilizar
+esmerilhar|v|melhorar|correr|desenvolver|recorrer|percorrer|aprofundar|apurar|reformar|aprimorar|aperfeiçoar|amadurecer|sondar|vasculhar|polir|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|desbastar|esmerar|escarafunchar|acrisolar|burilar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|profundar|miudear|perquirir|esmiudar|espiolhar|requintar|subtilizar|sutilizar
 esmerilhação|-|esmerilação
 esmerilite|-|margarite
 esmeril|-|abrasivo|desgastador|pulidor
@@ -25077,10 +25036,10 @@ esmigalhar|-|esborraçar
 esmigalhar|v|machucar|esmagar|moer|triturar|fragmentar|esmiuçar|esfarelar|esbugalhar|atroçoar|britar|cominuir|confranger|desfarelar|desmiuçar|despeçar|esfarinhar|esmiolar|migalhar|espedaçar|migar
 esmiolar|v|desfazer|esmigalhar
 esmirrar|-|secar|murchar
-esmiudar|v|correr|recorrer|percorrer|aprofundar|sondar|vasculhar|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|devassar|escarafunchar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|perquirir|profundar|espiolhar|miudear
+esmiudar|v|correr|recorrer|percorrer|aprofundar|sondar|vasculhar|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|escarafunchar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|perquirir|profundar|espiolhar|miudear
 esmiuçado|a|desfiado
 esmiuçar|-|argueirar
-esmiuçar|v|correr|investigar|analisar|recorrer|percorrer|aprofundar|especificar|detalhar|sondar|vasculhar|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esquadrinhar|destrinchar|devassar|esfarelar|esmigalhar|escarafunchar|destrinçar|pormenorizar|circunstanciar|desfarelar|desfibrar|desmiuçar|desmiudar|despiolhar|escrutar|esfarinhar|esmerilar|esmerilhar|espiolhar|minuciar|esmiudar|miudear|individuar|migar|minudenciar|particularizar|perquirir|profundar
+esmiuçar|v|correr|investigar|analisar|recorrer|percorrer|aprofundar|especificar|detalhar|sondar|vasculhar|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esquadrinhar|destrinchar|esfarelar|esmigalhar|escarafunchar|destrinçar|pormenorizar|circunstanciar|desfarelar|desfibrar|desmiuçar|desmiudar|despiolhar|escrutar|esfarinhar|esmerilar|esmerilhar|espiolhar|minuciar|esmiudar|miudear|individuar|migar|minudenciar|particularizar|perquirir|profundar
 esmocadela|-|topada
 esmocar|-|espancar|sovar
 esmoer|v|digerir|mastigar|triturar|ruminar|resmoer
@@ -25222,7 +25181,6 @@ esparso|a|solto|espalhado|derramado|difundido|disseminado|disperso|entornado|vul
 espartano|a|sóbrio|austero
 espartano|n|lacónio|lacedemónio
 esparteira|-|esparto
-espartejar|v|esquartejar
 espartilho|n|colete|justilho
 espartir|-|estremar
 esparto|-|esparteira
@@ -25424,7 +25382,7 @@ espinho|-|carapeto
 espinho|n|dificuldade|pico|ferrão|espigão|pua|aguilhão|estrepe|acúleo|abrolho
 espinotar|v|espinotear
 espinotear|v|corcovear|curvetear|espinotar|pinotear
-espiolhar|v|correr|recorrer|percorrer|aprofundar|catar|sondar|vasculhar|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|devassar|escarafunchar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|profundar|perquirir|miudear
+espiolhar|v|correr|recorrer|percorrer|aprofundar|catar|sondar|vasculhar|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|escarafunchar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|profundar|perquirir|miudear
 espionagem|n|espreita|espiagem
 espionar|v|observar|vigiar|espreitar|espiar|sondar|esquadrinhar|acampanar|atocaiar|tocaiar|pombear
 espipar|v|sair|vir|fluir|minar|brotar|estalar|escorrer|rebentar|jorrar|verter|derivar|manar|defluir|dimanar|marejar|surdir
@@ -25514,7 +25472,7 @@ esporádico|a|raro|isolado|casual
 esposar|v|ter|seguir|receber|aceitar|casar|arrumar|unir|adotar|arranjar|abraçar|confessar|amarrar|professar|desposar|consorciar|matrimoniar|nupciar|perfilhar
 esposa|n|mulher|companheira
 esposo|n|homem|marido
-espostejar|v|desfazer|despedaçar|esquartejar|fragmentar|retalhar|destroçar|estilhaçar|espatifar|esbandalhar|escaqueirar|escavacar|esfazer|espedaçar|estrinçar|estilhar
+espostejar|v|desfazer|despedaçar|fragmentar|retalhar|destroçar|estilhaçar|espatifar|esbandalhar|escaqueirar|escavacar|esfazer|espedaçar|estrinçar|estilhar
 esposório|n|esponsais|desponsório
 espraiar|-|circunfundir
 espraiar|v|espalhar|estender|arrastar|prolongar|esticar|alargar|dispersar|alongar|alastrar|espreguiçar|debandar|esparramar|desparramar|encompridar|tresmalhar
@@ -25585,14 +25543,13 @@ esquadrilha|n|flotilha
 esquadrinhador|-|afuroador|desenterrador|escarnador
 esquadrinhador|a|investigador
 esquadrinhamento|-|busca|investigação
-esquadrinhar|v|procurar|buscar|correr|perguntar|observar|investigar|analisar|pesquisar|recorrer|percorrer|aprofundar|apurar|vigiar|averiguar|escavar|espionar|revolver|espreitar|indagar|espiar|demandar|sondar|vasculhar|rastejar|apalpar|palpitar|remexer|farejar|inquirir|descortinar|perscrutar|lustrar|esmiuçar|devassar|tatear|escarafunchar|forragear|acampanar|atocaiar|basculhar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|pombear|tocaiar|profundar|perquirir|miudear
+esquadrinhar|v|procurar|buscar|correr|perguntar|observar|investigar|analisar|pesquisar|recorrer|percorrer|aprofundar|apurar|vigiar|averiguar|escavar|espionar|revolver|espreitar|indagar|espiar|demandar|sondar|vasculhar|rastejar|apalpar|palpitar|remexer|farejar|inquirir|descortinar|perscrutar|lustrar|esmiuçar|tatear|escarafunchar|forragear|acampanar|atocaiar|basculhar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|pombear|tocaiar|profundar|perquirir|miudear
 esquadronar|-|esquadrar
 esquadro|-|corta-mão
 esquadro|n|esquadria
 esquadrão|n|multidão|az
 esqualidez|n|esqualor
 esqualor|n|esqualidez
-esquartejar|v|difamar|despedaçar|retalhar|espartejar|espostejar|quartejar
 esquartilhar|v|quartilhar
 esquecediço|-|esquecido|desmemoriado
 esquecer|v|deixar|abandonar|relaxar|distrair|desprezar|omitir|negligenciar|descuidar|desaprender|olvidar|descurar|desleixar|deslembrar|desmazelar|desmemoriar|dessaber
@@ -25776,7 +25733,7 @@ estarim|-|calabouço
 estarrecer|v|assustar|intimidar|congelar|espantar|aterrar|gelar|estremecer|amedrontar|apavorar|acovardar|fulminar|petrificar|atemorizar|acobardar
 estarrecido|-|petrificado
 estarrecido|a|espantado|aterrado
-estar|v|ser|ter|ver|ficar|usar|passar|encontrar|parar|sentir|continuar|tornar|esperar|querer|achar|andar|trazer|assistir|haver|aceitar|existir|morar|permanecer|vestir|admitir|concordar|depender|apanhar|custar|localizar|aguardar|comparecer|aceder|conservar|presenciar|residir|assentar|subscrever|consentir|relevar|consistir|pilhar|copular|convir|envergar|trajar|assentir|condescender|aquiescer|anuir|entrajar
+estar|v|ser|ter|ver|ficar|usar|passar|encontrar|parar|sentir|continuar|tornar|esperar|querer|achar|andar|trazer|assistir|haver|aceitar|existir|morar|permanecer|vestir|admitir|concordar|depender|apanhar|custar|localizar|aguardar|comparecer|aceder|conservar|presenciar|residir|assentar|subscrever|consentir|relevar|consistir|pilhar|convir|envergar|trajar|assentir|condescender|aquiescer|anuir|entrajar
 estase|-|paralisação|torpor
 estasiado|a|ressequido
 estatelado|a|escarrapachado
@@ -25834,7 +25791,7 @@ estercoral|a|estercoreiro
 estercoreiro|a|estercoral
 estercoremia|-|copremia
 estercoroso|-|imundo
-esterco|n|bosta|fezes|estrume|adubo|excremento
+esterco|n|fezes|estrume|adubo|excremento
 estereotipado|-|imóvel|fixo|invariável|inalterável
 estereotipar|-|fixar
 esterilecer|v|esterilizar
@@ -26630,7 +26587,7 @@ excomunhão|n|anátema|anatematização
 excrementoso|a|fecal|excrementício
 excrementos|n|sujidade
 excremento|-|cocó|pupu
-excremento|n|bosta|fezes|cocô|esterco|trampa|excreção
+excremento|n|fezes|cocô|esterco|trampa|excreção
 excrementício|-|conspurcado
 excrementício|a|fecal|excrementoso
 excrescer|-|ultrapassar|exceder|intumescer
@@ -27211,7 +27168,7 @@ faixa|-|zóster
 faixa|n|banda|zona|pista|tira|fita|orla|cinta|envolta|raja|ligadura|bandagem|atadura|zoster|listão
 faixeiro|n|cueiro
 fajardice|n|empalmação|escamoteação
-fajardo|n|traficante|troca-tintas
+fajardo|n|troca-tintas
 fala-barato|-|lérias
 falaciar|-|tagarelar|palrar
 falacioso|-|aldrabão
@@ -27386,7 +27343,6 @@ fantástico|-|esplendente|espetral|magnificiente
 fantástico|a|vão|incrível|maravilhoso|ideal|extraordinário|imaginário|tremendo|sobrenatural|magnífico|fabuloso|irreal|fantasioso|quimérico|feérico|cerebrino|imaginoso
 fanático|-|extremista|partidarista
 fanático|a|apaixonado|entusiasta|exaltado|jesuítico
-faquear|v|esfaquear
 faquino|-|carregador|mariola
 faquista|-|naifista
 faquista|n|navalhista
@@ -27806,7 +27762,6 @@ feições|-|linha|sinal|fisionomia|lineamento
 feiíssimo|-|tetérrimo
 feiúra|n|fealdade
 fel-da-terra|-|centáurea-menor
-felação|-|mamada
 felga|-|balbúrdia|atrapalhação
 felgueira|-|fetal
 felice|a|feliz
@@ -28039,7 +27994,7 @@ feudatário|a|feudal
 feudatário|n|vassalo
 fevroso|-|musculoso
 fezes|-|cocó|pupu
-fezes|n|lia|bosta|cocô|resíduo|esterco|borra|caca|excreção|sedimento|excremento|fundagem
+fezes|n|lia|cocô|resíduo|esterco|borra|caca|excreção|sedimento|excremento|fundagem
 fez|n|tarbush
 feérico|-|esplendente|magnificiente
 feérico|a|maravilhoso|fantástico|deslumbrante|esplêndido
@@ -28394,7 +28349,7 @@ flanco|n|lado|través|esguelhão
 flandres|n|lata
 flanquear|v|ladear
 flashback|n|recordação|analepse
-flato|n|peido|flatulência|histerismo|ventosidade
+flato|n|flatulência|histerismo|ventosidade
 flatulento|-|vaidoso|ventoso
 flatuloso|a|flatuoso
 flatulência|n|gás|vaidade|flato|ventosidade
@@ -28822,10 +28777,6 @@ fornecimento|-|estoque
 fornecimento|n|alimentação|abastecimento|provisão|provimento
 forneiro|-|joão-de-barro
 fornejar|v|fornear
-fornicador|-|quezilento
-fornicar|v|prejudicar|importunar|copular
-fornicação|-|aborrecimento|cópula|importunação
-fornicoques|n|apetite|tentação|cócegas
 fornido|a|robusto|abastecido|provido
 fornilho|-|fogareiro
 fornimento|n|robustez
@@ -29080,7 +29031,7 @@ frascal|-|palheiro
 frascaria|-|vidraria
 frasca|-|mantimentos|víveres
 frasco|n|vidro|garrafa|botelha
-frascário|a|extravagante|libidinoso|dissoluto|frasqueiro
+frascário|a|extravagante|dissoluto|frasqueiro
 fraseado|n|palavreado
 fraseologia|n|frasismo
 frase|n|expressão|dito|sentença
@@ -29641,7 +29592,7 @@ fuxiqueiro|-|bisbilhoteiro|mexeriquento
 fuzarca|n|festa|farra
 fuzilada|-|fuzilaria
 fuzilado|-|fulminado
-fuzilamento|-|massacre|matança|carnificina|chacina|hecatombe|morticínio
+fuzilamento|-|massacre|matança|carnificina|hecatombe|morticínio
 fuzilante|-|cintilante|fulgurante|faiscante
 fuzilaria|-|fuzilada|pipoco|arcabuzaria
 fuzilar|v|brilhar|tremer|piscar|arder|estrelar|pestanejar|reluzir|tremular|cintilar|luzir|relampejar|tremeluzir|bruxulear|centelhar|coriscar|coruscar|esfuzilar|fulgir|fulgurar|relampear|refulgir|lucilar|relumbrar|luciluzir|relampaguear
@@ -30044,7 +29995,7 @@ ganso-bravo|-|gansos|bernacas
 gansos|-|ganso-bravo
 ganso|n|bebedeira
 ganzado|-|mocado|pedrado
-ganza|-|erva|embriaguez|pedrada|moca|haxixe
+ganza|-|erva|embriaguez|pedrada|moca
 ganância|n|ganho|lucro|ambição|cobiça|usura|avidez
 gapeira|-|distomatose
 garabano|-|cabaço
@@ -30205,7 +30156,7 @@ gastador|n|dissipador|perdulário|esbanjador
 gastalho|-|cegonha
 gastar|v|ir|usar|tomar|perder|comer|acabar|utilizar|roubar|destruir|diminuir|queimar|puxar|estragar|prejudicar|engolir|consumir|desfazer|sumir|absorver|desperdiçar|derreter|empregar|cansar|enfraquecer|danificar|extinguir|esgotar|arruinar|roer|minar|dissipar|fundir|devorar|deteriorar|desgastar|maltratar|safar|apodrecer|molestar|esbanjar|desembolsar|desfalcar|inutilizar|entornar|despender|danar|destroçar|desbaratar|exaurir|avariar|vitimar|solapar|abrasar|dilapidar|desgovernar|buir|daninhar|delapidar|desconjuntar|desconsertar
 gastos|n|expensas
-gasto|-|raspado|mamado|delido|sumidiço
+gasto|-|raspado|delido|sumidiço
 gasto|a|usado|cansado|acabado|servido|batido|consumido|comido|corrido|banal|safo|despendido|lasso|coçado|carcomido|cotiado|servidiço
 gasto|n|consumo|despesa|dispêndio
 gastralgia|-|gastrodinia
@@ -30376,7 +30327,6 @@ genica|-|força|energia|vigor|garra|ânimo|speed|tusa|estaleca|arreganho
 geniculado|-|dobrado
 genioso|a|colérico
 genista|n|giesta
-genital|a|venéreo
 genitor|n|pai|progenitor
 genovense|-|genovês
 genovês|-|genovense
@@ -30538,7 +30488,7 @@ gira-pescoço|-|papa-formigas
 girador|-|giratório
 giraldinha|n|patuscada
 girar|-|circunrodar
-girar|v|voltar|trabalhar|andar|lidar|correr|virar|dançar|circular|negociar|percorrer|rolar|rodar|errar|enlouquecer|revolver|traficar|rodear|divagar|vaguear|perambular|trafegar|rodopiar|deambular|circundar|comerciar|vagabundear|zanzar|voltear|arruar|vagabundar|andarilhar|bestar|chatinar|ciganear|circuitar|corrupiar|desvairar|doidejar|flanar|redopiar|pervagar|rotar|mercantilizar|vagamundear|volutear|mercadejar|mercanciar|vaguejar|voltejar
+girar|v|voltar|trabalhar|andar|lidar|correr|virar|dançar|circular|negociar|percorrer|rolar|rodar|errar|enlouquecer|revolver|rodear|divagar|vaguear|perambular|trafegar|rodopiar|deambular|circundar|comerciar|vagabundear|zanzar|voltear|arruar|vagabundar|andarilhar|bestar|chatinar|ciganear|circuitar|corrupiar|desvairar|doidejar|flanar|redopiar|pervagar|rotar|mercantilizar|vagamundear|volutear|mercadejar|mercanciar|vaguejar|voltejar
 girassol-batateiro|-|pera-da-terra|tupinambo
 girassol|n|tornassol|heliotrópio|helianto
 girata|n|giro
@@ -31520,7 +31470,6 @@ haveres|n|fortuna|teres|posses
 haver|-|há-de-haver
 haver|n|bens
 haver|v|ser|ter|fazer|estar|levar|tirar|conseguir|acontecer|entender|receber|obter|alcançar|atingir|existir|considerar|arrumar|julgar|aguentar|possuir|adquirir|arranjar|sacar|proceder|opinar|angariar|pilhar|auferir|granjear|avir|abichar|abiscoitar
-haxixe|-|ganza
 hebdomadário|a|semanal|semanário
 hebdomadário|n|semanário
 hebdomático|-|sétimo
@@ -31776,7 +31725,6 @@ hiperbóreo|a|setentrional
 hiperfísico|a|sobrenatural
 hipergenesia|-|hiperplasia
 hipericão-branco|-|raiz-do-sol
-hipericão|-|mijadeira
 hipericão|n|milfurada
 hipermetropia|n|hiperopia
 hiperopia|n|hipermetropia
@@ -32477,9 +32425,9 @@ imolador|n|sacrificador|vitimário
 imolado|a|sacrificado
 imolar|v|matar|oferecer|sacrificar|vitimar
 imolação|n|sacrifício|holocausto
-imoralidade|n|perdição|desonestidade|devassidão|torpeza|desregramento
-imoral|a|perdido|indecente|imundo|obsceno|impuro|libertino|devasso
-imorigerado|a|libertino|devasso
+imoralidade|n|perdição|desonestidade|torpeza|desregramento
+imoral|a|perdido|indecente|imundo|obsceno|impuro|libertino
+imorigerado|a|libertino
 imorredoiro|a|imortal|imperecível|imperecedoiro|imorredouro
 imorredouro|a|eterno|imortal|imperecível|perdurável|imorredoiro
 imortalidade|n|eternidade
@@ -32689,8 +32637,8 @@ importe|-|preço|custo|cifra
 importunador|-|arreliador
 importunado|a|obsesso
 importunar|-|abesoirar|afutricar|ervilhar|impertinenciar|serrazinar|tisicar
-importunar|v|encher|incomodar|afetar|secar|perseguir|irritar|chatear|esquentar|cansar|desconfiar|atormentar|assediar|constranger|massacrar|aborrecer|molestar|torrar|martelar|amolar|infernizar|zangar|intoxicar|judiar|fornicar|estorvar|inquietar|azucrinar|amuar|fatigar|escamar|frigir|encabular|enfadar|apoquentar|abodegar|amartelar|aperrear|arreliar|cacetear|causticar|desadorar|desinquietar|despeitar|enfezar|enquizilar|frenesiar|impacientar|infernar|seringar|quezilar|quizilar
-importunação|-|fornicação|aporrinhação|buzinação|causticação|secância|serrazina
+importunar|v|encher|incomodar|afetar|secar|perseguir|irritar|chatear|esquentar|cansar|desconfiar|atormentar|assediar|constranger|massacrar|aborrecer|molestar|torrar|martelar|amolar|infernizar|zangar|intoxicar|judiar|estorvar|inquietar|azucrinar|amuar|fatigar|escamar|frigir|encabular|enfadar|apoquentar|abodegar|amartelar|aperrear|arreliar|cacetear|causticar|desadorar|desinquietar|despeitar|enfezar|enquizilar|frenesiar|impacientar|infernar|seringar|quezilar|quizilar
+importunação|-|aporrinhação|buzinação|causticação|secância|serrazina
 importunação|n|assalto|aborrecimento|zanga|impertinência|apoquentação
 importunidade|n|insistência
 importuno|-|secador|atormentador|aborrecedor|aperreador|apoquentador|azoinante|empalagoso|mirrador|quezilento|sanfonineiro|seringador|zumbidor
@@ -32857,7 +32805,7 @@ império|-|reich
 império|n|poder|domínio|dominação|arrogância|predomínio
 impérvio|a|inacessível|impenetrável|intransitável|ínvio
 impúbere|a|impubescente
-impúdico|-|sensual|carnal|libertino|lascivo|devasso|voluptuoso|lúbrico|libidinosso|concupiscente|salaz
+impúdico|-|sensual|carnal|libertino|lascivo|voluptuoso|lúbrico|concupiscente|salaz
 imudável|a|constante|permanente|imutável
 imundice|n|porcaria|sujidade
 imundo|-|porcalhão|cotroso|estercoroso|estrumoso|latrinário
@@ -33314,7 +33262,7 @@ indagador|a|averiguador
 indagador|n|averiguador
 indagar|v|saber|procurar|buscar|perguntar|investigar|explorar|pesquisar|apurar|averiguar|escavar|espreitar|demandar|inquirir|perscrutar|esquadrinhar|tatear|afuroar|alveitar|perquirir
 indagação|-|zetética
-indagação|n|informação|pesquisa|procura|investigação|inquérito|devassa|averiguação|inquirição|perquisição|perquirição
+indagação|n|informação|pesquisa|procura|investigação|inquérito|averiguação|inquirição|perquisição|perquirição
 indagável|a|perscrutável
 indecentemente|-|porcamente
 indecentemente|r|indecorosamente
@@ -33993,13 +33941,13 @@ inquinar|v|chamar|nomear|classificar|designar|sujar|qualificar|corromper|denomin
 inquinação|-|corrupção|mancha|infeção
 inquiridor|-|averiguador
 inquirir|v|ouvir|procurar|buscar|perguntar|investigar|pesquisar|questionar|apurar|averiguar|escavar|espreitar|pulsar|indagar|demandar|interrogar|sondar|perscrutar|esquadrinhar|auscultar|tatear|sindicar
-inquirição|n|pesquisa|investigação|inquérito|interrogatório|devassa|averiguação|sindicância|indagação|perquirição
+inquirição|n|pesquisa|investigação|inquérito|interrogatório|averiguação|sindicância|indagação|perquirição
 inquisitivo|-|averiguativo
 inquisitivo|a|interrogativo
 inquisitorial|a|inquisitório
 inquisitório|a|inquisitorial
 inquisição|-|questão|pergunta|quesito|interrogação
-inquérito|n|questão|pergunta|pesquisa|investigação|interrogatório|questionário|interrogação|devassa|averiguação|sindicância|indagação|inquirição|sindicação
+inquérito|n|questão|pergunta|pesquisa|investigação|interrogatório|questionário|interrogação|averiguação|sindicância|indagação|inquirição|sindicação
 insaciabilidade|-|bulimia|acoria|orexia
 insaciado|a|insatisfeito
 insaciável|a|ávido|voraz|devorador|sôfrego|devorante|insaturável|irreplegível
@@ -34723,9 +34671,9 @@ investigador|-|cientista|escabichador|escarnador|excogitador|profundador
 investigador|a|pesquisador|averiguador|esquadrinhador
 investigador|n|pesquisador|detetive
 investigado|-|sondado
-investigado|a|pesquisado|devassado
+investigado|a|pesquisado
 investigar|-|sabichar
-investigar|v|procurar|buscar|estudar|perguntar|analisar|explorar|pesquisar|recorrer|percorrer|examinar|rastrear|apurar|averiguar|cavar|escavar|revolver|espreitar|indagar|demandar|interrogar|sondar|rastejar|inquirir|perscrutar|deslindar|esmiuçar|esquadrinhar|devassar|tatear|afuroar|escrutar|furoar|profundar|sindicar
+investigar|v|procurar|buscar|estudar|perguntar|analisar|explorar|pesquisar|recorrer|percorrer|examinar|rastrear|apurar|averiguar|cavar|escavar|revolver|espreitar|indagar|demandar|interrogar|sondar|rastejar|inquirir|perscrutar|deslindar|esmiuçar|esquadrinhar|tatear|afuroar|escrutar|furoar|profundar|sindicar
 investigação|-|sondagem|exegética|esquadrinhamento
 investigação|n|busca|pesquisa|estudo|procura|exploração|caça|inquérito|apuração|diligência|averiguação|sindicância|indagação|inquirição|disquisição|perquisição|perquirição
 investimento|n|investida
@@ -34841,7 +34789,7 @@ irlandês|a|hibérnico
 irmanado|-|acasalado
 irmanado|a|emparelhado
 irmanar|-|assocializar
-irmanar|v|igualar|confraternizar|copular|emparelhar|congeminar|agermanar|aparceirar|emparceirar|fraternizar|germanar|igualizar
+irmanar|v|igualar|confraternizar|emparelhar|congeminar|agermanar|aparceirar|emparceirar|fraternizar|germanar|igualizar
 irmandade|n|ordem|comunidade|liga|fraternidade|confraria|confraternidade
 irmãmente|r|fraternalmente
 irmão|-|adelfo
@@ -35293,7 +35241,6 @@ joguete|n|brinquedo|zombaria|troça
 joia|-|prémio|propina
 joina|-|chamiço
 joio|n|cizânia
-joiça|n|bosta
 jolar|-|massajar|friccionar
 jolda|n|choldra|pândega
 joldeiro|-|pândego
@@ -35406,7 +35353,7 @@ junqueira|n|juncal
 juntado|-|incorporado
 juntamente|-|coletivamente
 juntamente|r|junto|concomitantemente|ligadamente
-juntar|v|tomar|ligar|fechar|reunir|unir|aproximar|integrar|recolher|concentrar|adicionar|conectar|abraçar|acrescentar|relacionar|somar|agregar|incorporar|associar|acumular|amarrar|articular|aliar|conciliar|suplementar|colecionar|agrupar|sobrepor|anexar|grudar|congregar|liar|acasalar|atar|acoplar|adir|aglomerar|ajuntar|cooptar|condensar|copular|aglutinar|apor|apensar|arrebanhar|acrescer|coligir|coligar|acostar|consorciar|aditar|carrear|justapor|apender|enxamear|integralizar|abarregar|adunar|agremiar|aliançar|amancebar
+juntar|v|tomar|ligar|fechar|reunir|unir|aproximar|integrar|recolher|concentrar|adicionar|conectar|abraçar|acrescentar|relacionar|somar|agregar|incorporar|associar|acumular|amarrar|articular|aliar|conciliar|suplementar|colecionar|agrupar|sobrepor|anexar|grudar|congregar|liar|acasalar|atar|acoplar|adir|aglomerar|ajuntar|cooptar|condensar|aglutinar|apor|apensar|arrebanhar|acrescer|coligir|coligar|acostar|consorciar|aditar|carrear|justapor|apender|enxamear|integralizar|abarregar|adunar|agremiar|aliançar|amancebar
 junta|-|diáclase
 junta|n|conselho|comissão|assembleia|par|comitê|articulação|comité|juntura
 junto|-|acerca|conjugado|congregado|adunado
@@ -35932,9 +35879,8 @@ laró|n|léu|laroz
 lascarim|-|fedelho|criançola
 lascar|v|dar|arrumar|falhar|assentar|rachar|fender|desferir|impingir|cascar|rascar|pespegar
 lasca|n|tira|falha|pedaço|lâmina|fatia|fragmento|cavaco|talhada|farpa|estilhaço|estilha
-lascivo|-|impúdico|libidinosso|velhaquesco
-lascivo|a|sensual|brincalhão|carnal|maroto|libidinoso|devasso|voluptuoso|lúbrico|concupiscente|impudico|salaz
-lascívia|n|sensualidade|luxúria|volúpia|lubricidade
+lascivo|-|impúdico|velhaquesco
+lascivo|a|sensual|brincalhão|carnal|maroto|voluptuoso|lúbrico|concupiscente|impudico|salaz
 lassar|v|afrouxar
 lassear|v|relaxar|afrouxar|bambear|desentesar
 lasseiro|a|lasso
@@ -36442,17 +36388,13 @@ libertar|v|tirar|salvar|retirar|soltar|livrar|largar|liberar|resgatar|arrancar|a
 libertação|-|desencarceramento
 libertação|n|independência|resgate|salvação|emancipação|redenção|livramento|soltura|alforria|remição
 libertinagem|-|desenfreamento|munhungo
-libertinagem|n|vício|deboche|bacanal|crápula|devassidão|licenciosidade|desregramento|tripúdio|salacidade
-libertino|-|meco|bargante|impúdico|libidinosso|licensioso|pai-d'égua
-libertino|a|imoral|debochado|devasso|desregrado|dissoluto|desenvolto|desaforado|licencioso|azevieiro|crapuloso|imorigerado|salaz
+libertinagem|n|vício|deboche|crápula|licenciosidade|desregramento|tripúdio|salacidade
+libertino|-|meco|bargante|impúdico|licensioso|pai-d'égua
+libertino|a|imoral|debochado|desregrado|dissoluto|desenvolto|desaforado|licencioso|azevieiro|crapuloso|imorigerado|salaz
 libertino|n|prostibulário
 liberto|-|manumisso
 liberto|a|livre|solto|forro|desoprimido
 libertário|n|anarquista
-libidinagem|n|sensualidade|devassidão
-libidinoso|a|sensual|lascivo|devasso|voluptuoso|luxurioso|frascário|pático
-libidinosso|-|sensual|carnal|libertino|lascivo|devasso|voluptuoso|lúbrico|impúdico|concupiscente|salaz
-libido|-|desejo
 libitina|-|morte
 librar|v|jogar|apoiar|assegurar|voar|elevar|suspender|consolidar|equilibrar|erguer|firmar|fundar|basear|assentar|repousar|louvar|embasar|balancear|consistir|fundamentar|cimentar|pairar|alar|alicerçar|alevantar|escudar|arrimar|encastelar|estear|estribar
 libratório|-|oscilatório
@@ -36470,9 +36412,9 @@ licenciar|v|despedir
 licenciatura|n|licenciamento
 licenciosamente|-|permissivamente
 licenciosamente|r|dissolutamente|soltamente
-licenciosidade|n|libertinagem|devassidão
+licenciosidade|n|libertinagem
 licencioso|-|rabelaisiano
-licencioso|a|livre|solto|sensual|libertino|depravado|devasso|desregrado|dissoluto
+licencioso|a|livre|solto|sensual|libertino|depravado|desregrado|dissoluto
 licensioso|-|libertino|desregrado|dissoluto
 licença|-|vénia
 licença|n|liberdade|faculdade|passe|autorização|permissão|concessão|consentimento|alvará|dispensação|beneplácito|vênia
@@ -36514,7 +36456,7 @@ ligamentoso|a|fibroso
 ligamento|-|fibrilha
 ligamento|n|liga|vínculo|ligadura|liamento
 ligar|-|aligar
-ligar|v|tocar|juntar|pôr|reunir|prender|envolver|comunicar|unir|colar|aproximar|instalar|conectar|aderir|ativar|misturar|coordenar|acender|consolidar|relacionar|associar|amarrar|articular|aliar|conciliar|unificar|acionar|costurar|telefonar|anexar|vincular|emendar|conjugar|grudar|congregar|liar|atar|chumbar|interligar|soldar|cimentar|copular|cingir|adjudicar|encadear|concatenar|coligar|enlaçar|consorciar|consubstanciar|deligar|adstringir|agrilhoar|ajoujar|aliançar|caldear|coadunar|coalizar|conchavar|conglutinar|conjungir
+ligar|v|tocar|juntar|pôr|reunir|prender|envolver|comunicar|unir|colar|aproximar|instalar|conectar|aderir|ativar|misturar|coordenar|acender|consolidar|relacionar|associar|amarrar|articular|aliar|conciliar|unificar|acionar|costurar|telefonar|anexar|vincular|emendar|conjugar|grudar|congregar|liar|atar|chumbar|interligar|soldar|cimentar|cingir|adjudicar|encadear|concatenar|coligar|enlaçar|consorciar|consubstanciar|deligar|adstringir|agrilhoar|ajoujar|aliançar|caldear|coadunar|coalizar|conchavar|conglutinar|conjungir
 ligatura|n|ligadura
 liga|-|jarreteira|aliagem
 liga|n|união|aliança|confederação|fusão|irmandade|coligação|ligamento
@@ -36858,7 +36800,7 @@ logo|n|logotipo
 logo|r|já|depois|após|imediatamente|seguidamente|nessora
 logrador|a|trapaceiro
 logradouro|-|tapada
-logrado|-|vendido|mamado|baratinado
+logrado|-|vendido|baratinado
 logrado|a|embaçado
 lograr|-|marimbar|quilhar|trambicar
 lograr|v|conseguir|obter|alcançar|mentir|gozar|enganar|adquirir|colher|vingar|desfrutar|enrolar|lucrar|usufruir|mamar|iludir|burlar|fraudar|despistar|embrulhar|ludibriar|defraudar|fruir|embromar|mistificar|bigodear|capear|codilhar|desvairar|embuçalar|emburricar|embustear|engabelar|engambelar|engazupar|enrascar|enzampar|intrujar|velhaquear|sofismar|tungar|usufrutar
@@ -36993,7 +36935,7 @@ lua|-|bezedor
 lua|n|mês
 lubricamente|r|sensualmente
 lubricar|v|lubrificar|untar|lambuzar|besuntar|engordurar|enlambuzar|ensebar|iscar
-lubricidade|n|sensualidade|luxúria|lascívia
+lubricidade|n|sensualidade|luxúria
 lubrificado|a|untuoso
 lubrificante|n|graxa
 lubrificar|v|untar|lambuzar|engraxar|besuntar|humedecer|azeitar|engordurar|enlambuzar|ensebar|iscar|lubricar|olear
@@ -37093,7 +37035,7 @@ lunária|-|medalhas-do-papa
 lunático|-|telhudo
 lunático|a|maníaco|amalucado|aluado|estroso
 lunícola|a|selenita
-lupanar|n|farra|prostíbulo|alcoice|alcouce
+lupanar|n|farra|alcoice|alcouce
 lupino|a|lobal
 lurar|v|furar|escavar|perfurar|espicaçar|brocar|esburacar|aburacar|broquear|esfuracar
 lura|-|coelheira
@@ -37110,7 +37052,7 @@ lusitano|n|português|luso|lusíada
 luso|a|português|lusitano
 luso|n|português|lusitano|lusíada
 lusque-fusque|n|lusco-fusco
-lustrar|v|correr|recorrer|percorrer|brilhar|educar|aprofundar|sondar|vasculhar|afinar|polir|rastejar|lapidar|apalpar|palpitar|resplandecer|descortinar|perscrutar|engraxar|reluzir|fulminar|esmiuçar|esquadrinhar|devassar|desenferrujar|alumiar|escarafunchar|reverberar|alumbrar|brunir|chamejar|coruscar|desemburrar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|esplender|flamejar|lampejar|rutilar|perquirir|profundar|resplender|miudear|rebrilhar
+lustrar|v|correr|recorrer|percorrer|brilhar|educar|aprofundar|sondar|vasculhar|afinar|polir|rastejar|lapidar|apalpar|palpitar|resplandecer|descortinar|perscrutar|engraxar|reluzir|fulminar|esmiuçar|esquadrinhar|desenferrujar|alumiar|escarafunchar|reverberar|alumbrar|brunir|chamejar|coruscar|desemburrar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|esplender|flamejar|lampejar|rutilar|perquirir|profundar|resplender|miudear|rebrilhar
 lustração|n|lavagem
 lustre|n|glória|brilho|polimento|candelabro|brilhantismo|lustro|lampadário
 lustrina|-|alpaca
@@ -37148,8 +37090,8 @@ luxuoso|-|pompeante
 luxuoso|a|rico|deslumbrante|esplêndido|estrondoso|sumptuoso|magnificente|ostentoso|faustoso|luxento|luxoso
 luxuriante|a|exuberante|viçoso|luxurioso
 luxuriar|v|vicejar
-luxurioso|a|sensual|exuberante|libidinoso|luxuriante|devasso|viçoso|impudico
-luxúria|n|sensualidade|volúpia|lascívia|concupiscência|lubricidade
+luxurioso|a|sensual|exuberante|luxuriante|viçoso|impudico
+luxúria|n|sensualidade|volúpia|concupiscência|lubricidade
 luz-piloto|-|lâmpada-piloto
 luze-cu|-|pirilampo
 luze-luze|n|pirilampo
@@ -37260,7 +37202,7 @@ lógica|n|coerência
 lógico|a|racional|coerente|consequente|procedente|producente
 lótus|n|lódão
 lôbrego|a|triste|escuro|sombrio|medonho|cavernoso|lúgubre|tétrico
-lúbrico|-|impúdico|libidinosso
+lúbrico|-|impúdico
 lúbrico|a|sensual|escorregadio|lascivo|voluptuoso|salaz
 lúcia-lima|n|limonete
 lúcido|a|claro|brilhante|transparente|pálido|cintilante|resplandecente|fulgente
@@ -37361,7 +37303,6 @@ macio|a|plano|agradável|suave|mole|fofo|fino|liso|brando|aprazível|lene|tenro|
 maciço|a|sólido|compacto|espesso
 macla|-|geminação
 macoca|-|mandioca
-maconha|n|erva|diamba|aliamba
 macota|a|bom|grande|rico|poderoso
 macrobia|n|longevidade
 macrocomputador|-|mainframe
@@ -37804,12 +37745,6 @@ malícia|-|gireza|manhosice
 malícia|n|pimenta|maldade|astúcia|travessura|finura|malvadeza|peçonha|ronha|velhacaria|brejeirice
 malíssimo|a|péssimo
 mama-de-mulher|n|oiteiro
-mamada|-|felação
-mamada|n|mamadura
-mamadeira|-|chupadeira
-mamadeira|n|biberão
-mamado|-|gasto|enganado|comido|logrado
-mamadura|n|mamada
 mamalhudo|a|mamudo
 mamalogia|-|mastologia
 mamal|a|mamário
@@ -37829,9 +37764,6 @@ mambu|n|bambu
 mameliforme|-|mamiforme
 mamelão|-|outeiro|montículo
 mamiforme|-|mameliforme
-mamila|n|mamilo
-mamilo|-|botão
-mamilo|n|mamila
 mamite|-|mastite
 mamoa|n|tombeirinho
 mamoeiro|-|papaieira
@@ -38283,8 +38215,6 @@ maridança|n|maridagem
 maridar|v|enlaçar
 marido-é-dia|-|maria-é-dia
 marido|n|homem|esposo
-marijuana|-|suruma
-marijuana|n|erva
 marimacho|n|virago
 marimbar|-|enganar|lograr
 marimba|-|timbila
@@ -38462,9 +38392,9 @@ masculino|a|macho|viril|másculo|varonil
 masmarro|n|marmanjo
 masmorra|n|cadeia|cárcere|calabouço|antro|enxovia|ergástulo
 masmorreiro|n|carcereiro
-massacrar|v|matar|chatear|aborrecer|importunar|trucidar|chacinar
+massacrar|v|matar|chatear|aborrecer|importunar|trucidar
 massacre|-|fuzilamento|occídio
-massacre|n|matança|carnificina|chacina|mortandade|morticínio
+massacre|n|matança|carnificina|mortandade|morticínio
 massagada|n|mistifório|salgalhada
 massajar|-|jolar
 massamorda|n|misturada|açorda|mixórdia|salsada
@@ -38519,9 +38449,9 @@ matalote|n|marinheiro
 matambira|-|dinheiro
 matante|n|valentão
 matança|-|fuzilamento|occisão
-matança|n|massacre|abate|carnificina|chacina|açougue|mortandade|abatimento|morticínio|matação
+matança|n|massacre|abate|carnificina|açougue|mortandade|abatimento|morticínio|matação
 matar|-|moquear
-matar|v|acabar|destruir|eliminar|executar|satisfazer|adivinhar|enterrar|desvendar|silenciar|abater|cansar|decifrar|extinguir|exterminar|despachar|aniquilar|liquidar|saciar|moer|enforcar|afrontar|massacrar|jugular|decepar|fulminar|aviar|trucidar|imolar|vitimar|fatigar|esfarelar|chacinar|desfolhar|afanar|enfadar|afadigar|amortalhar|carnear|esbofar|escochar|estafar|estrompar|estropiar|fadigar|gazetear|jarretar
+matar|v|acabar|destruir|eliminar|executar|satisfazer|adivinhar|enterrar|desvendar|silenciar|abater|cansar|decifrar|extinguir|exterminar|despachar|aniquilar|liquidar|saciar|moer|enforcar|afrontar|massacrar|jugular|decepar|fulminar|aviar|trucidar|imolar|vitimar|fatigar|esfarelar|desfolhar|afanar|enfadar|afadigar|amortalhar|carnear|esbofar|escochar|estafar|estrompar|estropiar|fadigar|gazetear|jarretar
 matataúba|-|sambacuim
 mata|-|maqui|boscagem
 mata|n|floresta|selva|bosque|arvoredo
@@ -38993,7 +38923,6 @@ menino|n|filho|jovem|criança|pequeno|garoto|rapaz|moço|nino|infante|pequenino|
 menopausa|-|climactério
 menopausa|n|menostasia
 menoridade|n|minoridade
-menorreia|n|menstruação
 menor|-|periférico
 menor|a|menos|inferior
 menos-mal|-|assim-assim|sofrivelmente
@@ -39018,8 +38947,6 @@ mensageiro|-|portador|pressagiador
 mensageiro|n|enviado|embaixador|emissário|arauto|núncio|anunciador|internúncio|postilhão
 mensagem|n|comunicação|aviso|recado
 mensalidade|n|pensão|mesada
-menstruação|-|chica|assistimento|pingadeira|trabuzanada
-menstruação|n|mês|sangue|regras|regra|menorreia|mênstruo
 mensurar|v|medir|comensurar
 mensuração|n|medição
 mensurável|-|apreciável
@@ -39058,19 +38985,19 @@ menção|n|referência|citação|alusão
 mequetrefe|-|vadio|patife|intrometido|biltre|intrujão
 meramente|r|simplesmente|unicamente
 mera|-|garoupa-preta
-mercadejar|v|trabalhar|negociar|girar|traficar|trafegar|comerciar|chatinar|futricar|mercantilizar|mercanciar
+mercadejar|v|trabalhar|negociar|girar|trafegar|comerciar|chatinar|futricar|mercantilizar|mercanciar
 mercadejável|-|comerciável
 mercadologia|n|marketing
 mercadoria|-|merce
 mercadoria|n|bem|artigo|produto|fazenda|carga|mercancia|veniaga
 mercador|n|comerciante|negociante|mercante
 mercado|n|feira|praça|comércio|empório
-mercanciar|v|trabalhar|negociar|girar|traficar|trafegar|comerciar|chatinar|mercadejar|mercantilizar
-mercancia|n|tráfico|mercadoria
+mercanciar|v|trabalhar|negociar|girar|trafegar|comerciar|chatinar|mercadejar|mercantilizar
+mercancia|n|mercadoria
 mercante|n|mercador
 mercantilagem|n|mercantilismo
 mercantilismo|n|mercantilagem
-mercantilizar|v|trabalhar|negociar|girar|traficar|trafegar|comerciar|chatinar|mercadejar|mercanciar
+mercantilizar|v|trabalhar|negociar|girar|trafegar|comerciar|chatinar|mercadejar|mercanciar
 mercantil|a|comercial|mercatório
 mercar|v|comprar
 mercatório|a|mercantil
@@ -39163,7 +39090,7 @@ mesquinhice|-|mesquinharia
 mesquinho|-|miudinho|triparco
 mesquinho|a|pequeno|triste|pobre|infeliz|miserável|insignificante|medíocre|vil|mísero|avarento|sórdido|acanhado|exile|parco|sovina|pelintra|tacanho|avaro|iliberal|cainho|desditoso|mofino|somítico
 mesquita|-|templo
-messalínico|-|depravado|devasso|dissoluto
+messalínico|-|depravado|dissoluto
 messene|-|mestre|doutor
 messe|n|conquista|aquisição|colheita|seara|ceifa
 messias|-|salvador|redentor|libertador
@@ -39353,8 +39280,8 @@ micrófito|-|bactéria
 mictar|-|urinar
 micterismo|n|zombaria|carranca
 mictório|a|diurético
-mictório|n|urinol|mijadouro
-micção|-|mija|urinação
+mictório|n|urinol
+micção|-|urinação
 migado|-|esmigalhado|esfarelado
 migalharia|-|miuçalha
 migalhar|v|esmigalhar
@@ -39374,14 +39301,6 @@ miguelismo|-|absolutismo
 miguelista|-|absolutista
 miiodopsia|-|moscas-volantes
 miite|n|miosite
-mijadeira|-|hipericão
-mijadeiro|n|urinol|mijadouro
-mijadouro|n|mictório|mijadeiro
-mijar|v|urinar|desaguar
-mija|-|micção
-mija|n|urina
-mijoca|n|mijo
-mijo|n|urina|mijoca
 mil-em-rama|n|milefólio
 mil-folhas|n|milefólio
 mil-homens|n|jarrinha
@@ -39671,7 +39590,7 @@ mitriforme|a|mitral
 mitólogo|n|mitologista
 miudagem|-|criançada
 miudamente|-|minuciosamente|meticulosamente
-miudear|v|correr|recorrer|percorrer|aprofundar|sondar|vasculhar|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|devassar|escarafunchar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|profundar|perquirir
+miudear|v|correr|recorrer|percorrer|aprofundar|sondar|vasculhar|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|escarafunchar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|profundar|perquirir
 miudeiro|-|exigente|impertinente
 miudezas|n|missanga
 miudeza|-|pormenores
@@ -40267,7 +40186,7 @@ morteiro|n|argamassa|almofariz
 morte|-|parca|trespasse|desencarnação|libitina
 morte|n|fim|perda|termo|trânsito|destruição|homicídio|túmulo|falecimento|óbito|acabamento|transe|passamento|decesso|exício|finamento|traspasse
 morticínio|-|fuzilamento
-morticínio|n|massacre|matança|carnificina|chacina|mortandade|hecatombe
+morticínio|n|massacre|matança|carnificina|mortandade|hecatombe
 mortificado|-|macerado
 mortificado|a|atormentado|apoquentado
 mortificante|a|mortificativo
@@ -40797,8 +40716,8 @@ mérito|n|valor|capacidade|excelência|virtude|distinção|superioridade|nobreza
 método|-|seriação|circunspeção
 método|n|meio|sistema|processo|maneira|ordem|modo|regime|técnica|rumo|prudência|arrumação|circunspecção
 métrica|-|metrificação
-mênstruo|n|veículo|menstruação|catamênio
-mês|n|lua|menstruação
+mênstruo|n|veículo|catamênio
+mês|n|lua
 mê|n|eme
 mícron|-|micro
 mílharas|-|ovas
@@ -41131,7 +41050,7 @@ negociante|-|publicano
 negociante|a|comerciante|tratante
 negociante|n|comerciante|mercador
 negociar|-|transacionar
-negociar|v|falar|trabalhar|tratar|promover|vender|trocar|estabelecer|preparar|concordar|contratar|combinar|girar|ajustar|firmar|manobrar|concertar|traficar|estipular|trafegar|agenciar|pactuar|permutar|comerciar|diligenciar|convencionar|apalavrar|chatinar|futricar|mercadejar|mercanciar|mercantilizar
+negociar|v|falar|trabalhar|tratar|promover|vender|trocar|estabelecer|preparar|concordar|contratar|combinar|girar|ajustar|firmar|manobrar|concertar|estipular|trafegar|agenciar|pactuar|permutar|comerciar|diligenciar|convencionar|apalavrar|chatinar|futricar|mercadejar|mercanciar|mercantilizar
 negociata|-|mamata
 negociata|n|maracutaia
 negociação|n|negócio|contrato|ajuste|transação|tramitação
@@ -41167,7 +41086,7 @@ negus|-|agacé
 negócios|-|serviços|fainas
 negócios|n|afazeres
 negócio|-|biznesse|cavação
-negócio|n|coisa|acordo|empresa|questão|passo|contrato|comércio|ocupação|tráfico|negociação|trato|empreendimento|ajuste|transação|cousa
+negócio|n|coisa|acordo|empresa|questão|passo|contrato|comércio|ocupação|negociação|trato|empreendimento|ajuste|transação|cousa
 nematoide|-|filiforme
 nematódes|-|gordiano
 nembo|-|goma
@@ -41284,7 +41203,6 @@ nhamussoro|n|feiticeiro
 nhanido|-|sofrido|esfomeado
 nhoca|n|cobra
 nial|n|ninho
-nicada|n|cópula
 nicanço|-|licanço
 nicar|v|bicar
 nica|-|niquice
@@ -42432,7 +42350,6 @@ organização|n|sistema|empresa|sociedade|ordem|formação|estrutura|administra�
 organogenesia|n|organogenia
 organogenia|n|organogenesia
 orgevão|n|urgebão
-orgia|n|carnaval|bacanal|bambochata|saturnal
 orgiástico|a|orgíaco
 orgulhar|v|vangloriar|inchar|inflar|empinar|desvanecer|endeusar|lisonjear|envaidecer|pavonear|apavonar|assoberbar|empavonar|emplumar|enfatuar|enfunar|ensoberbar|ensoberbecer|entufar|envaidar|espaventar|estadear|intumescer|ufanar
 orgulhosamente|-|envaidecidamente
@@ -42848,7 +42765,7 @@ paguilha|n|pagante
 paguro|-|casa-alugada
 pagável|-|remível
 pagão|-|gentio|gentílico
-pai-d'égua|-|libertino|devasso
+pai-d'égua|-|libertino
 pai-velho|-|burro|cábula
 pailona|-|bruxa|lixa|arreganhada|carocho|lixa-de-pau
 paim|-|alma-de-mestre
@@ -42991,7 +42908,7 @@ palpar|v|apalpar|tatear
 palpação|-|tato
 palpebrite|-|blefarite
 palpitante|-|interessante|latejante
-palpitar|v|ver|sentir|correr|bater|surpreender|recorrer|prever|percorrer|renovar|saltar|aprofundar|supor|cheirar|agitar|renascer|vibrar|suspeitar|presumir|estalar|pulsar|vislumbrar|latir|sondar|vasculhar|antever|rastejar|apalpar|pressentir|latejar|ondular|descortinar|perscrutar|intuir|lustrar|arfar|esmiuçar|esquadrinhar|devassar|escarafunchar|conjeturar|bacorejar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|intuicionar|miudear|profundar|titilar|perquirir|perspirar|reverdecer
+palpitar|v|ver|sentir|correr|bater|surpreender|recorrer|prever|percorrer|renovar|saltar|aprofundar|supor|cheirar|agitar|renascer|vibrar|suspeitar|presumir|estalar|pulsar|vislumbrar|latir|sondar|vasculhar|antever|rastejar|apalpar|pressentir|latejar|ondular|descortinar|perscrutar|intuir|lustrar|arfar|esmiuçar|esquadrinhar|escarafunchar|conjeturar|bacorejar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|intuicionar|miudear|profundar|titilar|perquirir|perspirar|reverdecer
 palpitação|n|palpite|pancada|pulsação|arfada|latejo
 palpite|n|sentimento|filé|rebate|pressentimento|palpitação|bacorejo
 palpável|a|evidente|tangível
@@ -44011,7 +43928,6 @@ pegão|-|arcobotante
 pegão|n|botaréu
 peia|-|apernadeira|travelho
 peia|n|trava|impedimento|estorvo|trabelho
-peido|n|flato
 peitar|v|comprar|corromper|subornar
 peita|n|suborno|mão-pendente
 peiteiro|-|corruptor
@@ -44330,7 +44246,7 @@ perceção|-|luz|conhecimento|sentimento|noção|senso|compreensão|apreensão|d
 perceção|n|imagem|visão|sensação|sentimento|compreensão|entendimento|apreensão|intuição|conceção
 percluso|-|imóvel|fixo|paralítico
 percolação|-|lixiviação
-percorrer|v|ver|passar|seguir|andar|correr|visitar|bater|vencer|viajar|investigar|explorar|caminhar|recorrer|examinar|aprofundar|pisar|girar|cursar|transitar|trilhar|sondar|vasculhar|rastejar|apalpar|palpitar|galgar|descortinar|peregrinar|perscrutar|lustrar|esmiuçar|esquadrinhar|devassar|escarafunchar|palmilhar|vogar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|miudear|palmear|perquirir|profundar
+percorrer|v|ver|passar|seguir|andar|correr|visitar|bater|vencer|viajar|investigar|explorar|caminhar|recorrer|examinar|aprofundar|pisar|girar|cursar|transitar|trilhar|sondar|vasculhar|rastejar|apalpar|palpitar|galgar|descortinar|peregrinar|perscrutar|lustrar|esmiuçar|esquadrinhar|escarafunchar|palmilhar|vogar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|miudear|palmear|perquirir|profundar
 percorrido|a|andado|trilhado
 percuciente|a|profundo|penetrante
 percurso|n|caminho|rota|trajetória|itinerário|decurso|transcurso
@@ -44348,7 +44264,7 @@ perdidamente|r|loucamente|exageradamente
 perdida|n|perda|perca|meretriz|rameira
 perdidinho|-|apaparicado
 perdido|-|inutilizado|esgarrado
-perdido|a|esquecido|desaparecido|sumido|imoral|disperso|naufragado|devasso|extraviado|desencaminhado
+perdido|a|esquecido|desaparecido|sumido|imoral|disperso|naufragado|extraviado|desencaminhado
 perdiz-cinzenta|-|charrela
 perdiz-do-norte|-|charrela
 perdição|n|perda|desgraça|ruína|precipício|imoralidade|desonra
@@ -44594,7 +44510,7 @@ perplexo|-|engadanhado|volitante
 perplexo|a|confuso|suspenso|surpreso|surpreendido|duvidoso|admirado|espantado|indeciso|hesitante|abismado|vacilante|boquiaberto|pasmado|titubeante|irresoluto|banzado
 perplexão|n|perplexidade
 perpétuo|a|constante|permanente|eterno|contínuo|continuado|duradouro|interminável|incessante|perene|vitalício|ininterrupto|inalterável|sempiterno|perenal
-perquirir|v|correr|recorrer|percorrer|aprofundar|indagar|sondar|vasculhar|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|devassar|escarafunchar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|miudear|profundar
+perquirir|v|correr|recorrer|percorrer|aprofundar|indagar|sondar|vasculhar|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|escarafunchar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|miudear|profundar
 perquirição|n|investigação|indagação|inquirição|perquisição
 perquisição|n|investigação|indagação|perquirição
 perraria|n|desfeita|pirraça|perrice
@@ -44610,7 +44526,7 @@ perro|n|cão
 perruna|-|coice
 persa|a|pérsio|persiano
 perscrutador|-|clarividente|indagador
-perscrutar|v|procurar|buscar|correr|perguntar|investigar|explorar|pesquisar|recorrer|percorrer|aprofundar|apurar|averiguar|escavar|espreitar|indagar|demandar|sondar|vasculhar|rastejar|apalpar|palpitar|inquirir|descortinar|lustrar|esmiuçar|esquadrinhar|devassar|tatear|escarafunchar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|miudear|perquirir|profundar
+perscrutar|v|procurar|buscar|correr|perguntar|investigar|explorar|pesquisar|recorrer|percorrer|aprofundar|apurar|averiguar|escavar|espreitar|indagar|demandar|sondar|vasculhar|rastejar|apalpar|palpitar|inquirir|descortinar|lustrar|esmiuçar|esquadrinhar|tatear|escarafunchar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|miudear|perquirir|profundar
 perscrutável|a|indagável
 persecução|n|perseguição|acossamento
 perseguidor|-|galfarro
@@ -45076,7 +44992,7 @@ pindárico|-|ótimo|excelente
 pindérico|-|piroso
 pindérico|a|excelente|magnífico
 pinga-amor|-|namorador
-pingadeira|-|menstruação|defluxo
+pingadeira|-|defluxo
 pingado|a|embriagado
 pingalho|-|bebida|pinga
 pingalim|-|stick
@@ -45877,7 +45793,7 @@ porcalho|-|leitão|bácoro
 porcalhão|-|sujo|imundo|javardo|bodegão|besuntão
 porcamente|-|indecentemente
 porcaria|-|javardice|bodalhice|bodegada|caçurro|desasseio|potreia
-porcaria|n|sujeira|bosta|borrada|meleca|imundície|sujidade|imundice|porqueira|porcada|cochinada|porquidade|surro
+porcaria|n|sujeira|borrada|meleca|imundície|sujidade|imundice|porqueira|porcada|cochinada|porquidade|surro
 porcariço|n|porqueiro
 porca|-|chica|berrona
 porcentagem|n|percentagem
@@ -46433,7 +46349,7 @@ preitejar|v|preitear
 preito|n|homenagem|pacto|tributo|veneração|sujeição|vassalagem
 prejudicado|a|ofendido|quebrantado
 prejudicar|-|lixar|malfazer|quilhar|trambicar|trombicar
-prejudicar|v|perder|gastar|estragar|machucar|afetar|ofender|atrasar|ferir|sacrificar|dificultar|danificar|arruinar|minar|deteriorar|maltratar|apodrecer|molestar|lesar|embaraçar|inutilizar|desgraçar|traumatizar|danar|avariar|fornicar|estorvar|vitimar|estrepar|solapar|desfavorecer|aluir|cafumbar|daninhar|desajudar|desconsertar|desprover|desservir|empecer|escalavrar|estrompar|estuporar|maleficiar
+prejudicar|v|perder|gastar|estragar|machucar|afetar|ofender|atrasar|ferir|sacrificar|dificultar|danificar|arruinar|minar|deteriorar|maltratar|apodrecer|molestar|lesar|embaraçar|inutilizar|desgraçar|traumatizar|danar|avariar|estorvar|vitimar|estrepar|solapar|desfavorecer|aluir|cafumbar|daninhar|desajudar|desconsertar|desprover|desservir|empecer|escalavrar|estrompar|estuporar|maleficiar
 prejudicialmente|r|nocivamente
 prejudicial|a|contrário|mau|ofensivo|maligno|nocivo|maléfico|danoso|nefasto|pernicioso|funesto|lesivo|molesto|deletério|desvantajoso|daninho|ruinoso|infesto|nocente|nóxio
 prejulgar|v|presumir|pressupor|conjeturar|antejulgar|prefigurar
@@ -46694,7 +46610,7 @@ prevalecimento|-|prevalência|predomínio
 prevalência|-|prevalecimento
 prevalência|n|superioridade
 prevaricar|v|adulterar|perverter
-prevaricação|n|adultério|devassidão
+prevaricação|n|adultério
 prevenido|a|preparado|prudente|desconfiado|precavido|previdente|acautelado|cauto
 prevenir|-|sobreavisar
 prevenir|v|evitar|garantir|cuidar|impedir|preparar|guardar|avisar|influenciar|dispor|vigiar|armar|antecipar|remediar|esquivar|resguardar|advertir|acautelar|munir|precaver|atalhar|obviar|precatar|premunir|refugir|recatar
@@ -46961,7 +46877,7 @@ proflúvio|-|descarga|corrimento
 profundador|-|investigador
 profundamente|-|visceralmente|entranhadamente
 profundamente|r|profundo|intimamente
-profundar|v|correr|investigar|recorrer|percorrer|examinar|aprofundar|afundar|penetrar|escavar|sondar|vasculhar|rastejar|apalpar|palpitar|refundar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|devassar|escarafunchar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|miudear|perquirir
+profundar|v|correr|investigar|recorrer|percorrer|examinar|aprofundar|afundar|penetrar|escavar|sondar|vasculhar|rastejar|apalpar|palpitar|refundar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|escarafunchar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|miudear|perquirir
 profundas|-|inferno
 profundeza|n|profundidade|abismo|fundura
 profundidade|-|entranha
@@ -47223,8 +47139,6 @@ prostrar|v|ter|vencer|quebrar|conquistar|destruir|superar|derrubar|forçar|domin
 prostração|-|desanimo|hipocinesia|acurvamento
 prostração|n|enfraquecimento|abatimento|quebranto|languidez|extenuação|quebreira
 prostético|a|protético
-prostíbulo|-|randevu
-prostíbulo|n|serralho|lupanar|alcoice|alcouce
 prosápia|-|chibança
 prosápia|n|orgulho|vaidade|ascendência|progênie|bazófia|jactância|panturra|progénie
 prosélito|n|partidário|adepto|aderente|sectário|sequaz
@@ -47700,7 +47614,6 @@ pássaro-cou-cou|-|melriacho
 pássaro-rei|-|pica-peixe
 pássaro-ribeiro|-|pica-peixe
 pássaro|n|ave
-pático|a|libidinoso
 pátina|-|patine
 pátio|n|quintal|átrio|vestíbulo|eido|períbolo
 pátria|n|país|terra|nação|ninho|nacionalidade|berço|torrão
@@ -47907,7 +47820,6 @@ quaresma|n|quarentena
 quareógrafo|n|perspectógrafo
 quartau|-|quartão
 quarteirão|n|quadra
-quartejar|v|esquartejar
 quartel|-|paradeiro
 quartel|n|casa|período|época|abrigo|alojamento|domicílio|caserna|aquartelamento
 quarteto|n|quadra
@@ -47962,7 +47874,6 @@ quebreira|n|fadiga|quebradeira|prostração|quebramento
 quebro|-|quebratura
 quebro|n|requebro
 quebrável|a|frágil|quebradiço
-queca|-|cópula
 queda-dágua|n|cachoeira|catarata
 quedar|v|ficar|manter|parar|permanecer|deter|conservar|estacionar|persistir
 queda|-|prolapso
@@ -48063,7 +47974,7 @@ questão|-|inquisição|maca
 questão|n|problema|ponto|pergunta|assunto|tema|negócio|dúvida|discussão|demanda|tese|inquérito|pleito|quesito|interrogação|litígio|lide|contenda|pendência|querela|tira-puxa
 questões|-|dança
 quezilar|v|importunar|zangar|enquisilar
-quezilento|-|enfadonho|impertinente|importuno|fornicador|arreliador|enojadiço
+quezilento|-|enfadonho|impertinente|importuno|arreliador|enojadiço
 quezília|-|renzilha
 quezília|n|antipatia
 quiabo|-|mandande
@@ -48518,7 +48429,6 @@ rancoroso|a|odiento
 rancor|-|odiosidade
 rancor|n|raiva|ódio|ira|ressentimento|amargura|animosidade|sanha
 ranco|n|ranca
-randevu|-|prostíbulo
 randômico|a|aleatório
 ranfar|-|furtar
 ranfo|-|furto
@@ -48714,7 +48624,7 @@ rastejador|a|rastejante
 rastejante|-|réptil
 rastejante|a|rasteiro|rastejador
 rastejar|-|alesmar|colubrear
-rastejar|v|seguir|correr|investigar|recorrer|percorrer|submeter|aprofundar|rastrear|arrastar|humilhar|ajoelhar|rebaixar|sujeitar|deprimir|sondar|vasculhar|apalpar|agachar|palpitar|achatar|ondular|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|devassar|serpentear|escarafunchar|rastear|avassalar|cobrear|colear|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|humildar|miudear|ondear|perquirir|profundar|serpentar|reptar|rojar|serpear|zumbrir
+rastejar|v|seguir|correr|investigar|recorrer|percorrer|submeter|aprofundar|rastrear|arrastar|humilhar|ajoelhar|rebaixar|sujeitar|deprimir|sondar|vasculhar|apalpar|agachar|palpitar|achatar|ondular|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|serpentear|escarafunchar|rastear|avassalar|cobrear|colear|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|humildar|miudear|ondear|perquirir|profundar|serpentar|reptar|rojar|serpear|zumbrir
 rastelar|v|limpar|assedar
 rastelo|n|restelo|ancinho|sedeiro
 rastilhar|-|esfuziar
@@ -49223,7 +49133,7 @@ recordação|n|presente|memória|tradição|lembrança|eco|monumento|recordo|fla
 recordo|n|recordação
 recorrente|a|perene|apelante
 recorrente|n|apelante
-recorrer|v|usar|voltar|tornar|correr|servir|aproveitar|utilizar|dirigir|investigar|ocupar|percorrer|aprofundar|apelar|empregar|invocar|evocar|sondar|vasculhar|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|devassar|escarafunchar|confugir|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|miudear|perquirir|profundar
+recorrer|v|usar|voltar|tornar|correr|servir|aproveitar|utilizar|dirigir|investigar|ocupar|percorrer|aprofundar|apelar|empregar|invocar|evocar|sondar|vasculhar|rastejar|apalpar|palpitar|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|escarafunchar|confugir|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|miudear|perquirir|profundar
 recorrência|n|repetição
 recortador|-|recortilha
 recortado|n|recorte
@@ -49668,9 +49578,8 @@ regradamente|r|moderadamente
 regrado|-|bem-comportado
 regrado|a|prudente|moderado|sensato|pautado
 regrar|v|regular|dirigir|governar|orientar|ajustar|guiar|alinhar|pautar|reger|moderar|taxar|compassar
-regras|n|menstruação
 regra|-|mambo
-regra|n|lei|ordem|modelo|medida|princípio|disposto|norma|regulamento|moderação|menstruação|régua|prudência|compasso|mandamento|preceito|cânone|ditame
+regra|n|lei|ordem|modelo|medida|princípio|disposto|norma|regulamento|moderação|régua|prudência|compasso|mandamento|preceito|cânone|ditame
 regredir|v|retroceder|involuir|retrogradar
 regressar|v|chegar|voltar|vir|tornar|retornar|devolver|reverter|retroceder|volver|revir|retrogradar
 regressivo|-|retroativo
@@ -50684,7 +50593,7 @@ retalgia|-|proctalgia
 retalhado|a|cortado|interciso
 retalhadura|-|despedaçamento
 retalhar|-|retraçar
-retalhar|v|partir|cortar|dividir|separar|golpear|dissecar|recortar|esquartejar|fragmentar|fracionar|seccionar|cindir|sulcar|escalpelar|afatiar|atassalhar|espostejar|secionar
+retalhar|v|partir|cortar|dividir|separar|golpear|dissecar|recortar|fragmentar|fracionar|seccionar|cindir|sulcar|escalpelar|afatiar|atassalhar|espostejar|secionar
 retalhista|n|varejista
 retalho|-|nesga
 retalho|n|pedaço|fração|varejo
@@ -51973,7 +51882,7 @@ saião|a|insolente|petulante
 saião|n|algoz
 sal-gema|-|halite
 salabórdia|n|sensaboria
-salacidade|n|libertinagem|devassidão|salácia
+salacidade|n|libertinagem|salácia
 salada_russa|-|confusão|trapalhada
 salada|-|alface
 salada|n|confusão|ensalada
@@ -51986,8 +51895,8 @@ salama|n|salamaleque
 salame|n|salamaleque
 salamurdo|-|sonso
 salar|v|trabalhar
-salaz|-|impúdico|libidinosso
-salaz|a|sensual|libertino|lascivo|devasso|voluptuoso|lúbrico|impudico
+salaz|-|impúdico
+salaz|a|sensual|libertino|lascivo|voluptuoso|lúbrico|impudico
 sala|n|quarto|salão|aposento
 saldar|v|pagar|cobrir|resgatar|satisfazer|liquidar|zerar|quitar|solver|exsolver|persolver
 saldo|-|promoções|fabal
@@ -52227,12 +52136,11 @@ sangrento|a|sanguíneo|ensanguentado|renhido|sanguinolento|cruento|sanguento
 sangria|n|sangradura
 sangue-frio|-|presença|estômago|serenidade|frieza|estribeira
 sanguechuva|-|hemorragia
-sangueira|n|chacina
 sanguentado|a|ensanguentado
 sanguento|a|sangrento|sanguinolento
 sanguessuga|n|parasita
 sangue|-|hemolinfa
-sangue|n|vida|família|linha|raça|linhagem|menstruação|seiva|estirpe
+sangue|n|vida|família|linha|raça|linhagem|seiva|estirpe
 sanguificativo|a|sanguífico
 sanguificação|n|hematose
 sanguinha|n|erva-da-muda
@@ -52511,7 +52419,6 @@ saturante|-|cansativo
 saturar|v|carregar|encher|satisfazer|chatear|repassar|infiltrar|saciar|aborrecer|enjoar|fartar|amolar|impregnar|entediar|enfartar|maçar|embeber|enojar|enfadar|embeberar|embuchar|enfarar|enfastiar|morrinhar|nausear|transir
 saturação|-|repleção
 saturação|n|saciedade
-saturnal|n|orgia|devassidão
 saturniano|-|saturnino
 saturnino|-|saturniano
 satânico|a|infernal|diabólico|demoníaco
@@ -52950,12 +52857,12 @@ sensitivo|a|pungente
 sensivelmente|-|quase
 senso|-|perceção|circunspeção
 senso|n|sentido|juízo|entendimento|siso|circunspecção|sisudez
-sensualidade|n|luxúria|erotismo|volúpia|lascívia|voluptuosidade|carnalidade|sensualismo|lubricidade|libidinagem
+sensualidade|n|luxúria|volúpia|voluptuosidade|carnalidade|sensualismo|lubricidade
 sensualismo|n|sensualidade
 sensualmente|-|voluptuosamente
 sensualmente|r|lubricamente
-sensual|-|impúdico|libidinosso
-sensual|a|material|carnal|obsceno|libidinoso|lascivo|lânguido|voluptuoso|venéreo|licencioso|luxurioso|lúbrico|concupiscente|heterista|salaz
+sensual|-|impúdico
+sensual|a|material|carnal|obsceno|lascivo|lânguido|voluptuoso|venéreo|licencioso|luxurioso|lúbrico|concupiscente|heterista|salaz
 sensível|-|solidário|compreensivo|senciente|percetível|compassível
 sensível|a|sentido|considerável|delicado|sentimental|terno|suscetível|tangível|mimoso|apreciável|impressionável|percetível
 sensório|-|centro|núcleo
@@ -53129,7 +53036,7 @@ serrador|-|serra-serra
 serradura|n|serragem|serração|serrim
 serragem|n|serração|serradura
 serralha|-|serrilha
-serralho|n|harém|prostíbulo
+serralho|n|harém
 serrana|-|negrinha|montanhesa|serranilha
 serrania|n|cordilheira|serraria
 serranilha|-|serrana
@@ -53468,7 +53375,7 @@ sindicante|a|sindicador
 sindicante|n|sindicador
 sindicar|v|investigar|fiscalizar|averiguar|interrogar|inquirir
 sindicação|n|inquérito|sindicância
-sindicância|n|investigação|inquérito|devassa|inquirição|sindicação
+sindicância|n|investigação|inquérito|inquirição|sindicação
 sinecura|-|tribuneca
 sinecura|n|benesse|prebenda|conezia
 sineiro|-|campeiro
@@ -54003,7 +53910,7 @@ sonave|n|viga
 sondador|-|guarda-barreira
 sondado|-|investigado|pesquisado|examinado
 sondagem|-|pesquisa|investigação
-sondar|v|procurar|correr|investigar|explorar|recorrer|percorrer|examinar|aprofundar|averiguar|espionar|pulsar|vasculhar|fuçar|rastejar|apalpar|palpitar|inquirir|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|devassar|auscultar|tatear|escarafunchar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|miudear|perquirir|profundar|tentear
+sondar|v|procurar|correr|investigar|explorar|recorrer|percorrer|examinar|aprofundar|averiguar|espionar|pulsar|vasculhar|fuçar|rastejar|apalpar|palpitar|inquirir|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|auscultar|tatear|escarafunchar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|miudear|perquirir|profundar|tentear
 sonda|-|pesquisa|prumo
 soneca|n|sonata|sonolência|roncada
 sonegado|-|escondido|coberto|oculto|latente|velado|encoberto|obducto|acaçapado
@@ -54769,7 +54676,6 @@ surtida|n|ataque|investida
 surto|a|ancorado|fundeado
 surto|n|epidemia|ambição|arranco|irrupção
 surucar|v|cair|desabar|desmoronar|ruir|implodir|derrocar
-suruma|-|marijuana
 sururucar|v|passar|quebrar|rolar|sacudir|rebolar|peneirar|requebrar|gingar|bambolear|menear|sacolejar|bambalear|bolear|joeirar|rabear|rebolir|saçaricar|saracotear|sarandear
 sururu|n|confusão|desordem
 suru|a|suro
@@ -55288,7 +55194,6 @@ taquilha|n|taqueira
 taquígrafo|n|estenógrafo
 taquímetro|-|velocímetro
 taquímetro|n|conta-giros
-tarado|-|anormal
 taralhar|v|pipilar
 taralhouco|-|senil
 taralhão|-|caça-moscas|fura-figos|moscanho|pardinha|tarrasca|tralhão-branquinho|tralhão-galego|tralharão
@@ -55703,7 +55608,7 @@ tentar|v|querer|procurar|provocar|experimentar|arriscar|estimular|solicitar|aten
 tentativa|n|experiência|teste|esforço|ensaio|investida|tentame
 tentativo|a|tentante
 tentação|-|quizango
-tentação|n|assalto|provocação|cócegas|prurido|fornicoques
+tentação|n|assalto|provocação|cócegas|prurido
 tentear|v|examinar|sondar|apalpar|tatear
 tenteio|-|exame|equilíbrio|tento|cálculo
 tentilhão|-|chopim|batachim|chincho|pachacim|pardal-de-asa-branca|pardal-dos-castanheiros|patachim|pintalhão
@@ -56633,7 +56538,7 @@ trabalhador|a|operário|esforçado|diligente|laborioso|operoso
 trabalhador|n|empregado|ganhador|operário|jornaleiro|obreiro|ganha-dinheiro
 trabalhado|a|trabalhoso|lavrado
 trabalhar|-|jobar
-trabalhar|v|fazer|pensar|andar|lidar|procurar|cuidar|agir|imaginar|considerar|funcionar|operar|refletir|negociar|manipular|esforçar|girar|proceder|contemplar|especular|cavar|meditar|conceber|ponderar|empenhar|mastigar|atormentar|discursar|raciocinar|cogitar|manobrar|desdobrar|traficar|lavrar|salar|trafegar|discorrer|laborar|matutar|intentar|comerciar|labutar|obrar|diligenciar|afanar|devanear|arrazoar|briquitar|chatinar|empenhorar|excogitar|forcejar|mercadejar|mercanciar|mercantilizar|moirejar|mourejar|razoar|reflexionar|trabucar
+trabalhar|v|fazer|pensar|andar|lidar|procurar|cuidar|agir|imaginar|considerar|funcionar|operar|refletir|negociar|manipular|esforçar|girar|proceder|contemplar|especular|cavar|meditar|conceber|ponderar|empenhar|mastigar|atormentar|discursar|raciocinar|cogitar|manobrar|desdobrar|lavrar|salar|trafegar|discorrer|laborar|matutar|intentar|comerciar|labutar|obrar|diligenciar|afanar|devanear|arrazoar|briquitar|chatinar|empenhorar|excogitar|forcejar|mercadejar|mercanciar|mercantilizar|moirejar|mourejar|razoar|reflexionar|trabucar
 trabalheira|n|trabalhão|azáfama
 trabalhista|a|laboral
 trabalhoso|a|difícil|pesado|trabalhado|árduo|íngreme|custoso|laborioso|molesto|tormentoso|operoso|afanoso|fadigoso|negregado
@@ -56647,7 +56552,7 @@ trabelho|n|peia|trambelho
 trabucada|n|estrondo
 trabucar|v|trabalhar|lidar|trafegar|laborar|labutar|obrar|afanar|briquitar|moirejar|mourejar
 trabulo|-|traçador
-trabuzanada|-|menstruação|mal-estar
+trabuzanada|-|mal-estar
 trabuzana|n|tempestade|indigestão
 tracalhaz|n|naco
 tracambista|n|biltre
@@ -56666,13 +56571,8 @@ tradutor|a|trasladador
 tradutor|n|intérprete
 traduzir|v|ler|mostrar|tornar|abrir|descobrir|explicar|resolver|pôr|demonstrar|representar|revelar|expor|refletir|esclarecer|declarar|transportar|denunciar|interpretar|significar|manifestar|testemunhar|designar|ilustrar|decifrar|liquidar|simbolizar|figurar|soletrar|elucidar|espelhar|estampar|desatar|decodificar|descodificar|verter|escancarar|patentear|explanar|denotar|aclarar|transplantar|trasladar|transladar|decriptar|delucidar|dilucidar|emblemar|enuclear|patentizar|transluzir|transverberar|transverter
 tradução|n|versão|interpretação|translação
-trafegar|v|trabalhar|lidar|negociar|girar|traficar|laborar|comerciar|labutar|obrar|afanar|briquitar|chatinar|mercadejar|mercanciar|mercantilizar|moirejar|mourejar|trabucar|trafeguear
+trafegar|v|trabalhar|lidar|negociar|girar|laborar|comerciar|labutar|obrar|afanar|briquitar|chatinar|mercadejar|mercanciar|mercantilizar|moirejar|mourejar|trabucar|trafeguear
 trafeguear|v|trafegar
-traficante|-|dealer|cambolador
-traficante|n|fajardo|chatim
-traficar|v|trabalhar|negociar|girar|trafegar|comerciar|chatinar|mercadejar|mercanciar|mercantilizar|veniagar
-traficância|-|alcavala|chatinagem
-traficância|n|ciganice
 trafulha|-|trafulhice
 trafulha|n|trapaça
 trafulhice|-|aldrabice|trafulha|intrujice|fulheira
@@ -57253,7 +57153,7 @@ trepadeira-azul|-|carrapito|alhorca|descedeira|marinhadeira-maior|pica-pau-cinze
 trepadeira|-|estrelinha|cértia|enliço|bons-dias
 trepador|-|atrevido
 trepanação|n|trépano
-trepar|v|subir|montar|vingar|escalar|engatar|copular|galgar|grimpar|marinhar|sungar
+trepar|v|subir|montar|vingar|escalar|engatar|galgar|grimpar|marinhar|sungar
 trepa|n|sova|tunda
 trepicar|v|implicar|contender
 trepidante|-|saltitante
@@ -57446,7 +57346,7 @@ trip|-|evasão
 tripé|-|cavalete|tripó
 tripé|n|trípode|tripeça
 tripó|-|tripé
-tripúdio|n|deboche|libertinagem|crápula|devassidão|desregramento
+tripúdio|n|deboche|libertinagem|crápula|desregramento
 triquestroques|n|equívoco|trocadilho
 triques|-|aperaltada
 triques|a|aperaltado
@@ -57651,7 +57551,7 @@ truanaz|n|truão
 truanesco|-|chocarreiro
 truanice|n|chocarrice|momice
 trucidante|-|cruel|feroz
-trucidar|v|matar|massacrar|chacinar
+trucidar|v|matar|massacrar
 truculento|a|terrível|cruel|bruto|violento|brutal|feroz|bárbaro|atroz
 truculência|n|crueldade|ferocidade
 trufa|-|rodilha|redoiça|túbara|túbera
@@ -57671,15 +57571,14 @@ truão|-|apinário
 truão|n|palhaço|bobo|bufão|jogral|saltimbanco|histrião|pelotiqueiro|truanaz
 truísmo|-|trivialidade
 tráfega|n|afã|azáfama
-tráfego|n|trabalho|comércio|trânsito|circulação|tráfico|convivência|afã
-tráfico|n|negócio|comércio|trânsito|circulação|tráfego|mercancia
+tráfego|n|trabalho|comércio|trânsito|circulação|convivência|afã
 trágico|a|horrível|sinistro|fatídico|nefasto|funesto
 trâmites|-|termo
 trâmite|-|corrume
 trâmite|n|senda
 trâmuei|n|tranvia
 trânsfuga|n|desertor|apóstata
-trânsito|n|morte|acesso|passagem|perda|circulação|tráfego|tráfico|trajeto|passamento
+trânsito|n|morte|acesso|passagem|perda|circulação|tráfego|trajeto|passamento
 tréguas|n|indúcias
 trégua|n|armistício
 trémulo|-|convulsivo|bruxuleante
@@ -58295,10 +58194,10 @@ urgueira|-|chamiça
 urgueira|n|urze
 urgência|n|necessidade|emergência|pressa|exigência|aperto|mister|premência
 urinar|-|mictar
-urinar|v|mijar|desaguar
-urina|n|xixi|mija|mijo|pipi|chichi
+urinar|v|desaguar
+urina|n|xixi|pipi|chichi
 urinação|-|micção
-urinol|n|penico|sumidouro|mictório|bacio|bispote|mijadeiro
+urinol|n|penico|sumidouro|mictório|bacio|bispote
 urinoso|a|urinário
 urinário|a|urinoso
 urna|n|cista
@@ -58732,7 +58631,7 @@ vascoso|-|agonizante|ansiado
 vasco|-|vascongado
 vascularizar|-|ativar
 vascularização|-|atividade|movimentação|agitação
-vasculhar|v|procurar|correr|recorrer|percorrer|aprofundar|revistar|revolver|sondar|rastejar|apalpar|palpitar|remexer|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|devassar|escarafunchar|forragear|basculhar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|miudear|perquirir|profundar
+vasculhar|v|procurar|correr|recorrer|percorrer|aprofundar|revistar|revolver|sondar|rastejar|apalpar|palpitar|remexer|descortinar|perscrutar|lustrar|esmiuçar|esquadrinhar|escarafunchar|forragear|basculhar|desfibrar|desmiuçar|despiolhar|escrutar|esmerilar|esmerilhar|esmiudar|espiolhar|miudear|perquirir|profundar
 vasculho|n|basculho|vassouro
 vaseirão|-|comilão
 vasento|a|vasoso
@@ -58856,7 +58755,7 @@ velhacaria|-|ruindade|maquiavelismo|bargantaria|estrangeirinha|gajice|granjolice
 velhacaria|n|malícia|falcatrua|muamba|patifaria|picardia|galezia|tratantada|velhacada|velhacagem
 velhacaz|n|velhacão
 velhaco|-|gabiru|tartufo|estradeiro|cadelo|estafador|macanjo|manata|marmanjola|ronhoso|socarrão|taboqueiro|tartufista|ulisseu|zagorro
-velhaco|a|maroto|traiçoeiro|manhoso|ardiloso|maquiavélico|espertalhão|devasso|sonso|tratante|tacanho|brejeiro|pícaro|zaino|girigote|ribaldo|solerte|taimado|tramposo|treteiro
+velhaco|a|maroto|traiçoeiro|manhoso|ardiloso|maquiavélico|espertalhão|sonso|tratante|tacanho|brejeiro|pícaro|zaino|girigote|ribaldo|solerte|taimado|tramposo|treteiro
 velhaco|n|pirata|águia|traste|patife|espertalhão|tratante|brejeiro|bilontra|chatim|marmanjão|ribaldo|tramista|vergalho
 velhacão|n|velhacaz|velhacório
 velhacório|n|velhacão
@@ -58949,7 +58848,6 @@ veneração|n|amor|respeito|estima|culto|altar|adoração|devoção|reverência|
 venereologia|-|cipridologia
 venerável|a|santo|augusto|sagrado|respeitável|patriarcal|sacro|venerando|almo
 veneta|n|mania|telha|sécia|tineta
-veniagar|v|traficar
 veniaga|n|comércio|mercadoria
 venial|a|perdoável|desculpável
 venida|n|vingança|diligência
@@ -59001,7 +58899,7 @@ venustidade|n|beleza|formosura
 venusto|a|elegante
 venábulo|n|dardo
 venéfico|a|venenoso|maléfico
-venéreo|a|sensual|genital
+venéreo|a|sensual
 venéreo|n|sífilis
 ver-o-peso|-|exame|fiscalização
 veracidade|-|historicidade
@@ -59330,13 +59228,10 @@ via|-|tramite
 via|n|meio|sistema|caminho|linha|modo|canal|direção|estrada|rumo|trajetória|conduto
 vibordo|-|voborde
 vibordo|n|amurada
-vibrador|-|vibrante|vibratório
 vibrado|-|desferido
-vibrante|-|vibrador
 vibrante|a|fino|vibratório|vibrátil
 vibrar|-|dedilhar
 vibrar|v|jogar|mandar|bater|lançar|arrumar|atirar|disparar|ferir|saltar|projetar|soar|agitar|cuspir|sacudir|estalar|arremessar|pulsar|latir|excitar|estremecer|comover|expelir|palpitar|tacar|tanger|latejar|arfar|brandir|esgrimir|alijar|arrojar|desfechar|dardejar|estrepitar|fremir|jacular|rojar|titilar
-vibratório|-|vibrador
 vibratório|a|vibrante|vibrátil
 vibração|-|empolgamento
 vibração|n|balanço|tremor|oscilação|trepidação|frêmito
@@ -59856,8 +59751,8 @@ voluntarioso|a|teimoso|caprichoso
 voluntário|a|espontâneo
 voluptuosamente|-|sensualmente
 voluptuosidade|n|delícia|sensualidade|deleite|volúpia
-voluptuoso|-|impúdico|libidinosso|voluptuário
-voluptuoso|a|delicioso|sensual|libidinoso|lascivo|lânguido|deleitoso|lúbrico|salaz
+voluptuoso|-|impúdico|voluptuário
+voluptuoso|a|delicioso|sensual|lascivo|lânguido|deleitoso|lúbrico|salaz
 voluptuário|-|voluptuoso
 volutabro|-|pantanal
 volutabro|n|pântano|brejo|desonestidade|lamaçal|atoleiro|lodaçal|esterqueira
@@ -59869,7 +59764,7 @@ volver|v|chegar|voltar|vir|tornar|virar|dirigir|retornar|decorrer|devolver|regre
 volvido|a|passado|decorrido
 volvo|-|vólvulo
 volátil|a|instável|voador|volúvel
-volúpia|n|delícia|sensualidade|luxúria|moleza|lascívia|voluptuosidade
+volúpia|n|delícia|sensualidade|luxúria|moleza|voluptuosidade
 volúvel|-|coquete
 volúvel|a|volante|variável|instável|vago|desigual|volátil|versátil|inconstante|mutável|frívolo|movediço|bandeiro|bifronte|mudável|voltário|voltívolo
 vomitado|-|cuspido|expelido|vómito
@@ -59922,7 +59817,7 @@ vulgaridade|n|banalidade|trivialidade|vulgarismo
 vulgarismo|n|palavrão|vulgaridade
 vulgarizador|-|propalador
 vulgarizado|a|esparso
-vulgarizar|v|divulgar|publicar|disseminar|derramar|propagar|generalizar|popularizar|familiarizar|banalizar|promulgar|universalizar|devassar|trivializar|abandalhar|propalar
+vulgarizar|v|divulgar|publicar|disseminar|derramar|propagar|generalizar|popularizar|familiarizar|banalizar|promulgar|universalizar|trivializar|abandalhar|propalar
 vulgarização|n|divulgação|publicidade|propagação|popularização
 vulgarmente|r|comumente|vulgo|usualmente|comummente
 vulgar|-|correntio|parrana
