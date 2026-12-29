@@ -168,7 +168,7 @@ function salta(de, para) {
   const velho = antes.paginas[i]?.texto ?? '';
   livro = { ...novo, atualizado: livro.atualizado, paginas: novo.paginas.map(p => ({ ...p })) }; hist.de = livro;
   pag = Math.min(i < 0 ? pag : i, livro.paginas.length - 1);
-  alvo = null; $('aviso').hidden = true; if ($('defs').open && document.activeElement.type === 'number') document.activeElement.blur();
+  alvo = parIdeia = null; porLevar = false; $('aviso').hidden = true; if ($('defs').open && document.activeElement.type === 'number') document.activeElement.blur();
   mudou(); tudo(); botoesHist(); if ($('defs').open) mostraDefs();
   if (noTexto) { // o cursor fica no fim do que mudou
     const v = t.value; let f = 0; while (f < v.length && f < velho.length && v[v.length - 1 - f] === velho[velho.length - 1 - f]) f++;
@@ -295,7 +295,7 @@ function botoes() {
   $('b-tira-img').hidden = !atual().imagem; $('estilo').parentElement.hidden = !atual().imagem; $('estilo').value = atual().estilo; $('b-repoe').hidden = !atual().pos; $('b-repoe-img').hidden = !(atual().imagem && atual().img); $('t-pag').textContent = `Página ${pag + 1} de ${n}`;
   for (const b of $('cores').children) b.setAttribute('aria-pressed', b.dataset.cor === atual().cor);
 }
-function vai(i) { pag = Math.max(0, Math.min(i, livro.paginas.length - 1)); $('texto').value = atual().texto; desenhaPagina(); tiras(); botoes(); analisaTexto(); }
+function vai(i) { alvo = parIdeia = null; porLevar = false; pag = Math.max(0, Math.min(i, livro.paginas.length - 1)); $('texto').value = atual().texto; desenhaPagina(); tiras(); botoes(); analisaTexto(); }
 function insere(p, i) { livro.paginas.splice(i, 0, p); mudou(); vai(i); }
 function tudo() {
   if (hist.de !== livro) comecaHist();
@@ -356,10 +356,31 @@ function noCursor() {
   while (a < b && s[a] === '-') a++;
   return { a, b, w: s.slice(a, b), linha: s.slice(0, c).split('\n').length - 1 };
 }
-function segueCursor() {
+// Verso com que o verso i deve rimar: pelo esquema; sem esquema, o que já rima ou, se nenhum, como em ABAB.
+function versoPar(i) {
+  const v = versos[i]; if (!v) return null;
+  let ini = i, fim = i; while (ini > 0 && versos[ini - 1].l.trim()) ini--; while (fim + 1 < versos.length && versos[fim + 1].l.trim()) fim++;
+  const perto = f => { for (let j = i - 1; j >= ini; j--) if (f(j)) return j; for (let j = i + 1; j <= fim; j++) if (f(j)) return j; return null; };
+  const bloco = i - (i - ini) % 4, segue = e => perto(j => versos[j].u && j >= bloco && j < bloco + 4 && e[j - bloco] === e[i - bloco]);
+  if (livro.esquema) return segue(livro.esquema);
+  return (v.letra !== null ? perto(j => versos[j].letra === v.letra) : null) ?? segue('ABAB');
+}
+// A palavra escolhida no texto passa a ser a primeira ideia; a que rima com ela, a segunda.
+let porLevar = false, parIdeia = null;
+function levaIdeias() {
+  if (!porLevar || !alvo) return;
+  porLevar = false; analisaTexto();
+  const v = versos[alvo.linha], j = v && v.u === alvo.w && alvo.b >= inicioVerso(alvo.linha) + v.l.lastIndexOf(v.u) ? versoPar(alvo.linha) : null;
+  parIdeia = j === null ? null : { linha: j, w: versos[j].u };
+  $('d-1').value = alvo.w.toLowerCase(); $('d-2').value = parIdeia ? parIdeia.w.toLowerCase() : ''; $('d-rima').value = ''; quantas = 12;
+}
+const inicioVerso = i => versos.slice(0, i).reduce((s, v) => s + v.l.length + 1, 0);
+function abreIdeias() { aba = 'ideias'; escolhida = null; levaIdeias(); mostra(); }
+function segueCursor(e) {
   const c = noCursor(), v = versos[c.linha];
-  alvo = c.w ? c : null;
-  if (c.w) return procura(c.w, '');
+  alvo = c.w ? c : null; porLevar = !!c.w;
+  // a escrever, as ideias ficam como estão; ao tocar numa palavra, mudam
+  if (c.w) { if (aba === 'ideias' && e?.type === 'click') levaIdeias(); return procura(c.w, ''); }
   // verso vazio: procura rimas para o verso com que este deve rimar
   if (v && !v.l.trim() && c.linha > 0) {
     let j = v.par;
@@ -393,8 +414,8 @@ function passa(p, comum = 27) {
   const s = +$('f-sil').value, t = $('f-tipo').value;
   return (!s || (s === 4 ? p.silabas >= 4 : p.silabas === s)) && (!t || p.classes.has(t)) && (!$('f-comuns').checked || p.z >= comum);
 }
-const fichas_ = (l, par) => el('div', { className: 'grupo' }, ...l.map(p => {
-  const b = el('button', { textContent: p.w, onclick: () => escolhe(p) });
+const fichas_ = (l, par, segunda) => el('div', { className: 'grupo' }, ...l.map(p => {
+  const b = el('button', { textContent: p.w, onclick: () => escolhe(p, segunda) });
   if (escolhida && escolhida.w === p.w) b.setAttribute('aria-pressed', 'true');
   if (par && motor.rimam(p.w, par) === 'sim') b.className = 'rima';
   return b;
@@ -433,7 +454,7 @@ function mostraIdeias(r) {
     const [a, b] = boas, gs = motor.cruza(a.lista, b && b.lista, vale);
     if (gs.length) saida.push(el('h3', { textContent: b ? `«${a.t}» a rimar com «${b.t}»` : `Palavras de «${a.t}» que rimam entre si` }));
     for (const g of gs.slice(0, quantas)) saida.push(b
-      ? el('div', { className: 'cruza' }, el('span', { className: 'nota', textContent: a.t }), fichas_(g.a.slice(0, 8)), el('span', { className: 'nota', textContent: b.t }), fichas_(g.b.slice(0, 8)))
+      ? el('div', { className: 'cruza' }, el('span', { className: 'nota', textContent: a.t }), fichas_(g.a.slice(0, 8)), el('span', { className: 'nota', textContent: b.t }), fichas_(g.b.slice(0, 8), null, true))
       : el('div', { className: 'cruza', style: 'grid-template-columns:1fr' }, fichas_(g.a.slice(0, 10))));
     if (gs.length > quantas) saida.push(el('button', { textContent: 'Mostrar mais', onclick: () => { quantas += 24; mostra(); } }));
     if (!b) saida.push(el('h3', { textContent: `Outras palavras ligadas a «${a.t}»` }), fichas_(a.lista.map(i => i.p).filter(vale).slice(0, 40)));
@@ -473,12 +494,19 @@ function mostra() {
   if (!saida.length) saida.push(el('p', { textContent: $('f-comuns').checked || +$('f-sil').value || $('f-tipo').value ? 'Nada com estes filtros. Experimenta tirar «Só palavras comuns».' : 'Não encontrei nada para esta palavra.' }));
   r.replaceChildren(...saida);
 }
-function escolhe(p) {
+function escolhe(p, segunda) {
   escolhida = p; mostra();
   const cs = [...p.classes].map(c => motor.NOMES[c]).filter(Boolean).join(', ');
   const t = $('texto');
   const bs = [];
-  if (alvo && t.value.slice(alvo.a, alvo.b) === alvo.w) bs.push(el('button', { className: 'forte', textContent: `Trocar «${alvo.w}»`, onclick: () => { const { a, b, w } = alvo; const n = /^[A-ZÀ-Ý]/.test(w) ? p.w[0].toUpperCase() + p.w.slice(1) : p.w; alvo = null; poeTexto(n, a, b); escolhida = null; mostra(); } }));
+  const troca = (w, a, b, fim) => el('button', { textContent: `Trocar «${w}»`, onclick: () => { const n = /^[A-ZÀ-Ý]/.test(w) ? p.w[0].toUpperCase() + p.w.slice(1) : p.w; fim(n); poeTexto(n, a, b); escolhida = null; mostra(); } });
+  if (alvo && t.value.slice(alvo.a, alvo.b) === alvo.w) bs.push(troca(alvo.w, alvo.a, alvo.b, () => { alvo = null; }));
+  // nas ideias também dá para trocar a palavra do outro verso
+  if (aba === 'ideias' && parIdeia && versos[parIdeia.linha]?.u === parIdeia.w) {
+    const a = inicioVerso(parIdeia.linha) + versos[parIdeia.linha].l.lastIndexOf(parIdeia.w);
+    bs[segunda ? 'unshift' : 'push'](troca(parIdeia.w, a, a + parIdeia.w.length, n => { if (alvo && a < alvo.a) { const d = n.length - parIdeia.w.length; alvo.a += d; alvo.b += d; } parIdeia = null; }));
+  }
+  if (bs.length) bs[0].className = 'forte';
   bs.push(el('button', { textContent: 'Inserir no cursor', onclick: () => { const c = t.selectionStart, antes = t.value[c - 1]; poeTexto((antes && /[^\s—(«]/.test(antes) ? ' ' : '') + p.w, c, t.selectionEnd); escolhida = null; mostra(); } }),
     el('button', { textContent: 'Ver rimas', onclick: () => { aba = 'rimas'; procura(p.w); } }), el('button', { textContent: 'Ver sinónimos', onclick: () => { aba = 'sin'; procura(p.w); } }));
   $('acao').replaceChildren(el('p', {}, el('strong', { textContent: p.w }), ` · ${p.silabas} ${p.silabas === 1 ? 'sílaba' : 'sílabas'}${cs ? ' · ' + cs : ''}`), el('div', { className: 'linha' }, ...bs));
@@ -744,8 +772,8 @@ $('i-docs').hidden = noClaude; $('i-docs').onsubmit = e => { e.preventDefault();
 $('i-volta').onclick = () => { mostraOrigem(); passoImportar(''); };
 $('i-cria').onclick = () => terminaImportar(true); $('i-junta').onclick = () => terminaImportar(false);
 $('procura').onsubmit = e => { e.preventDefault(); if (dedo.matches) $('palavra').blur(); procura($('palavra').value); };
-$('a-rimas').onclick = () => { aba = 'rimas'; escolhida = null; mostra(); }; $('a-sin').onclick = () => { aba = 'sin'; escolhida = null; mostra(); }; $('a-ideias').onclick = () => { aba = 'ideias'; escolhida = null; mostra(); };
-$('ideias').onsubmit = e => { e.preventDefault(); if (dedo.matches) document.activeElement.blur(); escolhida = null; quantas = 12; mostra(); };
+$('a-rimas').onclick = () => { aba = 'rimas'; escolhida = null; mostra(); }; $('a-sin').onclick = () => { aba = 'sin'; escolhida = null; mostra(); }; $('a-ideias').onclick = abreIdeias;
+$('ideias').onsubmit = e => { e.preventDefault(); if (parIdeia && $('d-2').value.trim() !== parIdeia.w.toLowerCase()) parIdeia = null; if (dedo.matches) document.activeElement.blur(); escolhida = null; quantas = 12; mostra(); };
 for (const i of ['f-sil', 'f-tipo', 'f-comuns']) $(i).onchange = mostra;
 $('b-ver').onclick = abreLeitor; $('l-fecha').onclick = fechaLeitor; $('l-ant').onclick = () => mostraVista(vista - 1); $('l-seg').onclick = () => mostraVista(vista + 1);
 // rodar o telemóvel muda a largura: fica na mesma página
@@ -764,7 +792,7 @@ addEventListener('keydown', e => {
 for (const b of $('separadores').children) b.onclick = () => vaiPara(b.dataset.ir);
 $('q-rimas').onclick = () => { aba = 'rimas'; escolhida = null; mostra(); vaiPara('palavras'); };
 $('q-sin').onclick = () => { aba = 'sin'; escolhida = null; mostra(); vaiPara('palavras'); };
-$('q-ideias').onclick = () => { aba = 'ideias'; escolhida = null; mostra(); vaiPara('palavras'); };
+$('q-ideias').onclick = () => { abreIdeias(); vaiPara('palavras'); };
 $('b-menu').onclick = () => $('b-menu').setAttribute('aria-expanded', $('menu').classList.toggle('aberto'));
 document.addEventListener('click', e => { if (!e.target.closest('#b-menu') && (!e.target.closest('#menu') || e.target.closest('button'))) fechaMenu(); });
 vaiPara('pagina');
