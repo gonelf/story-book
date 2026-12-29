@@ -28,6 +28,7 @@ Não tem dependências nem compilação. Aqui os livros ficam guardados no brows
 - `lib/`: PDF.js 4.10.38, Tesseract.js 5.1.1 e modelo português (`por.txt`, em base64), licença Apache 2.0. Única alteração, em `tesseract.worker.js`: o nome da língua vem de `code` e não de `data` (erro da versão 5.1.1 com modelos passados em memória).
 - `dados/`: gerados por `ferramentas/gerar.sh`; não editar à mão.
 - `dados/sentidos.bin`: gerado por `ferramentas/gerar-sentidos.py`; volta a gerá-lo se o léxico mudar.
+- `ferramentas/versao.js`: correr depois de mudar um `.js` ou o `.css`, para o browser ir buscar a versão nova.
 - `ferramentas/testar.js`: testes (`node ferramentas/testar.js`; com palavras a seguir, mostra os resultados).
 
 ## Fontes e licenças dos dados
