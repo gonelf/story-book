@@ -5,7 +5,7 @@ Oficina para escrever livros infantis em verso, em português de Portugal.
 - **Página a página**: pré-visualização sempre visível, setas e miniaturas para mudar de página, texto editável com atualização imediata, texto por cima da imagem, que se arrasta e alarga; cor e letra. A imagem entra inteira e também se arrasta e redimensiona. Tamanho das páginas e das imagens em Definições. Anular e refazer com Ctrl/⌘+Z e Ctrl/⌘+Shift+Z (ou Ctrl+Y).
 - **Rimas**: marca os versos que rimam, avisa quando falham o esquema (AABB, ABAB…) e conta sílabas métricas.
 - **Palavras**: rimas perfeitas, quase rimas e toantes, com filtros; sinónimos na mesma forma (gatos → bichanos), com destaque para os que mantêm a rima.
-- **Ideias**: palavras ligadas a uma ideia que rimam com as de outra (cansado × dormir), entre si ou com uma palavra dada.
+- **Ideias**: palavras ligadas a uma ideia que rimam com as de outra (cansado × dormir), entre si ou com uma palavra dada. Se a palavra tiver vários sentidos (ramo), usa o que combina com os versos e deixa trocar.
 - **Importar**: PDF, texto ou link do Google Docs (partilhado com «Qualquer pessoa com o link»), com revisão página a página. Do PDF saem o texto e a ilustração; se a página for uma imagem, o texto é reconhecido (OCR em português). Tudo corre no browser: os ficheiros não são enviados para nenhum serviço de conversão. O documento do Google é pedido diretamente ao Google.
 - **Telemóvel**: separadores Página, Texto e Palavras; texto e imagem movem-se com o dedo.
 - **Livro**: modo de leitura, ficheiro para imprimir ou guardar em PDF, cópia de segurança.

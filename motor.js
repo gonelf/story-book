@@ -5,6 +5,11 @@
 
   const VAZIAS = new Set('muito muita muitos muitas mais menos pouco pouca não ser estar ter haver fazer coisa como quando para com sem por'.split(' '));
 
+  const INFANTIL = 'árvore passarinho coelho bosque flor jardim menina brincar céu lua mar barco casa avó cama brinquedo ninho estrela';
+  const SOLTAS = new Set('esse essa desse dessa nesse nessa este esta deste desta neste nesta aquele aquela vário vários várias vasto diverso diversos outro outra num numa sim nenhum nenhuma tanto tanta alguma algum muita'.split(' '));
+  // sentidos que os textos da internet quase não mostram
+  const MAIS = { pena: 'pluma plumas plumagem asa asas ave' };
+
   function cria(textoLexico, textoSinonimos) {
     const palavras = new Map(), formas = new Map();
     const exata = new Map(), solta = new Map(), toante = new Map();
@@ -139,21 +144,83 @@
       }
       return melhor && melhor.w;
     }
+    // Cada palavra como vetor de comprimento 1, ou null.
+    function vetor(w) { const i = sent.onde.get(w); if (i === undefined) return null; const v = new Float32Array(sent.dims); for (let j = 0; j < v.length; j++) v[j] = sent.q[i * v.length + j] / sent.norma[i]; return v; }
+    const pontos = (a, b) => { let s = 0; for (let j = 0; j < a.length; j++) s += a[j] * b[j]; return s; };
+    const unita = v => { const n = Math.sqrt(pontos(v, v)) || 1; return v.map(x => x / n); };
+    const vizinhas = (alvo, min) => { const { q, norma, dims } = sent, r = []; for (let i = 0, k = 0; i < sent.ws.length; i++) { let s = 0; for (let j = 0; j < dims; j++) s += alvo[j] * q[k++]; s /= norma[i]; if (s > min) r.push([sent.ws[i], s]); } return r; };
+    // Assunto de um texto. O das histórias infantis conta sempre um pouco: num livro destes, um ramo é de árvore.
+    function assunto(texto, menos) {
+      const soma = new Float32Array(sent.dims), lm = palavras.get(menos), junta = (t, peso) => {
+        const a = new Float32Array(sent.dims);
+        for (const w of new Set(t.toLowerCase().split(/[^a-zà-ÿ-]+/))) {
+          const p = palavras.get(w), v = p && !F.CLITICAS.has(w) && !VAZIAS.has(w) && vetor(w);
+          if (!v || (lm && p.leituras[0].lema === lm.leituras[0].lema)) continue;
+          const n = Math.max(.1, (62 - p.z) / 20); // palavras muito comuns dizem pouco
+          for (let j = 0; j < a.length; j++) a[j] += n * v[j];
+        }
+        unita(a).forEach((x, j) => { soma[j] += peso * x; });
+      };
+      junta(texto, 1); junta(INFANTIL, .8);
+      return unita(soma);
+    }
+    // Sentidos de uma palavra: junta as vizinhas em grupos parecidos entre si (ramo: galho, caule… / setor, mercado…).
+    const jaSentidos = new Map();
+    function sentidosDe(w) {
+      w = F.limpa(w);
+      if (jaSentidos.has(w)) return jaSentidos.get(w);
+      const eu = palavras.has(w) && vetor(w); let r = { varios: false, lista: [] };
+      if (eu) {
+        const lema = p => p.leituras[0].lema, meu = lema(palavras.get(w)), perto = new Map(vizinhas(eu, .33).sort((a, b) => b[1] - a[1]).slice(0, 140));
+        for (const g of sinonimos(w)) if (g.classe !== 'verbo' || palavras.get(w).leituras[0].c === 'v') for (const p of g.palavras) { const v = vetor(p.w); if (v && p.z >= 20) perto.set(p.w, Math.max(.45, pontos(eu, v))); }
+        for (const x of (MAIS[w] || '').split(' ')) if (x && vetor(x)) perto.set(x, .5);
+        const ps = [...perto.keys()].filter(x => { const p = palavras.get(x); return p && x !== w && lema(p) !== meu && p.z >= 22 && !SOLTAS.has(x) && !F.CLITICAS.has(x) && !VAZIAS.has(x); });
+        const vs = ps.map(vetor), n = ps.length, som = vs.map(a => Float32Array.from(vs, b => pontos(a, b))), gs = ps.map((_, i) => [i]), vivos = new Set(gs.keys());
+        for (;;) {
+          let mi = -1, mj = -1, ms = .3;
+          for (const i of vivos) for (const j of vivos) if (j > i) { const s = som[i][j] / (gs[i].length * gs[j].length); if (s > ms) { ms = s; mi = i; mj = j; } }
+          if (mi < 0) break;
+          gs[mi].push(...gs[mj]); vivos.delete(mj);
+          for (let k = 0; k < n; k++) { som[mi][k] += som[mj][k]; som[k][mi] = som[mi][k]; }
+        }
+        const lista = [...vivos].map(i => gs[i]).filter(g => g.length > 2).sort((a, b) => b.length - a.length).slice(0, 7).map(g => {
+          const c = new Float32Array(sent.dims); for (const i of g) for (let j = 0; j < c.length; j++) c[j] += vs[i][j];
+          const centro = unita(c), nota = i => perto.get(ps[i]) + pontos(centro, vs[i]), ja = new Set();
+          const nomes = g.sort((a, b) => nota(b) - nota(a)).map(i => ps[i]).filter(x => { const l = lema(palavras.get(x)); return !ja.has(l) && ja.add(l); });
+          return { centro, nomes };
+        });
+        let s = 0, k = 0; for (let i = 0; i < lista.length; i++) for (let j = 0; j < i; j++) { s += pontos(lista[i].centro, lista[j].centro); k++; }
+        r = { varios: k > 0 && s / k < .47, lista };
+      }
+      jaSentidos.set(w, r); return r;
+    }
+    // Os sentidos pela ordem em que combinam com o texto; o primeiro só vem escolhido se ganhar com folga.
+    function sentidosNoTexto(w, texto) {
+      const { varios, lista } = sentidosDe(w); if (!varios) return { lista: [], certo: null };
+      const a = assunto(texto, F.limpa(w)), l = lista.map(s => ({ ...s, outros: lista.filter(o => o !== s && pontos(o.centro, s.centro) < .5).map(o => o.centro), n: pontos(a, s.centro) })).sort((x, y) => y.n - x.n);
+      // só escolhe se ganhar com folga e for mesmo outro assunto (galho e setor, não lua e estrela)
+      const [s, seg] = l, maior = l.slice(1).sort((x, y) => y.nomes.length - x.nomes.length)[0];
+      const claro = maior && s.nomes.length > 4 && s.n > .15 && s.n - seg.n > .03 && s.n - maior.n > .2 && pontos(s.centro, maior.centro) < .47;
+      return { lista: l, certo: claro ? s : null };
+    }
     // Palavras ligadas a uma ideia, da mais próxima à mais distante: { lista: [{ p, n }], falta: [palavras desconhecidas] }.
-    function ideia(texto) {
+    function ideia(texto, sentido) {
       const todas = String(texto).toLowerCase().split(/[^a-zà-ÿ-]+/).map(F.limpa).filter(Boolean);
       const ws = todas.filter(w => !F.CLITICAS.has(w) && !VAZIAS.has(w)), usa = ws.length ? ws : todas;
       const notas = new Map(), nota = (w, n) => { if (n > (notas.get(w) || 0)) notas.set(w, n); };
-      const { q, norma, onde, dims } = sent, alvo = new Float32Array(dims); let ha = 0;
-      for (const w of usa) { const i = onde.get(w); if (i === undefined) continue; ha++; for (let j = 0; j < dims; j++) alvo[j] += q[i * dims + j] / norma[i]; }
-      if (ha) {
-        const na = Math.hypot(...alvo);
-        for (let i = 0, k = 0; i < sent.ws.length; i++) { let s = 0; for (let j = 0; j < dims; j++) s += alvo[j] * q[k++]; s /= na * norma[i]; if (s > .34) nota(sent.ws[i], s); }
-      }
+      const alvo = new Float32Array(sent.dims), vs = usa.map(vetor).filter(Boolean), centro = sentido && sentido.centro;
+      for (const v of vs) v.forEach((x, j) => { alvo[j] += x; });
+      const eixo = unita(alvo).map((x, j) => x + (centro ? .8 * centro[j] : 0));
+      if (vs.length) for (const [w, s] of vizinhas(unita(eixo), centro ? .37 : .34)) nota(w, s);
       for (const w of usa) {
         if (palavras.has(w)) nota(w, 1);
-        for (const g of sinonimos(w)) for (const p of g.palavras) if (palavras.has(p.w)) nota(p.w, Math.min(.95, .6 + (notas.get(p.w) || 0) / 2));
+        for (const g of sinonimos(w)) for (const p of g.palavras) if (palavras.has(p.w)) {
+          if (centro) { const v = vetor(p.w); if (!v || pontos(v, centro) < .3) continue; } // sinónimo de outro sentido
+          nota(p.w, Math.min(.95, .6 + (notas.get(p.w) || 0) / 2));
+        }
       }
+      // fora as palavras que são mais de outro sentido do que deste
+      if (centro) for (const w of [...notas.keys()]) if (!usa.includes(w)) { const v = vetor(w), c = v && pontos(v, centro); if (!v || sentido.outros.some(o => pontos(v, o) > c + .02)) notas.delete(w); }
       const lista = [...notas].map(([w, n]) => ({ p: palavras.get(w), n })).filter(x => x.p && !F.CLITICAS.has(x.p.w) && !VAZIAS.has(x.p.w)).sort((a, b) => b.n - a.n || b.p.z - a.p.z).slice(0, 700);
       return { lista, falta: usa.filter(w => !palavras.has(w)) };
     }
@@ -182,7 +249,7 @@
       }
       return saida.sort((p, q) => q.nota - p.nota);
     }
-    return { ligaSentidos, get temSentidos() { return !!sent; }, parecida, ideia, cruza, rimas, sinonimos, rimam, info, total: palavras.size, NOMES };
+    return { ligaSentidos, get temSentidos() { return !!sent; }, parecida, sentidosNoTexto, ideia, cruza, rimas, sinonimos, rimam, info, total: palavras.size, NOMES };
   }
   raiz.Motor = { cria };
   if (typeof module !== 'undefined') module.exports = raiz.Motor;
