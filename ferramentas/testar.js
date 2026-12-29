@@ -32,6 +32,7 @@ for (const [a, b] of [['cansado', 'dormir'], ['medo', 'noite'], ['mar', 'amigo']
   const g = rimaIdeias(a, b); assert(g.length > 4, `${a}/${b}`);
   for (const { a: x, b: y } of g) for (const p of x) for (const q of b ? y : x) assert(p === q || M.rimam(p.w, q.w) === 'sim', `${p.w}/${q.w}`);
 }
+require('child_process').execFileSync(process.execPath, [path.join(__dirname, 'versao.js'), '--ver'], { stdio: 'inherit' });
 console.log('Tudo certo.', M.total, 'palavras');
 if (process.argv[2]) for (const w of process.argv.slice(2)) {
   const r = M.rimas(w);

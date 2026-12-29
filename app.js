@@ -350,7 +350,8 @@ function analisaTexto() {
 function noCursor() {
   const t = $('texto'), s = t.value, c = t.selectionStart;
   const L = /[A-Za-zÀ-ÿ-]/;
-  let a = c, b = c;
+  let c0 = c; while (c0 < t.selectionEnd && !L.test(s[c0])) c0++; // seleção que começa num espaço
+  let a = c0, b = c0;
   while (a > 0 && L.test(s[a - 1])) a--;
   while (b < s.length && L.test(s[b])) b++;
   while (a < b && s[a] === '-') a++;
@@ -375,7 +376,7 @@ function levaIdeias() {
   $('d-1').value = alvo.w.toLowerCase(); $('d-2').value = parIdeia ? parIdeia.w.toLowerCase() : ''; $('d-rima').value = ''; quantas = 12;
 }
 const inicioVerso = i => versos.slice(0, i).reduce((s, v) => s + v.l.length + 1, 0);
-function abreIdeias() { aba = 'ideias'; escolhida = null; levaIdeias(); mostra(); }
+function abreIdeias() { olhaSelecao(); aba = 'ideias'; escolhida = null; levaIdeias(); mostra(); }
 function segueCursor(e) {
   const c = noCursor(), v = versos[c.linha];
   alvo = c.w ? c : null; porLevar = !!c.w;
@@ -683,6 +684,16 @@ $('cores').append(...Object.entries(CORES).map(([k, [c]]) => { const b = el('but
 $('texto').addEventListener('input', () => { atual().texto = $('texto').value; mudou(); desenhaPagina(); const v = $('tiras').children[pag]?.querySelector('.verso'); if (v) { v.textContent = atual().texto; v.hidden = !atual().texto.trim(); } analisaTexto(); });
 $('texto').addEventListener('scroll', () => { $('fundo').scrollLeft = $('texto').scrollLeft; });
 for (const e of ['click', 'keyup']) $('texto').addEventListener(e, segueCursor);
+// No telemóvel, manter o dedo numa palavra seleciona-a sem haver clique.
+let ultimaSelecao = '', esperaSelecao = 0;
+function olhaSelecao() {
+  clearTimeout(esperaSelecao);
+  const t = $('texto'), s = t.value.slice(t.selectionStart, t.selectionEnd), k = s && `${pag}|${t.selectionStart}|${s}`;
+  if (k === ultimaSelecao) return;
+  ultimaSelecao = k;
+  if (s.trim() && !s.trim().includes('\n')) segueCursor({ type: 'click' });
+}
+document.addEventListener('selectionchange', () => { if (document.activeElement === $('texto')) { clearTimeout(esperaSelecao); esperaSelecao = setTimeout(olhaSelecao, 120); } });
 $('titulo').oninput = () => { livro.titulo = $('titulo').value; mudou(); };
 $('autor').oninput = () => { livro.autor = $('autor').value; mudou(); };
 $('esquema').onchange = () => { livro.esquema = $('esquema').value; mudou(); analisaTexto(); };
