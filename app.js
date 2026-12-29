@@ -366,7 +366,7 @@ function segueCursor() {
     let ini = c.linha; while (ini > 0 && versos[ini - 1].l.trim()) ini--;
     if (livro.esquema) { const q = (c.linha - ini) % 4, bl = c.linha - q; j = null; for (let k = c.linha - 1; k >= bl; k--) if (livro.esquema[k - bl] === livro.esquema[q]) { j = k; break; } }
     else { j = null; for (let k = ini; k < c.linha; k++) if (versos[k].u && versos[k].letra === null && k < c.linha - 1) { j = k; break; } if (j === null && c.linha > ini) j = c.linha - 1; }
-    if (j !== null && versos[j].u) { aba = 'rimas'; procura(versos[j].u, `Para rimar com o verso ${j + 1}`); }
+    if (j !== null && versos[j].u) { if (aba === 'ideias') $('d-rima').value = versos[j].u; else aba = 'rimas'; procura(versos[j].u, `Para rimar com o verso ${j + 1}`); }
   }
 }
 function poeTexto(novo, a, b) {
@@ -389,22 +389,66 @@ function fechaMenu() { $('menu').classList.remove('aberto'); $('b-menu').setAttr
 // ---------- resultados
 let maximo = 60;
 function procura(w, porque = '') { w = F.limpa(w); if (!w) return; $('palavra').value = w; $('q-rimas').textContent = `Rimas com «${w}»`; $('porque').textContent = porque; escolhida = null; maximo = 60; mostra(); }
-function passa(p) {
+function passa(p, comum = 27) {
   const s = +$('f-sil').value, t = $('f-tipo').value;
-  return (!s || (s === 4 ? p.silabas >= 4 : p.silabas === s)) && (!t || p.classes.has(t)) && (!$('f-comuns').checked || p.z >= 27);
+  return (!s || (s === 4 ? p.silabas >= 4 : p.silabas === s)) && (!t || p.classes.has(t)) && (!$('f-comuns').checked || p.z >= comum);
+}
+const fichas_ = (l, par) => el('div', { className: 'grupo' }, ...l.map(p => {
+  const b = el('button', { textContent: p.w, onclick: () => escolhe(p) });
+  if (escolhida && escolhida.w === p.w) b.setAttribute('aria-pressed', 'true');
+  if (par && motor.rimam(p.w, par) === 'sim') b.className = 'rima';
+  return b;
+}));
+// ---------- ideias: palavras com um sentido, a rimar
+let sentidos = null, quantas = 12;
+function abreSentidos() {
+  return (sentidos ||= fetch('dados/sentidos.bin').then(r => { if (!r.ok) throw new Error('sentidos'); return r.arrayBuffer(); }).then(b => motor.ligaSentidos(b)).catch(e => { sentidos = null; throw e; }));
+}
+function mostraIdeias(r) {
+  const [x, y, com] = ['d-1', 'd-2', 'd-rima'].map(i => $(i).value.trim());
+  if (!x && !y) return r.replaceChildren(el('p', { textContent: 'Escreve uma ideia, por exemplo «cansado». Com duas, aparecem palavras de uma que rimam com palavras da outra.' }));
+  if (!motor.temSentidos) {
+    r.replaceChildren(el('p', { textContent: 'A abrir as ideias…' }));
+    abreSentidos().then(mostra, () => r.replaceChildren(el('p', { textContent: 'Não foi possível abrir as ideias. Confirma a ligação à internet e carrega em Procurar.' })));
+    return;
+  }
+  const saida = [], ids = [x, y].map((t, i) => t && { t, campo: ['d-1', 'd-2'][i], ...motor.ideia(t) }).filter(Boolean);
+  const corrige = (w, campo) => {
+    const s = motor.parecida(w), p = el('p', {}, `Não conheço «${w}». `);
+    if (s) p.append('Querias dizer ', el('button', { textContent: s, className: 'rima', onclick: () => { $(campo).value = $(campo).value.toLowerCase().replace(w, s); mostra(); } }), '?');
+    saida.push(p);
+  };
+  for (const i of ids) i.falta.forEach(w => corrige(w, i.campo));
+  const boas = ids.filter(i => i.lista.length), vale = p => passa(p, 20);
+  if (com) {
+    // qualquer palavra serve de rima, mesmo inventada
+    const alvos = F.limpa(com.split(/\s+/).pop()), grau = { sim: [], quase: [] };
+    const notas = new Map();
+    for (const i of boas) for (const { p, n } of i.lista) if (vale(p) && p.w !== alvos) notas.set(p, Math.max(n, notas.get(p) || 0));
+    for (const [p] of [...notas].sort((a, b) => b[1] - a[1])) grau[motor.rimam(p.w, alvos)]?.push(p);
+    if (grau.sim.length) saida.push(el('h3', { textContent: `Rimam com «${alvos}»` }), fichas_(grau.sim.slice(0, 60)));
+    if (grau.quase.length) saida.push(el('h3', { textContent: 'Quase rimam' }), fichas_(grau.quase.slice(0, 24)));
+    if (boas.length && !grau.sim.length) saida.push(el('p', { textContent: `Nenhuma palavra desta ideia rima bem com «${alvos}». Experimenta outra ideia parecida${$('f-comuns').checked ? ' ou tira «Só palavras comuns», nos Filtros' : ''}.` }));
+  } else if (boas.length) {
+    const [a, b] = boas, gs = motor.cruza(a.lista, b && b.lista, vale);
+    if (gs.length) saida.push(el('h3', { textContent: b ? `«${a.t}» a rimar com «${b.t}»` : `Palavras de «${a.t}» que rimam entre si` }));
+    for (const g of gs.slice(0, quantas)) saida.push(b
+      ? el('div', { className: 'cruza' }, el('span', { className: 'nota', textContent: a.t }), fichas_(g.a.slice(0, 8)), el('span', { className: 'nota', textContent: b.t }), fichas_(g.b.slice(0, 8)))
+      : el('div', { className: 'cruza', style: 'grid-template-columns:1fr' }, fichas_(g.a.slice(0, 10))));
+    if (gs.length > quantas) saida.push(el('button', { textContent: 'Mostrar mais', onclick: () => { quantas += 24; mostra(); } }));
+    if (!b) saida.push(el('h3', { textContent: `Outras palavras ligadas a «${a.t}»` }), fichas_(a.lista.map(i => i.p).filter(vale).slice(0, 40)));
+    else if (!gs.length) saida.push(el('p', { textContent: 'Não encontrei rimas entre estas duas ideias. Experimenta palavras parecidas.' }));
+  }
+  r.replaceChildren(...saida);
 }
 function mostra() {
-  $('a-rimas').setAttribute('aria-selected', aba === 'rimas'); $('a-sin').setAttribute('aria-selected', aba !== 'rimas');
+  $('a-rimas').setAttribute('aria-selected', aba === 'rimas'); $('a-sin').setAttribute('aria-selected', aba === 'sin'); $('a-ideias').setAttribute('aria-selected', aba === 'ideias');
+  $('procura').hidden = aba === 'ideias'; $('ideias').hidden = aba !== 'ideias'; $('porque').hidden = aba === 'ideias';
   $('acao').hidden = !escolhida;
   if (!motor) return;
   const w = $('palavra').value, r = $('resultados');
+  if (aba === 'ideias') return mostraIdeias(r);
   if (!w) { r.replaceChildren(el('p', { textContent: 'Toca numa palavra do texto ou escreve uma aqui.' })); return; }
-  const fichas_ = (l, par) => el('div', { className: 'grupo' }, ...l.map(p => {
-    const b = el('button', { textContent: p.w, onclick: () => escolhe(p) });
-    if (escolhida && escolhida.w === p.w) b.setAttribute('aria-pressed', 'true');
-    if (par && motor.rimam(p.w, par) === 'sim') b.className = 'rima';
-    return b;
-  }));
   const saida = [];
   if (aba === 'rimas') {
     const g = motor.rimas(w);
@@ -700,7 +744,8 @@ $('i-docs').hidden = noClaude; $('i-docs').onsubmit = e => { e.preventDefault();
 $('i-volta').onclick = () => { mostraOrigem(); passoImportar(''); };
 $('i-cria').onclick = () => terminaImportar(true); $('i-junta').onclick = () => terminaImportar(false);
 $('procura').onsubmit = e => { e.preventDefault(); if (dedo.matches) $('palavra').blur(); procura($('palavra').value); };
-$('a-rimas').onclick = () => { aba = 'rimas'; escolhida = null; mostra(); }; $('a-sin').onclick = () => { aba = 'sin'; escolhida = null; mostra(); };
+$('a-rimas').onclick = () => { aba = 'rimas'; escolhida = null; mostra(); }; $('a-sin').onclick = () => { aba = 'sin'; escolhida = null; mostra(); }; $('a-ideias').onclick = () => { aba = 'ideias'; escolhida = null; mostra(); };
+$('ideias').onsubmit = e => { e.preventDefault(); if (dedo.matches) document.activeElement.blur(); escolhida = null; quantas = 12; mostra(); };
 for (const i of ['f-sil', 'f-tipo', 'f-comuns']) $(i).onchange = mostra;
 $('b-ver').onclick = abreLeitor; $('l-fecha').onclick = fechaLeitor; $('l-ant').onclick = () => mostraVista(vista - 1); $('l-seg').onclick = () => mostraVista(vista + 1);
 // rodar o telemóvel muda a largura: fica na mesma página
@@ -719,6 +764,7 @@ addEventListener('keydown', e => {
 for (const b of $('separadores').children) b.onclick = () => vaiPara(b.dataset.ir);
 $('q-rimas').onclick = () => { aba = 'rimas'; escolhida = null; mostra(); vaiPara('palavras'); };
 $('q-sin').onclick = () => { aba = 'sin'; escolhida = null; mostra(); vaiPara('palavras'); };
+$('q-ideias').onclick = () => { aba = 'ideias'; escolhida = null; mostra(); vaiPara('palavras'); };
 $('b-menu').onclick = () => $('b-menu').setAttribute('aria-expanded', $('menu').classList.toggle('aberto'));
 document.addEventListener('click', e => { if (!e.target.closest('#b-menu') && (!e.target.closest('#menu') || e.target.closest('button'))) fechaMenu(); });
 vaiPara('pagina');
@@ -727,7 +773,7 @@ addEventListener('keydown', e => {
   if (!(e.ctrlKey || e.metaKey) || e.altKey) return;
   const k = e.key.toLowerCase(), f = k === 'z' ? (e.shiftKey ? refaz : desfaz) : k === 'y' && !e.shiftKey ? refaz : null;
   // a procura e a janela de importar ficam com o anular do próprio browser
-  if (!f || !$('leitor').hidden || $('importar').open || e.target.id === 'palavra') return;
+  if (!f || !$('leitor').hidden || $('importar').open || e.target.closest?.('#procura,#ideias')) return;
   e.preventDefault(); f();
 });
 addEventListener('visibilitychange', () => { if (document.hidden) grava(); });

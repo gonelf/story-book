@@ -3,6 +3,8 @@
   const F = raiz.Fonetica;
   const NOMES = { n: 'nome', a: 'adjetivo', v: 'verbo', r: 'advérbio', o: 'outra' };
 
+  const VAZIAS = new Set('muito muita muitos muitas mais menos pouco pouca não ser estar ter haver fazer coisa como quando para com sem por'.split(' '));
+
   function cria(textoLexico, textoSinonimos) {
     const palavras = new Map(), formas = new Map();
     const exata = new Map(), solta = new Map(), toante = new Map();
@@ -110,7 +112,77 @@
       return [...unicos.values()];
     }
     const info = w => palavras.get(F.limpa(w));
-    return { rimas, sinonimos, rimam, info, total: palavras.size, NOMES };
+
+    // ---------- ideias: palavras de sentido próximo (dados/sentidos.bin)
+    let sent = null;
+    function ligaSentidos(buf) {
+      const v = new DataView(buf), nt = v.getUint32(0, true), dims = v.getUint32(4, true);
+      const ws = new TextDecoder().decode(new Uint8Array(buf, 8, nt)).split('|'), b = new Uint8Array(buf, 8 + nt);
+      if (b.length !== ws.length * dims / 2) throw new Error('sentidos');
+      const q = new Int8Array(ws.length * dims), norma = new Float32Array(ws.length), onde = new Map();
+      for (let i = 0, k = 0; i < ws.length; i++) {
+        let s = 0;
+        for (let j = 0; j < dims; j += 2) { const x = b[k >> 1], p = (x & 15) - 8, r = (x >> 4) - 8; q[k++] = p; q[k++] = r; s += p * p + r * r; }
+        norma[i] = Math.sqrt(s) || 1; onde.set(ws[i], i);
+      }
+      sent = { ws, q, norma, onde, dims };
+    }
+    // Palavra conhecida mais comum a uma letra de distância (domir → dormir).
+    function parecida(w) {
+      const abc = 'abcdefghijlmnopqrstuvxzáâãàçéêíóôõú'; let melhor = null;
+      const ve = s => { const p = palavras.get(s); if (p && (!melhor || p.z > melhor.z)) melhor = p; };
+      for (let i = 0; i <= w.length; i++) {
+        const a = w.slice(0, i), d = w.slice(i);
+        if (d) ve(a + d.slice(1));
+        if (d.length > 1) ve(a + d[1] + d[0] + d.slice(2));
+        for (const c of abc) { ve(a + c + d); if (d) ve(a + c + d.slice(1)); }
+      }
+      return melhor && melhor.w;
+    }
+    // Palavras ligadas a uma ideia, da mais próxima à mais distante: { lista: [{ p, n }], falta: [palavras desconhecidas] }.
+    function ideia(texto) {
+      const todas = String(texto).toLowerCase().split(/[^a-zà-ÿ-]+/).map(F.limpa).filter(Boolean);
+      const ws = todas.filter(w => !F.CLITICAS.has(w) && !VAZIAS.has(w)), usa = ws.length ? ws : todas;
+      const notas = new Map(), nota = (w, n) => { if (n > (notas.get(w) || 0)) notas.set(w, n); };
+      const { q, norma, onde, dims } = sent, alvo = new Float32Array(dims); let ha = 0;
+      for (const w of usa) { const i = onde.get(w); if (i === undefined) continue; ha++; for (let j = 0; j < dims; j++) alvo[j] += q[i * dims + j] / norma[i]; }
+      if (ha) {
+        const na = Math.hypot(...alvo);
+        for (let i = 0, k = 0; i < sent.ws.length; i++) { let s = 0; for (let j = 0; j < dims; j++) s += alvo[j] * q[k++]; s /= na * norma[i]; if (s > .34) nota(sent.ws[i], s); }
+      }
+      for (const w of usa) {
+        if (palavras.has(w)) nota(w, 1);
+        for (const g of sinonimos(w)) for (const p of g.palavras) if (palavras.has(p.w)) nota(p.w, Math.min(.95, .6 + (notas.get(p.w) || 0) / 2));
+      }
+      const lista = [...notas].map(([w, n]) => ({ p: palavras.get(w), n })).filter(x => x.p && !F.CLITICAS.has(x.p.w) && !VAZIAS.has(x.p.w)).sort((a, b) => b.n - a.n || b.p.z - a.p.z).slice(0, 700);
+      return { lista, falta: usa.filter(w => !palavras.has(w)) };
+    }
+    const lemas = p => p.leituras.map(l => l.lema);
+    // Grupos de palavras das duas ideias que rimam entre si. Com uma só ideia, b é null.
+    function cruza(a, b, passa) {
+      const na = new Map(a.map(x => [x.p.w, x.n])), nb = new Map((b || []).map(x => [x.p.w, x.n])), grupos = new Map();
+      const junta = (l, lado, outro) => {
+        for (const x of l) {
+          if (!passa(x.p) || (outro.get(x.p.w) || 0) > x.n || (lado && outro.get(x.p.w) === x.n)) continue;
+          for (const r of new Set(x.p.ks.map(k => k.rima))) { const g = grupos.get(r) || [[], []]; g[lado].push(x); grupos.set(r, g); }
+        }
+      };
+      junta(a, 0, nb); if (b) junta(b, 1, na);
+      // uma forma de cada palavra (cansada e cansadas não são duas ideias)
+      const uma = l => { const ja = new Set(); return l.filter(x => { const ls = lemas(x.p); if (ls.some(k => ja.has(k))) return false; ls.forEach(k => ja.add(k)); return true; }); };
+      const saida = [], vistos = new Set();
+      for (const g of grupos.values()) {
+        const [x, y] = g.map(uma); let nota;
+        if (b) {
+          if (!x.length || !y.length || (x.length === 1 && y.length === 1 && lemas(x[0].p).some(k => lemas(y[0].p).includes(k)))) continue;
+          nota = x[0].n + y[0].n + .03 * Math.min(6, x.length + y.length);
+        } else { if (x.length < 2) continue; nota = x[0].n + x[1].n + .03 * Math.min(6, x.length); }
+        const id = [...x.slice(0, 2), ...y.slice(0, 2)].map(z => z.p.w).join(); if (vistos.has(id)) continue; vistos.add(id);
+        saida.push({ a: x.map(z => z.p), b: y.map(z => z.p), nota });
+      }
+      return saida.sort((p, q) => q.nota - p.nota);
+    }
+    return { ligaSentidos, get temSentidos() { return !!sent; }, parecida, ideia, cruza, rimas, sinonimos, rimam, info, total: palavras.size, NOMES };
   }
   raiz.Motor = { cria };
   if (typeof module !== 'undefined') module.exports = raiz.Motor;

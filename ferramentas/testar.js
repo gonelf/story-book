@@ -23,6 +23,15 @@ const tem = (w, s) => assert(M.sinonimos(w).some(g => ws(g.palavras).includes(s)
 tem('bonito', 'lindo'); tem('bonitas', 'lindas'); tem('gatos', 'bichanos'); tem('contente', 'alegre'); tem('contentes', 'alegres');
 assert(ws(M.rimas('coração').perfeitas).includes('balão'));
 assert(!ws(M.rimas('gato').perfeitas).includes('gato'));
+const bin = fs.readFileSync(path.join(__dirname, '../dados/sentidos.bin'));
+console.time('sentidos'); M.ligaSentidos(bin.buffer.slice(bin.byteOffset, bin.byteOffset + bin.length)); console.timeEnd('sentidos');
+const ideia = t => M.ideia(t).lista.map(x => x.p.w), rimaIdeias = (a, b) => M.cruza(M.ideia(a).lista, b && M.ideia(b).lista, p => p.z >= 20);
+assert(ideia('cansado').includes('exausto')); assert(ideia('dormir').includes('soneca')); assert(ideia('mar').includes('ondas'));
+assert.strictEqual(M.parecida('domir'), 'dormir'); assert.deepStrictEqual(M.ideia('domir').falta, ['domir']);
+for (const [a, b] of [['cansado', 'dormir'], ['medo', 'noite'], ['mar', 'amigo'], ['mar', null]]) {
+  const g = rimaIdeias(a, b); assert(g.length > 4, `${a}/${b}`);
+  for (const { a: x, b: y } of g) for (const p of x) for (const q of b ? y : x) assert(p === q || M.rimam(p.w, q.w) === 'sim', `${p.w}/${q.w}`);
+}
 console.log('Tudo certo.', M.total, 'palavras');
 if (process.argv[2]) for (const w of process.argv.slice(2)) {
   const r = M.rimas(w);

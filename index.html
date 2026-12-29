@@ -65,7 +65,7 @@
   <section id="escrita" aria-label="Texto da página">
     <div class="topo"><h2 id="t-pag"></h2>
       <label>Esquema <select id="esquema"><option value="">Livre</option><option>AABB</option><option>ABAB</option><option>ABBA</option><option>AAAA</option><option>ABCB</option></select></label></div>
-    <div id="atalhos"><button id="q-rimas"></button><button id="q-sin">Sinónimos</button></div>
+    <div id="atalhos"><button id="q-rimas"></button><button id="q-sin">Sinónimos</button><button id="q-ideias">Ideias</button></div>
     <div id="papel">
       <div id="letras" aria-hidden="true"></div>
       <div id="folha"><pre id="fundo" aria-hidden="true"></pre><textarea id="texto" wrap="off" spellcheck="true" lang="pt-PT" aria-label="Versos desta página" placeholder="Escreve aqui os versos…"></textarea></div>
@@ -76,8 +76,14 @@
   </section>
 
   <section id="ajuda" aria-label="Rimas e sinónimos">
-    <div class="abas" role="tablist"><button role="tab" id="a-rimas">Rimas</button><button role="tab" id="a-sin">Sinónimos</button></div>
+    <div class="abas" role="tablist"><button role="tab" id="a-rimas">Rimas</button><button role="tab" id="a-sin">Sinónimos</button><button role="tab" id="a-ideias">Ideias</button></div>
     <form id="procura"><input id="palavra" aria-label="Palavra" autocomplete="off" autocapitalize="off" placeholder="Palavra"><button>Procurar</button></form>
+    <form id="ideias" hidden>
+      <label>Ideia <input id="d-1" autocomplete="off" placeholder="cansado"></label>
+      <label>Outra ideia (opcional) <input id="d-2" autocomplete="off" placeholder="dormir"></label>
+      <label>Tem de rimar com (opcional) <input id="d-rima" autocomplete="off" autocapitalize="off" placeholder="uma palavra"></label>
+      <button class="forte">Procurar</button>
+    </form>
     <p id="porque" class="nota"></p>
     <details><summary>Filtros</summary><div class="linha filtros">
       <label>Sílabas <select id="f-sil"><option value="0">todas</option><option>1</option><option>2</option><option>3</option><option value="4">4 ou mais</option></select></label>
@@ -90,7 +96,7 @@
 </main>
 <nav id="separadores" aria-label="Partes do programa"><button data-ir="pagina">Página</button><button data-ir="texto">Texto</button><button data-ir="palavras">Palavras</button></nav>
 
-<footer>Dicionário e sinónimos: Projeto Natura, Universidade do Minho, e LibreOffice (GPL/LGPL/MPL). Pronúncia: Wikcionário via WikiPron (CC BY-SA). Frequências: wordfreq (CC BY-SA 4.0). Leitura de PDF: PDF.js e Tesseract (Apache 2.0).</footer>
+<footer>Dicionário e sinónimos: Projeto Natura, Universidade do Minho, e LibreOffice (GPL/LGPL/MPL). Pronúncia: Wikcionário via WikiPron (CC BY-SA). Frequências: wordfreq (CC BY-SA 4.0). Ideias: fastText (CC BY-SA 3.0). Leitura de PDF: PDF.js e Tesseract (Apache 2.0).</footer>
 
 <div id="leitor" hidden role="dialog" aria-modal="true" aria-label="Livro">
   <div class="barra"><button id="l-fecha">Voltar a escrever</button><span id="l-pag"></span><button id="l-ler" hidden>Ler em voz alta</button><button id="l-cheio">Ecrã inteiro</button></div>
